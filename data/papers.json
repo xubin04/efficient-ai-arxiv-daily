@@ -1,52 +1,52 @@
 {
   "schema_version": 1,
-  "last_success_utc": "2026-11-28T08:55:52.461064+00:00",
-  "last_scan_date": "2026-11-28",
+  "last_success_utc": "2026-11-29T08:49:28.234495+00:00",
+  "last_scan_date": "2026-11-29",
   "last_scan_stats": [
     {
       "topic": "quantization",
-      "api_results": 46,
-      "accepted": 27
+      "api_results": 40,
+      "accepted": 23
     },
     {
       "topic": "pruning",
-      "api_results": 40,
-      "accepted": 25
+      "api_results": 34,
+      "accepted": 22
     },
     {
       "topic": "distillation",
-      "api_results": 111,
-      "accepted": 46
+      "api_results": 96,
+      "accepted": 39
     },
     {
       "topic": "efficient-training",
-      "api_results": 56,
-      "accepted": 14
+      "api_results": 45,
+      "accepted": 11
     },
     {
       "topic": "attention-kv-cache",
-      "api_results": 47,
-      "accepted": 29
+      "api_results": 36,
+      "accepted": 22
     },
     {
       "topic": "decoding-reasoning",
-      "api_results": 27,
-      "accepted": 16
-    },
-    {
-      "topic": "llm-systems",
-      "api_results": 77,
-      "accepted": 28
-    },
-    {
-      "topic": "diffusion-acceleration",
-      "api_results": 40,
+      "api_results": 24,
       "accepted": 14
     },
     {
+      "topic": "llm-systems",
+      "api_results": 63,
+      "accepted": 22
+    },
+    {
+      "topic": "diffusion-acceleration",
+      "api_results": 36,
+      "accepted": 13
+    },
+    {
       "topic": "visual-generation",
-      "api_results": 75,
-      "accepted": 38
+      "api_results": 69,
+      "accepted": 33
     }
   ],
   "papers": [
