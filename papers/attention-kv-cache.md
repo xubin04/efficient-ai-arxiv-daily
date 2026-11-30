@@ -4,10 +4,22 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-335 papers · newest submission first
+347 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-11-27 | **The Role of Recurrent Memory in Event-Based Vision**<br><sub>Xiao Xiang, Johan Lindqvist, Tim Brockmeyer et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37880) · [PDF](https://arxiv.org/pdf/2611.37880) |
+| 2026-11-27 | **SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation**<br><sub>Junsong Chen, Shuchen Xue, Yitong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37711) · [PDF](https://arxiv.org/pdf/2611.37711) |
+| 2026-11-27 | **Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning**<br><sub>Md Salman Shamil, Md Adnan Arefeen</sub> | [arXiv](https://arxiv.org/abs/2611.37419) · [PDF](https://arxiv.org/pdf/2611.37419) |
+| 2026-11-27 | **Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B**<br><sub>Kapardhi Kannekanti, Durvankur Chavan, B Tarun Sandilya</sub> | [arXiv](https://arxiv.org/abs/2611.37273) · [PDF](https://arxiv.org/pdf/2611.37273) · [Code](https://github.com/professionaltarun2004/Block-Level-Comparison-of-7B-models) |
+| 2026-11-27 | **WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs**<br><sub>Zedong Liu, Xinyang Ma, Man Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36893) · [PDF](https://arxiv.org/pdf/2611.36893) |
+| 2026-11-26 | **EviCastKV: Query-Conditioned Multimodal KV Cache Compression**<br><sub>Arup Kumar Sarker, Mills Staylor, Aymen Alsaadi et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36649) · [PDF](https://arxiv.org/pdf/2611.36649) |
+| 2026-11-26 | **ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent**<br><sub>Jiahao Lu, Shicheng Fang, Jiajun Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36517) · [PDF](https://arxiv.org/pdf/2611.36517) |
+| 2026-11-26 | **KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG**<br><sub>Shizhuo Zhang, Nuowen Kan, Chenglin Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36349) · [PDF](https://arxiv.org/pdf/2611.36349) |
+| 2026-11-26 | **TriDiT: Accelerating Video Editing via Dynamic Source Token Compression**<br><sub>Han Wu, Songhua Liu</sub> | [arXiv](https://arxiv.org/abs/2611.35927) · [PDF](https://arxiv.org/pdf/2611.35927) · [Code](https://github.com/Kimberley2006/TriDiT) |
+| 2026-11-26 | **TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design**<br><sub>Zhuohang Bian, Songhan Huang, Zhuoran Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35704) · [PDF](https://arxiv.org/pdf/2611.35704) · [Code](https://github.com/pku-lemonade/TokenSim) |
+| 2026-11-26 | **TaRo: Temporal Reuse of Top-Ranked KV Cache Entries for Efficient Streaming Video-Language Models**<br><sub>Soomin Lee, Omkar Prabhune, Arghadip Das et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35568) · [PDF](https://arxiv.org/pdf/2611.35568) |
+| 2026-11-25 | **ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion**<br><sub>Yingwei Song, Tony Zhu, Kelly Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35314) · [PDF](https://arxiv.org/pdf/2611.35314) · [Code](https://github.com/wrencanfly/ZenAttention) |
 | 2026-11-25 | **LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE**<br><sub>Jiachen An, Sijie Zhao, Le Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.34912) · [PDF](https://arxiv.org/pdf/2611.34912) · [Code](https://github.com/MeiGen-AI/LiveVAE) |
 | 2026-11-25 | **VAPOR: Improving Multimodal Reasoning with Sparse Visual Updates**<br><sub>Mingyu Su, Wei Wu, Erle Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.33751) · [PDF](https://arxiv.org/pdf/2611.33751) · [Code](https://github.com/Su-my/VAPOR) |
 | 2026-11-25 | **L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention**<br><sub>Kangbo Bai, Zhonghua Mu, Hongze Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2611.33691) · [PDF](https://arxiv.org/pdf/2611.33691) |

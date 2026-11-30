@@ -4,10 +4,13 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-204 papers · newest submission first
+207 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-11-26 | **Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models**<br><sub>Vikhyath Kothamasu, Sandeep Kumar, Deepika Palagani</sub> | [arXiv](https://arxiv.org/abs/2611.36634) · [PDF](https://arxiv.org/pdf/2611.36634) |
+| 2026-11-26 | **SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents**<br><sub>Guanxi Lu, Young D. Kwon, Miles Williams et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36290) · [PDF](https://arxiv.org/pdf/2611.36290) |
+| 2026-11-26 | **Think More or Look Again? Training-Free Test-Time Scaling for Multi-Image Medical Reasoning**<br><sub>Ali Khoramfar, Mohammad Mahdi Salmani-Zarchi, Mohammad Javad Dousti et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36166) · [PDF](https://arxiv.org/pdf/2611.36166) |
 | 2026-11-25 | **Asymmetric Speculative Decoding: Unlocking In-Context Learning in Draft Models**<br><sub>Guang Huang, Zeyi Wen</sub> | [arXiv](https://arxiv.org/abs/2611.34010) · [PDF](https://arxiv.org/pdf/2611.34010) |
 | 2026-11-25 | **Looped Models are Fast Multi-Token Predictors**<br><sub>Ayhan Suleymanzade, Sean McLeish, Sehoon Kim et al.</sub> | [arXiv](https://arxiv.org/abs/2611.33896) · [PDF](https://arxiv.org/pdf/2611.33896) |
 | 2026-11-25 | **ScanAR: Parallel Row-Scan Decoding for Efficient Image Generation in Unified Autoregressive Models**<br><sub>Jingen Qu, Xi Chen, Yingbo Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.33761) · [PDF](https://arxiv.org/pdf/2611.33761) |

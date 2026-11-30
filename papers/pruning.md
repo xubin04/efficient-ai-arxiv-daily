@@ -4,10 +4,17 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-299 papers · newest submission first
+306 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-11-27 | **Scaling Laws for LLM Memory Sparsity**<br><sub>Maciej Stefaniak, Romain Lepert, Mart Van Baalen et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37471) · [PDF](https://arxiv.org/pdf/2611.37471) |
+| 2026-11-27 | **Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning**<br><sub>Md Salman Shamil, Md Adnan Arefeen</sub> | [arXiv](https://arxiv.org/abs/2611.37419) · [PDF](https://arxiv.org/pdf/2611.37419) |
+| 2026-11-26 | **SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents**<br><sub>Guanxi Lu, Young D. Kwon, Miles Williams et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36290) · [PDF](https://arxiv.org/pdf/2611.36290) |
+| 2026-11-26 | **Sparsity-Adaptive Mixture-of-Depth for Efficient Vision-Language Models**<br><sub>Bairui Li, Xinyu Wei, Xuyang Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36226) · [PDF](https://arxiv.org/pdf/2611.36226) |
+| 2026-11-26 | **Beyond Heuristics: Learning to Compress Visual Tokens for Video Large Language Models**<br><sub>Xiao Zhang, Wang Zeng, Sheng Jin et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36139) · [PDF](https://arxiv.org/pdf/2611.36139) · [Code](https://github.com/xiaozhang79/COMPACT) |
+| 2026-11-26 | **TriDiT: Accelerating Video Editing via Dynamic Source Token Compression**<br><sub>Han Wu, Songhua Liu</sub> | [arXiv](https://arxiv.org/abs/2611.35927) · [PDF](https://arxiv.org/pdf/2611.35927) · [Code](https://github.com/Kimberley2006/TriDiT) |
+| 2026-11-26 | **Closed-Form Fisher-Guided Compression-Rate Allocation for Large Language Models**<br><sub>Hai-Long Nguyen, Sebastiaan B. H. C. Hofstee, Trung Thanh Nguyen et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35589) · [PDF](https://arxiv.org/pdf/2611.35589) |
 | 2026-11-25 | **SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator**<br><sub>Xiang Li, Hongyu Zhou, Ya-Li Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.34750) · [PDF](https://arxiv.org/pdf/2611.34750) |
 | 2026-11-25 | **A Differential Computing Accelerator for LLM Inference Leveraging Bit-Slice Transition Sparsity**<br><sub>Yifan Wang, Zetao Guo, You Xiao et al.</sub> | [arXiv](https://arxiv.org/abs/2611.34630) · [PDF](https://arxiv.org/pdf/2611.34630) |
 | 2026-11-25 | **PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment**<br><sub>Yuyao Sun, Hongli Yuan, Shuang Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.34521) · [PDF](https://arxiv.org/pdf/2611.34521) |

@@ -4,10 +4,29 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-632 papers · newest submission first
+651 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-11-27 | **Explanation-Guided Distillation for Human-Aligned LLM-Judges**<br><sub>Pouya M. Ghari, Heinrich Peters, Jialu Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37828) · [PDF](https://arxiv.org/pdf/2611.37828) |
+| 2026-11-27 | **SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation**<br><sub>Junsong Chen, Shuchen Xue, Yitong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37711) · [PDF](https://arxiv.org/pdf/2611.37711) |
+| 2026-11-27 | **Don&#x27;t Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation**<br><sub>Kelvin J. L. Koa, Ziling Liu, Yuncong Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37390) · [PDF](https://arxiv.org/pdf/2611.37390) |
+| 2026-11-27 | **RoDeL: Role-Decoupled Learning for Context Distillation**<br><sub>Ruiyi Yan, Zhuoyuan Mao, Yugo Murawaki et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37263) · [PDF](https://arxiv.org/pdf/2611.37263) |
+| 2026-11-27 | **PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation**<br><sub>Binjie Zhang, Jiahao Tang, Alex Jinpeng Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37223) · [PDF](https://arxiv.org/pdf/2611.37223) |
+| 2026-11-27 | **Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning**<br><sub>Zinuo Li, Yongxin Guo, Xin Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36990) · [PDF](https://arxiv.org/pdf/2611.36990) |
+| 2026-11-26 | **Ternix: Learning and Deploying Ternary Language Models with Shared Scaling**<br><sub>Guoxiang Xu, Guozhen Ji, Qi Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36480) · [PDF](https://arxiv.org/pdf/2611.36480) |
+| 2026-11-26 | **Sparsity-Adaptive Mixture-of-Depth for Efficient Vision-Language Models**<br><sub>Bairui Li, Xinyu Wei, Xuyang Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36226) · [PDF](https://arxiv.org/pdf/2611.36226) |
+| 2026-11-26 | **TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models**<br><sub>Tianyu Peng, Yingzhuo Deng, Jiajun Zhang</sub> | [arXiv](https://arxiv.org/abs/2611.36091) · [PDF](https://arxiv.org/pdf/2611.36091) |
+| 2026-11-26 | **On-Policy Self-Distillation Does Not Require Verified Privileged Information**<br><sub>Gorjan Radevski, Kiril Gashteovski, Sascha Saralajew et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35936) · [PDF](https://arxiv.org/pdf/2611.35936) |
+| 2026-11-26 | **Gradient Orthogonalization: Optimality Thresholds and One-Step Gain Gaps**<br><sub>Sixian Zeng</sub> | [arXiv](https://arxiv.org/abs/2611.35745) · [PDF](https://arxiv.org/pdf/2611.35745) |
+| 2026-11-26 | **What to Practice and What to Trust: An Empirical Study of Data Choices in Text-to-Image Distillation**<br><sub>Zhao Wang, Chenghao Liu, Junxiang Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35665) · [PDF](https://arxiv.org/pdf/2611.35665) |
+| 2026-11-26 | **Where More Than Which: Distilling Tag-Contrastive Guidance for Non-Verbal Vocalizations**<br><sub>Guoqiang Hu, Yizhou Peng, Changsong Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35660) · [PDF](https://arxiv.org/pdf/2611.35660) |
+| 2026-11-26 | **Learning Text Targets for Generative Multimodal Dataset Distillation**<br><sub>Chongle Ren, Guang Li, Wenbo Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35659) · [PDF](https://arxiv.org/pdf/2611.35659) |
+| 2026-11-26 | **Which Signal Should Select a Compressed LLM? An Empirical Study of Pre- and Post-Recovery Selection in Block-Replacement Search**<br><sub>Yuefeng Xu, Jun Yu</sub> | [arXiv](https://arxiv.org/abs/2611.35558) · [PDF](https://arxiv.org/pdf/2611.35558) |
+| 2026-11-26 | **Gaussian-Reference Flow Guidance for Object Detection Dataset Distillation**<br><sub>Kaixin Deng, Guang Li, Takahiro Ogawa et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35544) · [PDF](https://arxiv.org/pdf/2611.35544) |
+| 2026-11-26 | **Scaling Dataset Distillation to Large Vision-Language Models with Language-Label Mixing**<br><sub>Bincheng Peng, Guang Li, Ping Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35415) · [PDF](https://arxiv.org/pdf/2611.35415) |
+| 2026-11-25 | **Inference-Time Weak-to-Strong Transfer for Efficient Distillation**<br><sub>Yuxiao Yang, Shangzhe Li, Tianrun Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35245) · [PDF](https://arxiv.org/pdf/2611.35245) |
+| 2026-11-25 | **L2P-DMD: Latent-Space Supervision for Distilling Few-Step Pixel Diffusion**<br><sub>Zongze Wu, Nicholas Kolkin, Xianbang Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35112) · [PDF](https://arxiv.org/pdf/2611.35112) |
 | 2026-11-25 | **LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies**<br><sub>Yipengjing Sun, Chenyang Wang, Boyao Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2611.34940) · [PDF](https://arxiv.org/pdf/2611.34940) |
 | 2026-11-25 | **LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE**<br><sub>Jiachen An, Sijie Zhao, Le Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.34912) · [PDF](https://arxiv.org/pdf/2611.34912) · [Code](https://github.com/MeiGen-AI/LiveVAE) |
 | 2026-11-25 | **SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator**<br><sub>Xiang Li, Hongyu Zhou, Ya-Li Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.34750) · [PDF](https://arxiv.org/pdf/2611.34750) |

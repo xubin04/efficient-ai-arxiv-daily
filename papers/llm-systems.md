@@ -4,10 +4,26 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-355 papers · newest submission first
+371 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-11-27 | **PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090**<br><sub>Stephen Chung, Wenyu Du</sub> | [arXiv](https://arxiv.org/abs/2611.37942) · [PDF](https://arxiv.org/pdf/2611.37942) |
+| 2026-11-27 | **Monitoring Activations for Real-Time Detection of Cyber Misuse**<br><sub>Carlo Alfano, Adam Stein, Neil Gollapudi et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37857) · [PDF](https://arxiv.org/pdf/2611.37857) |
+| 2026-11-27 | **Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution**<br><sub>Haojia Zhang, Hanzhi Xun, Yang Ou et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37738) · [PDF](https://arxiv.org/pdf/2611.37738) |
+| 2026-11-27 | **ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks**<br><sub>Emilio Incerto, Lishan Yang, Yu Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37708) · [PDF](https://arxiv.org/pdf/2611.37708) · [Code](https://github.com/servecast/servecast) |
+| 2026-11-27 | **Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G**<br><sub>Hyeju Shin, Jusung Kang, Gicheol Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37337) · [PDF](https://arxiv.org/pdf/2611.37337) |
+| 2026-11-27 | **WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs**<br><sub>Zedong Liu, Xinyang Ma, Man Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36893) · [PDF](https://arxiv.org/pdf/2611.36893) |
+| 2026-11-27 | **Presage: Server-Aware Configuration and Predictive Scheduling for LLM Agent Serving**<br><sub>Botao Zhu, Xiaoyi Fan, Yifei Zhu</sub> | [arXiv](https://arxiv.org/abs/2611.36851) · [PDF](https://arxiv.org/pdf/2611.36851) |
+| 2026-11-27 | **A2Optimizer: Accelerating Time-to-Efficiency of LLM Serving with Agents**<br><sub>Taekwon Lee, Kyoungho Jeun, Hyeseong Kim et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36831) · [PDF](https://arxiv.org/pdf/2611.36831) |
+| 2026-11-26 | **Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving**<br><sub>Youhe Jiang, Yi Xu, Haoran Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36722) · [PDF](https://arxiv.org/pdf/2611.36722) |
+| 2026-11-26 | **Ternix: Learning and Deploying Ternary Language Models with Shared Scaling**<br><sub>Guoxiang Xu, Guozhen Ji, Qi Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36480) · [PDF](https://arxiv.org/pdf/2611.36480) |
+| 2026-11-26 | **KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG**<br><sub>Shizhuo Zhang, Nuowen Kan, Chenglin Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36349) · [PDF](https://arxiv.org/pdf/2611.36349) |
+| 2026-11-26 | **SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents**<br><sub>Guanxi Lu, Young D. Kwon, Miles Williams et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36290) · [PDF](https://arxiv.org/pdf/2611.36290) |
+| 2026-11-26 | **Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM Serving**<br><sub>Longji Yao, Xuan Mo, Jialun Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36233) · [PDF](https://arxiv.org/pdf/2611.36233) |
+| 2026-11-26 | **RebaseKV: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment**<br><sub>Jiayu Qin, Ankith M S, Harpreet Kaur et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35764) · [PDF](https://arxiv.org/pdf/2611.35764) |
+| 2026-11-26 | **TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design**<br><sub>Zhuohang Bian, Songhan Huang, Zhuoran Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35704) · [PDF](https://arxiv.org/pdf/2611.35704) · [Code](https://github.com/pku-lemonade/TokenSim) |
+| 2026-11-25 | **How Are Multi-Adapter LLM Serving Systems Evaluated? An Empirical Study of Baselines, Workloads and Artifacts in 62 Multi-LoRA Serving Papers**<br><sub>Georgii Kliukovkin</sub> | [arXiv](https://arxiv.org/abs/2611.35270) · [PDF](https://arxiv.org/pdf/2611.35270) · [Code](https://github.com/kliukovkin/multi-lora-serving-evaluation-study) |
 | 2026-11-25 | **PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving**<br><sub>Xiaoqiang Guo, Yifan Lin, Yang Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.34615) · [PDF](https://arxiv.org/pdf/2611.34615) |
 | 2026-11-25 | **Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries**<br><sub>Lin Yao</sub> | [arXiv](https://arxiv.org/abs/2611.34612) · [PDF](https://arxiv.org/pdf/2611.34612) |
 | 2026-11-24 | **RankCast: Phase-Aware Rank Balancing in MoE Serving**<br><sub>Kaidi Fu, Xu-Hao Lu, Pingwei Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2611.33542) · [PDF](https://arxiv.org/pdf/2611.33542) |

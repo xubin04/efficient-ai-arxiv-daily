@@ -4,10 +4,17 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-219 papers · newest submission first
+226 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-11-27 | **SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation**<br><sub>Junsong Chen, Shuchen Xue, Yitong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37711) · [PDF](https://arxiv.org/pdf/2611.37711) |
+| 2026-11-27 | **The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning**<br><sub>Yuyang Zhang, Baosong Fan</sub> | [arXiv](https://arxiv.org/abs/2611.37140) · [PDF](https://arxiv.org/pdf/2611.37140) · [Code](https://github.com/OdeenChang/zhike-eval-audit) |
+| 2026-11-27 | **Pub2FedIE: Public biomedical adapter preparation for efficient federated clinical information extraction with large language models**<br><sub>Tianle Cao, Anran Li, Hua Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37057) · [PDF](https://arxiv.org/pdf/2611.37057) |
+| 2026-11-26 | **Collaboration through Diversity and Specialization via Orthogonality for Improved LoRA-based MoE**<br><sub>Fuli Qiao, Mehrdad Mahdavi</sub> | [arXiv](https://arxiv.org/abs/2611.36481) · [PDF](https://arxiv.org/pdf/2611.36481) |
+| 2026-11-26 | **LoRAccord: Label-Free Model Merging of LoRA Adapters for Vision-Language Models Trained on Data That Cannot Be Shared**<br><sub>Weiyue Li, Yiyang Zhang, Gabriel Azpitarte et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35640) · [PDF](https://arxiv.org/pdf/2611.35640) |
+| 2026-11-26 | **Which Signal Should Select a Compressed LLM? An Empirical Study of Pre- and Post-Recovery Selection in Block-Replacement Search**<br><sub>Yuefeng Xu, Jun Yu</sub> | [arXiv](https://arxiv.org/abs/2611.35558) · [PDF](https://arxiv.org/pdf/2611.35558) |
+| 2026-11-25 | **How Are Multi-Adapter LLM Serving Systems Evaluated? An Empirical Study of Baselines, Workloads and Artifacts in 62 Multi-LoRA Serving Papers**<br><sub>Georgii Kliukovkin</sub> | [arXiv](https://arxiv.org/abs/2611.35270) · [PDF](https://arxiv.org/pdf/2611.35270) · [Code](https://github.com/kliukovkin/multi-lora-serving-evaluation-study) |
 | 2026-11-25 | **Looped Models are Fast Multi-Token Predictors**<br><sub>Ayhan Suleymanzade, Sean McLeish, Sehoon Kim et al.</sub> | [arXiv](https://arxiv.org/abs/2611.33896) · [PDF](https://arxiv.org/pdf/2611.33896) |
 | 2026-11-24 | **LEGOSpec: A Composable and Efficient Framework for Speculative Draft Design and Training**<br><sub>Hanzhen Wang, Jiaming Xu, Guohao Dai</sub> | [arXiv](https://arxiv.org/abs/2611.33004) · [PDF](https://arxiv.org/pdf/2611.33004) |
 | 2026-11-24 | **Scaling Laws of Ensemble Uncertainty in Language Models**<br><sub>Siamak Ravanbakhsh, David Nitchi, Khang Ngo</sub> | [arXiv](https://arxiv.org/abs/2611.32801) · [PDF](https://arxiv.org/pdf/2611.32801) |

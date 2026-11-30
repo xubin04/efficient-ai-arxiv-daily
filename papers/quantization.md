@@ -4,10 +4,18 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-335 papers · newest submission first
+343 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-11-27 | **RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures**<br><sub>Minjae Choi, Seung-gyeom Kim, Sukmin Yun et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37751) · [PDF](https://arxiv.org/pdf/2611.37751) |
+| 2026-11-27 | **The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning**<br><sub>Yuyang Zhang, Baosong Fan</sub> | [arXiv](https://arxiv.org/abs/2611.37140) · [PDF](https://arxiv.org/pdf/2611.37140) · [Code](https://github.com/OdeenChang/zhike-eval-audit) |
+| 2026-11-27 | **Localizing and Fixing the Instability of Hadamard Rotations on 4-bit Vision Transformers**<br><sub>Keshan Yang, Xiaowen Duan, Zelin Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37100) · [PDF](https://arxiv.org/pdf/2611.37100) · [Code](https://github.com/kohillyang/SGHAQuant) |
+| 2026-11-27 | **WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs**<br><sub>Zedong Liu, Xinyang Ma, Man Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36893) · [PDF](https://arxiv.org/pdf/2611.36893) |
+| 2026-11-26 | **Diff4Diff: Differential Activation Quantization for Diffusion Transformers**<br><sub>Philippe Bich, Chiara Boretti, Hyun-Min Chang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36272) · [PDF](https://arxiv.org/pdf/2611.36272) · [Code](https://github.com/huawei-csl/MACaQ) |
+| 2026-11-26 | **CommitQuant: Commitment-Aware Quantization for Multimodal Diffusion Language Models**<br><sub>Jaehyuk Yeon, Donghyun Lee, Zhuowei Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35760) · [PDF](https://arxiv.org/pdf/2611.35760) |
+| 2026-11-26 | **Closed-Form Fisher-Guided Compression-Rate Allocation for Large Language Models**<br><sub>Hai-Long Nguyen, Sebastiaan B. H. C. Hofstee, Trung Thanh Nguyen et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35589) · [PDF](https://arxiv.org/pdf/2611.35589) |
+| 2026-11-25 | **ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion**<br><sub>Yingwei Song, Tony Zhu, Kelly Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35314) · [PDF](https://arxiv.org/pdf/2611.35314) · [Code](https://github.com/wrencanfly/ZenAttention) |
 | 2026-11-25 | **A Differential Computing Accelerator for LLM Inference Leveraging Bit-Slice Transition Sparsity**<br><sub>Yifan Wang, Zetao Guo, You Xiao et al.</sub> | [arXiv](https://arxiv.org/abs/2611.34630) · [PDF](https://arxiv.org/pdf/2611.34630) |
 | 2026-11-25 | **Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes**<br><sub>Hoonki Lee, Haechan Shin, Hyuntaek Jung et al.</sub> | [arXiv](https://arxiv.org/abs/2611.34402) · [PDF](https://arxiv.org/pdf/2611.34402) · [Code](https://github.com/hoonki2002/Any-Rate) |
 | 2026-11-24 | **JetDiffusion: Pushing the Speed Limits of Video Generation with NVFP4 Sparse Attention**<br><sub>Yulun Wu, Zihan Min, Minshen Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.33268) · [PDF](https://arxiv.org/pdf/2611.33268) |

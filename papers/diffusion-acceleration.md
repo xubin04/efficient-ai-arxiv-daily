@@ -4,10 +4,18 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=diffusion-acceleration)
 
-168 papers · newest submission first
+176 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-11-27 | **Learning Dual-Continuous-Time Schedules for Diffusion Caching**<br><sub>Ziyu Li, Zhanyang Jin, Yingxin Xie et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37710) · [PDF](https://arxiv.org/pdf/2611.37710) |
+| 2026-11-27 | **Conformal Cache: Reliable Proxy-Discrepancy Caching for Fast Generative Inference**<br><sub>Wenxiao Wu, Yukang Feng, Yachen Gao et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37574) · [PDF](https://arxiv.org/pdf/2611.37574) · [Code](https://github.com/Wu-Wenxiao/CCache) |
+| 2026-11-27 | **CH-Cache: Horizon-Aware Chebyshev-Hermite Feature Fusion for Training-Free Diffusion Acceleration**<br><sub>Hongzhe Wu, Junxiang Qiu, Shuo Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37217) · [PDF](https://arxiv.org/pdf/2611.37217) |
+| 2026-11-26 | **Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models**<br><sub>Vikhyath Kothamasu, Sandeep Kumar, Deepika Palagani</sub> | [arXiv](https://arxiv.org/abs/2611.36634) · [PDF](https://arxiv.org/pdf/2611.36634) |
+| 2026-11-26 | **SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents**<br><sub>Guanxi Lu, Young D. Kwon, Miles Williams et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36290) · [PDF](https://arxiv.org/pdf/2611.36290) |
+| 2026-11-26 | **TriDiT: Accelerating Video Editing via Dynamic Source Token Compression**<br><sub>Han Wu, Songhua Liu</sub> | [arXiv](https://arxiv.org/abs/2611.35927) · [PDF](https://arxiv.org/pdf/2611.35927) · [Code](https://github.com/Kimberley2006/TriDiT) |
+| 2026-11-26 | **DeltaStyle: Residual Reuse for Efficient Streaming Video Stylization**<br><sub>Naoto Nishida</sub> | [arXiv](https://arxiv.org/abs/2611.35664) · [PDF](https://arxiv.org/pdf/2611.35664) |
+| 2026-11-25 | **ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion**<br><sub>Yingwei Song, Tony Zhu, Kelly Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35314) · [PDF](https://arxiv.org/pdf/2611.35314) · [Code](https://github.com/wrencanfly/ZenAttention) |
 | 2026-11-25 | **LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE**<br><sub>Jiachen An, Sijie Zhao, Le Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.34912) · [PDF](https://arxiv.org/pdf/2611.34912) · [Code](https://github.com/MeiGen-AI/LiveVAE) |
 | 2026-11-25 | **TORE: Token-Wise Taylor Order Selection via Decomposed Residual Error Estimation for Diffusion Acceleration**<br><sub>Lei Tang, Baoquan Zhang, Yakun Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.34261) · [PDF](https://arxiv.org/pdf/2611.34261) |
 | 2026-11-25 | **Understanding Diffusion Acceleration: Methods, Trade-Offs, and Open Questions**<br><sub>Xiaofeng Mao, Fu-yun Wang, Le Zhuo et al.</sub> | [arXiv](https://arxiv.org/abs/2611.34056) · [PDF](https://arxiv.org/pdf/2611.34056) |
