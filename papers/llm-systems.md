@@ -4,10 +4,27 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-371 papers · newest submission first
+388 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-11-30 | **Beyond Pairwise Similarity: Efficient Token Compression via Spatiotemporal Basis Construction in Video Large Language Models**<br><sub>Jiale Xin, Ke Li, Jiayi Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41374) · [PDF](https://arxiv.org/pdf/2611.41374) |
+| 2026-11-30 | **IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving**<br><sub>Yuzheng Wang, Yilong Luo, Junhao Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41127) · [PDF](https://arxiv.org/pdf/2611.41127) |
+| 2026-11-30 | **AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays**<br><sub>Yunfan Cui, Kaixuan Zhang, Shuhao Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41045) · [PDF](https://arxiv.org/pdf/2611.41045) |
+| 2026-11-30 | **Synchronous Verified Semantic Caching: An Empirical Study**<br><sub>Chengyou Xin, Maryam Aly Mohamed Aly Abouelseoud</sub> | [arXiv](https://arxiv.org/abs/2611.40702) · [PDF](https://arxiv.org/pdf/2611.40702) · [Code](https://github.com/imxinchengyou/CacheVerifier) |
+| 2026-11-30 | **Accelerating Inference in Diffusion and Flow-Matching Models: A Cross-Task Survey from Sampling to System Execution**<br><sub>Huanlin Gao, Yantao Li, Shuting Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40667) · [PDF](https://arxiv.org/pdf/2611.40667) |
+| 2026-11-30 | **Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory**<br><sub>Arkapravo Ghosh, XinXin Wang, Shuhan Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40538) · [PDF](https://arxiv.org/pdf/2611.40538) |
+| 2026-11-30 | **KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches**<br><sub>Hangyu Liang, Zeyu Mi</sub> | [arXiv](https://arxiv.org/abs/2611.40469) · [PDF](https://arxiv.org/pdf/2611.40469) |
+| 2026-11-30 | **TAMER: Taming Write Amplification and Wear to Extend High-Bandwidth Flash Lifetime for LLM Serving**<br><sub>Yi Sun, Weikai Xu, Shuzhang Zhong et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40457) · [PDF](https://arxiv.org/pdf/2611.40457) |
+| 2026-11-30 | **PrefixChain: Compact Prefix Caching for Hybrid LLMs**<br><sub>Genglin Wang, Wangsong Yin, Liekang Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40264) · [PDF](https://arxiv.org/pdf/2611.40264) |
+| 2026-11-29 | **AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites**<br><sub>Hung-chun Lin, Ting-Wei Hsu, Ching-Lun Tai et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40049) · [PDF](https://arxiv.org/pdf/2611.40049) |
+| 2026-11-29 | **PaSM: Parsimonious Certified Routing for Trustworthy Serving of Merged Language Models**<br><sub>Chong Tian, Chenxu Yang, Junyi Guan et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39813) · [PDF](https://arxiv.org/pdf/2611.39813) |
+| 2026-11-29 | **Omni-modal Compression can be Surprisingly Simple**<br><sub>Zhiyuan Liang, Pengcheng Wang, Jianyu Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39519) · [PDF](https://arxiv.org/pdf/2611.39519) · [Code](https://github.com/jerryliang24/Simple-Omni-Compression) |
+| 2026-11-29 | **FastDC: Efficient Execution of Hallucination Detection and Correction for Large Language Models**<br><sub>Jiangneng Li, Xianzhi Zeng, Peiqi Yin et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39311) · [PDF](https://arxiv.org/pdf/2611.39311) |
+| 2026-11-29 | **NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding**<br><sub>Simon Kurz, Sebastian Buschjäger, Basile Lewandowski et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39201) · [PDF](https://arxiv.org/pdf/2611.39201) |
+| 2026-11-28 | **Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs**<br><sub>Minseok Shin</sub> | [arXiv](https://arxiv.org/abs/2611.38968) · [PDF](https://arxiv.org/pdf/2611.38968) · [Code](https://github.com/skytinstone/hybridquant) |
+| 2026-11-28 | **JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference**<br><sub>Zijian Wen, Liangkun Chen, Jiamin Cao et al.</sub> | [arXiv](https://arxiv.org/abs/2611.38629) · [PDF](https://arxiv.org/pdf/2611.38629) · [Code](https://github.com/Wenz0101/JS2) |
+| 2026-11-28 | **AdaTree: Serving-Aware Adaptive Tree Construction for Speculative Decoding**<br><sub>Soohyun Cha, Jungi Lee, Jaewoong Sim</sub> | [arXiv](https://arxiv.org/abs/2611.38572) · [PDF](https://arxiv.org/pdf/2611.38572) |
 | 2026-11-27 | **PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090**<br><sub>Stephen Chung, Wenyu Du</sub> | [arXiv](https://arxiv.org/abs/2611.37942) · [PDF](https://arxiv.org/pdf/2611.37942) |
 | 2026-11-27 | **Monitoring Activations for Real-Time Detection of Cyber Misuse**<br><sub>Carlo Alfano, Adam Stein, Neil Gollapudi et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37857) · [PDF](https://arxiv.org/pdf/2611.37857) |
 | 2026-11-27 | **Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution**<br><sub>Haojia Zhang, Hanzhi Xun, Yang Ou et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37738) · [PDF](https://arxiv.org/pdf/2611.37738) |

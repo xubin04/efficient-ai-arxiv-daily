@@ -4,10 +4,21 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-343 papers · newest submission first
+354 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-11-30 | **KLI-Quant: Task-Sensitive W4A4 Quantization for Diffusion Models via Decoupled Activation and Weight Error Control**<br><sub>Mo Song, Sen Dong, Ruiliang Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40827) · [PDF](https://arxiv.org/pdf/2611.40827) |
+| 2026-11-30 | **Accelerating Inference in Diffusion and Flow-Matching Models: A Cross-Task Survey from Sampling to System Execution**<br><sub>Huanlin Gao, Yantao Li, Shuting Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40667) · [PDF](https://arxiv.org/pdf/2611.40667) |
+| 2026-11-30 | **SelfQuant: How Language Models Quantize Themselves Under a Fixed Memory Budget**<br><sub>Linghua Zhang, Yunhe Li</sub> | [arXiv](https://arxiv.org/abs/2611.40586) · [PDF](https://arxiv.org/pdf/2611.40586) |
+| 2026-11-30 | **KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches**<br><sub>Hangyu Liang, Zeyu Mi</sub> | [arXiv](https://arxiv.org/abs/2611.40469) · [PDF](https://arxiv.org/pdf/2611.40469) |
+| 2026-11-29 | **NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding**<br><sub>Simon Kurz, Sebastian Buschjäger, Basile Lewandowski et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39201) · [PDF](https://arxiv.org/pdf/2611.39201) |
+| 2026-11-29 | **CMPQ: Compensatory Quantization via Input-Aware Hessian Damping**<br><sub>Deng Pan, Grigorii Khvatskii, Xiaobao Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39190) · [PDF](https://arxiv.org/pdf/2611.39190) |
+| 2026-11-28 | **ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models**<br><sub>Yingwei Song, Tony Zhu, Kelly Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39144) · [PDF](https://arxiv.org/pdf/2611.39144) · [Code](https://github.com/wrencanfly/ZenMargin) |
+| 2026-11-28 | **A Link Budget for Learning: What Multi Datacenter Training Needs from Long Haul Fiber**<br><sub>Pranav Reddy</sub> | [arXiv](https://arxiv.org/abs/2611.39038) · [PDF](https://arxiv.org/pdf/2611.39038) |
+| 2026-11-28 | **Reducing Memory Traffic in FP4 LLM Training**<br><sub>Chandra Sekhar Mummidi, Sandip Kundu</sub> | [arXiv](https://arxiv.org/abs/2611.39032) · [PDF](https://arxiv.org/pdf/2611.39032) |
+| 2026-11-28 | **Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs**<br><sub>Minseok Shin</sub> | [arXiv](https://arxiv.org/abs/2611.38968) · [PDF](https://arxiv.org/pdf/2611.38968) · [Code](https://github.com/skytinstone/hybridquant) |
+| 2026-11-28 | **BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization**<br><sub>Weiye Yuan, Xue Yuan</sub> | [arXiv](https://arxiv.org/abs/2611.38614) · [PDF](https://arxiv.org/pdf/2611.38614) |
 | 2026-11-27 | **RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures**<br><sub>Minjae Choi, Seung-gyeom Kim, Sukmin Yun et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37751) · [PDF](https://arxiv.org/pdf/2611.37751) |
 | 2026-11-27 | **The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning**<br><sub>Yuyang Zhang, Baosong Fan</sub> | [arXiv](https://arxiv.org/abs/2611.37140) · [PDF](https://arxiv.org/pdf/2611.37140) · [Code](https://github.com/OdeenChang/zhike-eval-audit) |
 | 2026-11-27 | **Localizing and Fixing the Instability of Hadamard Rotations on 4-bit Vision Transformers**<br><sub>Keshan Yang, Xiaowen Duan, Zelin Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37100) · [PDF](https://arxiv.org/pdf/2611.37100) · [Code](https://github.com/kohillyang/SGHAQuant) |

@@ -4,10 +4,28 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-347 papers · newest submission first
+365 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-11-30 | **Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference**<br><sub>Riccardo Zaccone, Avi Trost, Martín Bravo et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41819) · [PDF](https://arxiv.org/pdf/2611.41819) |
+| 2026-11-30 | **From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs**<br><sub>Jiaqi Li, Guangming Wang, Shuntian Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41777) · [PDF](https://arxiv.org/pdf/2611.41777) · [Code](https://github.com/JiaqiLi404/TEC) |
+| 2026-11-30 | **ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression**<br><sub>Daehyeon Choi, Sangwoo Youn, Chanho Park et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41446) · [PDF](https://arxiv.org/pdf/2611.41446) |
+| 2026-11-30 | **HeadMem: Turning an LLM&#x27;s Retrieval Heads into a Compact Memory for Later Question**<br><sub>Qingsen Ma, Dianyun Wang, Jiahong Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41395) · [PDF](https://arxiv.org/pdf/2611.41395) |
+| 2026-11-30 | **IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving**<br><sub>Yuzheng Wang, Yilong Luo, Junhao Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41127) · [PDF](https://arxiv.org/pdf/2611.41127) |
+| 2026-11-30 | **Bridging the Modality Gap in KV-Cache Communication via Visually Conditioned Planning**<br><sub>Tiancheng Li, Qingyong Li, Minze Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40679) · [PDF](https://arxiv.org/pdf/2611.40679) |
+| 2026-11-30 | **EnLA: Enriching Linear Attention for Diffusion Transformers**<br><sub>Soumya Banerjee, Vinay Kumar Verma, Xiang Cheng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40678) · [PDF](https://arxiv.org/pdf/2611.40678) |
+| 2026-11-30 | **Accelerating Inference in Diffusion and Flow-Matching Models: A Cross-Task Survey from Sampling to System Execution**<br><sub>Huanlin Gao, Yantao Li, Shuting Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40667) · [PDF](https://arxiv.org/pdf/2611.40667) |
+| 2026-11-30 | **KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches**<br><sub>Hangyu Liang, Zeyu Mi</sub> | [arXiv](https://arxiv.org/abs/2611.40469) · [PDF](https://arxiv.org/pdf/2611.40469) |
+| 2026-11-30 | **PrefixChain: Compact Prefix Caching for Hybrid LLMs**<br><sub>Genglin Wang, Wangsong Yin, Liekang Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40264) · [PDF](https://arxiv.org/pdf/2611.40264) |
+| 2026-11-29 | **Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding**<br><sub>Chao Fang, Xiaodong Liu, Robin Geens et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39994) · [PDF](https://arxiv.org/pdf/2611.39994) |
+| 2026-11-29 | **RAVEL-KV: Request-Level Analysis of Violation Events in KV-Cache Compression**<br><sub>Saim Rehman, Muhammad Shafique</sub> | [arXiv](https://arxiv.org/abs/2611.39925) · [PDF](https://arxiv.org/pdf/2611.39925) |
+| 2026-11-29 | **HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference**<br><sub>Tenghao Zhao, Shuzhang Zhong, HongKai Liao et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39751) · [PDF](https://arxiv.org/pdf/2611.39751) |
+| 2026-11-29 | **LoSpAttn: Fast Training-Free Hybrid Attention for Vision and Diffusion Transformers**<br><sub>J Karthik Palaniappann, Akshay Kiran Jose, Anvitha Vinod et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39521) · [PDF](https://arxiv.org/pdf/2611.39521) · [Code](https://github.com/J-Karthik-palaniappan/LospAttn) |
+| 2026-11-28 | **Average-Case Lower Bounds For Sparse-Attention LLMs (Or: Why Open-Source LLMs Are Falling Behind?)**<br><sub>Youlong Ding</sub> | [arXiv](https://arxiv.org/abs/2611.39147) · [PDF](https://arxiv.org/pdf/2611.39147) |
+| 2026-11-28 | **Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs**<br><sub>Minseok Shin</sub> | [arXiv](https://arxiv.org/abs/2611.38968) · [PDF](https://arxiv.org/pdf/2611.38968) · [Code](https://github.com/skytinstone/hybridquant) |
+| 2026-11-28 | **Tetris: Accelerating Composable Test-Time Scaling on GPU-PIM Systems via Adaptive Mapping, Control, and Memory Management**<br><sub>Shengxuan Qiu, Haochen Huang, Tenghao Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2611.38943) · [PDF](https://arxiv.org/pdf/2611.38943) |
+| 2026-11-27 | **Sparse Attention with Entropy-Triggered KV Refresh**<br><sub>Yilin Guan, Sungwon Kim, Tianjian Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.38285) · [PDF](https://arxiv.org/pdf/2611.38285) |
 | 2026-11-27 | **The Role of Recurrent Memory in Event-Based Vision**<br><sub>Xiao Xiang, Johan Lindqvist, Tim Brockmeyer et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37880) · [PDF](https://arxiv.org/pdf/2611.37880) |
 | 2026-11-27 | **SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation**<br><sub>Junsong Chen, Shuchen Xue, Yitong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37711) · [PDF](https://arxiv.org/pdf/2611.37711) |
 | 2026-11-27 | **Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning**<br><sub>Md Salman Shamil, Md Adnan Arefeen</sub> | [arXiv](https://arxiv.org/abs/2611.37419) · [PDF](https://arxiv.org/pdf/2611.37419) |

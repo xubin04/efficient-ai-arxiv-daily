@@ -4,10 +4,16 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-207 papers · newest submission first
+213 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-11-30 | **ReCue: Hidden-State Recycling for Vision-Language Speculative Decoding**<br><sub>Ziyang Ma, Zihong Zhang, Lefei Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40301) · [PDF](https://arxiv.org/pdf/2611.40301) · [Code](https://github.com/whucs21Mzy/ReCue) |
+| 2026-11-29 | **Forget Faster, Think Shorter: Efficient Reasoning from Recurrent Memory in Hybrid Language Models**<br><sub>Md Jueal Mia, M. Hadi Amini</sub> | [arXiv](https://arxiv.org/abs/2611.40077) · [PDF](https://arxiv.org/pdf/2611.40077) |
+| 2026-11-29 | **Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding**<br><sub>Chao Fang, Xiaodong Liu, Robin Geens et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39994) · [PDF](https://arxiv.org/pdf/2611.39994) |
+| 2026-11-28 | **Tetris: Accelerating Composable Test-Time Scaling on GPU-PIM Systems via Adaptive Mapping, Control, and Memory Management**<br><sub>Shengxuan Qiu, Haochen Huang, Tenghao Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2611.38943) · [PDF](https://arxiv.org/pdf/2611.38943) |
+| 2026-11-28 | **JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference**<br><sub>Zijian Wen, Liangkun Chen, Jiamin Cao et al.</sub> | [arXiv](https://arxiv.org/abs/2611.38629) · [PDF](https://arxiv.org/pdf/2611.38629) · [Code](https://github.com/Wenz0101/JS2) |
+| 2026-11-28 | **AdaTree: Serving-Aware Adaptive Tree Construction for Speculative Decoding**<br><sub>Soohyun Cha, Jungi Lee, Jaewoong Sim</sub> | [arXiv](https://arxiv.org/abs/2611.38572) · [PDF](https://arxiv.org/pdf/2611.38572) |
 | 2026-11-26 | **Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models**<br><sub>Vikhyath Kothamasu, Sandeep Kumar, Deepika Palagani</sub> | [arXiv](https://arxiv.org/abs/2611.36634) · [PDF](https://arxiv.org/pdf/2611.36634) |
 | 2026-11-26 | **SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents**<br><sub>Guanxi Lu, Young D. Kwon, Miles Williams et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36290) · [PDF](https://arxiv.org/pdf/2611.36290) |
 | 2026-11-26 | **Think More or Look Again? Training-Free Test-Time Scaling for Multi-Image Medical Reasoning**<br><sub>Ali Khoramfar, Mohammad Mahdi Salmani-Zarchi, Mohammad Javad Dousti et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36166) · [PDF](https://arxiv.org/pdf/2611.36166) |

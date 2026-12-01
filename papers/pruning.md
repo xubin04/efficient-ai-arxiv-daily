@@ -4,10 +4,21 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-306 papers · newest submission first
+317 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-11-30 | **Scaling Mixture-of-Experts Image Generators with Better Representations**<br><sub>Junchen Liu, Wei Xiong, Ruofan Liang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41781) · [PDF](https://arxiv.org/pdf/2611.41781) |
+| 2026-11-30 | **From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs**<br><sub>Jiaqi Li, Guangming Wang, Shuntian Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41777) · [PDF](https://arxiv.org/pdf/2611.41777) · [Code](https://github.com/JiaqiLi404/TEC) |
+| 2026-11-30 | **Beyond Pairwise Similarity: Efficient Token Compression via Spatiotemporal Basis Construction in Video Large Language Models**<br><sub>Jiale Xin, Ke Li, Jiayi Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41374) · [PDF](https://arxiv.org/pdf/2611.41374) |
+| 2026-11-30 | **Exceeding Structural Pruning for Diffusion Transformers without Training**<br><sub>Peizhen Zhang, Ziang Wu, Yang Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40797) · [PDF](https://arxiv.org/pdf/2611.40797) |
+| 2026-11-30 | **Accelerating Inference in Diffusion and Flow-Matching Models: A Cross-Task Survey from Sampling to System Execution**<br><sub>Huanlin Gao, Yantao Li, Shuting Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40667) · [PDF](https://arxiv.org/pdf/2611.40667) |
+| 2026-11-30 | **PruneCheck: Closed-Loop Selection for Safe Pruning of Vision-Language-Action Policies**<br><sub>Duy Tran Thanh, Thien-Phuc Doan, Long Nguyen-Vu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40453) · [PDF](https://arxiv.org/pdf/2611.40453) |
+| 2026-11-29 | **Can LLMs Recover Visual Evidence Lost to Token Compression?**<br><sub>Zhiyao Lin, Emily Parker, Yucheng Shen et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40030) · [PDF](https://arxiv.org/pdf/2611.40030) |
+| 2026-11-29 | **LoSpAttn: Fast Training-Free Hybrid Attention for Vision and Diffusion Transformers**<br><sub>J Karthik Palaniappann, Akshay Kiran Jose, Anvitha Vinod et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39521) · [PDF](https://arxiv.org/pdf/2611.39521) · [Code](https://github.com/J-Karthik-palaniappan/LospAttn) |
+| 2026-11-29 | **Dynamic Hybrid Sparse Pruning via Fine-grained Sensitivity Allocation for Large Language Models**<br><sub>Dinghao Li, Junhao Liu, Yao Zhou</sub> | [arXiv](https://arxiv.org/abs/2611.39240) · [PDF](https://arxiv.org/pdf/2611.39240) |
+| 2026-11-29 | **CORA: Geometry- and Question-Aware Token Pruning for Multi-View 3D Reasoning in VLMs**<br><sub>Nitish Shukla, Nhat-Tan Bui, Surgan Jandial et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39210) · [PDF](https://arxiv.org/pdf/2611.39210) |
+| 2026-11-28 | **Average-Case Lower Bounds For Sparse-Attention LLMs (Or: Why Open-Source LLMs Are Falling Behind?)**<br><sub>Youlong Ding</sub> | [arXiv](https://arxiv.org/abs/2611.39147) · [PDF](https://arxiv.org/pdf/2611.39147) |
 | 2026-11-27 | **Scaling Laws for LLM Memory Sparsity**<br><sub>Maciej Stefaniak, Romain Lepert, Mart Van Baalen et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37471) · [PDF](https://arxiv.org/pdf/2611.37471) |
 | 2026-11-27 | **Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning**<br><sub>Md Salman Shamil, Md Adnan Arefeen</sub> | [arXiv](https://arxiv.org/abs/2611.37419) · [PDF](https://arxiv.org/pdf/2611.37419) |
 | 2026-11-26 | **SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents**<br><sub>Guanxi Lu, Young D. Kwon, Miles Williams et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36290) · [PDF](https://arxiv.org/pdf/2611.36290) |

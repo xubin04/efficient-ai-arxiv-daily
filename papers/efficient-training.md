@@ -4,10 +4,13 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-226 papers · newest submission first
+229 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-11-30 | **LiT: Towards Efficient Training for Continual Learning Intelligence**<br><sub>Jingdi Lei, Di Zhang, Zhanqiu Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41224) · [PDF](https://arxiv.org/pdf/2611.41224) |
+| 2026-11-30 | **DAWN: Regression and Flow Matching on LoRA-Tuned DINOv3 for Thermal-to-Visible Drone Imagery**<br><sub>Chaitanya Dumbre, Rachit Udaseen, Trupti Baraskar</sub> | [arXiv](https://arxiv.org/abs/2611.40261) · [PDF](https://arxiv.org/pdf/2611.40261) |
+| 2026-11-29 | **Sparse Evidence, Decoupled Decisions: Task-Completion Attacks and Decision-Aligned Defenses for Video LLMs**<br><sub>Chao Pan, Hongrui Wang, Jiaqi Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39624) · [PDF](https://arxiv.org/pdf/2611.39624) · [Code](https://github.com/fzjcdt/iscg-dtt) |
 | 2026-11-27 | **SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation**<br><sub>Junsong Chen, Shuchen Xue, Yitong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37711) · [PDF](https://arxiv.org/pdf/2611.37711) |
 | 2026-11-27 | **The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning**<br><sub>Yuyang Zhang, Baosong Fan</sub> | [arXiv](https://arxiv.org/abs/2611.37140) · [PDF](https://arxiv.org/pdf/2611.37140) · [Code](https://github.com/OdeenChang/zhike-eval-audit) |
 | 2026-11-27 | **Pub2FedIE: Public biomedical adapter preparation for efficient federated clinical information extraction with large language models**<br><sub>Tianle Cao, Anran Li, Hua Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37057) · [PDF](https://arxiv.org/pdf/2611.37057) |

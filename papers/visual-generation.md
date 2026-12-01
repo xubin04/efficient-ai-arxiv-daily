@@ -4,14 +4,27 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-309 papers · newest submission first
+322 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-11-30 | **LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control**<br><sub>Shu Han, Bohan Li, Shuaiwei Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41903) · [PDF](https://arxiv.org/pdf/2611.41903) |
+| 2026-11-30 | **Scaling Mixture-of-Experts Image Generators with Better Representations**<br><sub>Junchen Liu, Wei Xiong, Ruofan Liang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41781) · [PDF](https://arxiv.org/pdf/2611.41781) |
+| 2026-11-30 | **Unlearning at the Starting Line: Adversarial Noise Unlearning for One-Step Diffusion Models**<br><sub>Arian Komaei Komae, Seyed Amir Kasaei, Matin Ghiasi et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41004) · [PDF](https://arxiv.org/pdf/2611.41004) |
+| 2026-11-30 | **OTTER: One-Step Teacher-Free Image Restoration via Nonparametric Score Distillation**<br><sub>Seungho Choi, Sanglim Han, Victoria Vesna et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40957) · [PDF](https://arxiv.org/pdf/2611.40957) |
+| 2026-11-30 | **KLI-Quant: Task-Sensitive W4A4 Quantization for Diffusion Models via Decoupled Activation and Weight Error Control**<br><sub>Mo Song, Sen Dong, Ruiliang Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40827) · [PDF](https://arxiv.org/pdf/2611.40827) |
+| 2026-11-30 | **Exceeding Structural Pruning for Diffusion Transformers without Training**<br><sub>Peizhen Zhang, Ziang Wu, Yang Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40797) · [PDF](https://arxiv.org/pdf/2611.40797) |
+| 2026-11-30 | **DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes**<br><sub>Jiayi Xu, Zekai Gu, Yingshuang Zou et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40556) · [PDF](https://arxiv.org/pdf/2611.40556) |
+| 2026-11-29 | **Pegas: Perceptually Guided Heuristics for Accelerating Diffusion-based Video Streaming**<br><sub>Henry Kam, Bingxuan Li, Colin Groth et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40169) · [PDF](https://arxiv.org/pdf/2611.40169) |
+| 2026-11-29 | **TSD: Few-Step Video Diffusion with Temporal Subspace Distillation**<br><sub>Ziyi Yang, Yi-Hua Huang, Chirui Chang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39940) · [PDF](https://arxiv.org/pdf/2611.39940) |
+| 2026-11-29 | **RefocusCraft: Unified Video Refocusing via CoC-Guided State Transitions**<br><sub>Jialiang Feng, Shengxin Liu, Yong Du et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39933) · [PDF](https://arxiv.org/pdf/2611.39933) |
+| 2026-11-29 | **Rethinking On-Policy Distillation in Diffusion Models: Phenomenology and Insights**<br><sub>Wei Chow, XiuYu Zhang, Yuxiang Wei et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39838) · [PDF](https://arxiv.org/pdf/2611.39838) |
+| 2026-11-29 | **CineCoder: Training Visual Coding Agents via Agentic RL for Consistent Multi-Shot Video Generation**<br><sub>Zexuan Yan, Yue Ma, Linfeng Zhang</sub> | [arXiv](https://arxiv.org/abs/2611.39699) · [PDF](https://arxiv.org/pdf/2611.39699) |
 | 2026-11-27 | **SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation**<br><sub>Junsong Chen, Shuchen Xue, Yitong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37711) · [PDF](https://arxiv.org/pdf/2611.37711) |
 | 2026-11-27 | **Conformal Cache: Reliable Proxy-Discrepancy Caching for Fast Generative Inference**<br><sub>Wenxiao Wu, Yukang Feng, Yachen Gao et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37574) · [PDF](https://arxiv.org/pdf/2611.37574) · [Code](https://github.com/Wu-Wenxiao/CCache) |
 | 2026-11-27 | **CH-Cache: Horizon-Aware Chebyshev-Hermite Feature Fusion for Training-Free Diffusion Acceleration**<br><sub>Hongzhe Wu, Junxiang Qiu, Shuo Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37217) · [PDF](https://arxiv.org/pdf/2611.37217) |
 | 2026-11-26 | **Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models**<br><sub>Vikhyath Kothamasu, Sandeep Kumar, Deepika Palagani</sub> | [arXiv](https://arxiv.org/abs/2611.36634) · [PDF](https://arxiv.org/pdf/2611.36634) |
+| 2026-11-26 | **Anisotropic Feature Caching for Training-Free Long Video Generation**<br><sub>Yuze Wu, Yuhan Chen, Sujio Cheng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.38065) · [PDF](https://arxiv.org/pdf/2611.38065) |
 | 2026-11-26 | **What to Practice and What to Trust: An Empirical Study of Data Choices in Text-to-Image Distillation**<br><sub>Zhao Wang, Chenghao Liu, Junxiang Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35665) · [PDF](https://arxiv.org/pdf/2611.35665) |
 | 2026-11-26 | **IndoorMem: Floorplan as Spatial Scaffold for Consistent Indoor Video Worlds**<br><sub>Jia Li, Yihang Chen, Han Yan et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35610) · [PDF](https://arxiv.org/pdf/2611.35610) |
 | 2026-11-25 | **ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion**<br><sub>Yingwei Song, Tony Zhu, Kelly Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.35314) · [PDF](https://arxiv.org/pdf/2611.35314) · [Code](https://github.com/wrencanfly/ZenAttention) |
