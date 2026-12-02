@@ -4,10 +4,14 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-213 papers · newest submission first
+217 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-01 | **RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding**<br><sub>Yunhao Wang, Hongyu Zhao, Zhenjia Mo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01990) · [PDF](https://arxiv.org/pdf/2612.01990) |
+| 2026-12-01 | **Prompt-Based Speculative Decoding for Grammatical Error Correction**<br><sub>Ryszard Staruch, Filip Graliński</sub> | [arXiv](https://arxiv.org/abs/2612.01605) · [PDF](https://arxiv.org/pdf/2612.01605) · [Code](https://github.com/richardxoldman/gec-speculative-decoding) |
+| 2026-12-01 | **Redraft, Don&#x27;t Resample: When Test-Time Compute Scales in Generative 3D Reconstruction**<br><sub>Xinrun Li, Jianyun Xu, Xingliang Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01457) · [PDF](https://arxiv.org/pdf/2612.01457) |
+| 2026-11-30 | **Scaling Proactive Compute: When Agents Anticipate the Task**<br><sub>Shayan Talaei, Gino Chiaranaipanich, Amirreza Zeinali et al.</sub> | [arXiv](https://arxiv.org/abs/2612.00191) · [PDF](https://arxiv.org/pdf/2612.00191) |
 | 2026-11-30 | **ReCue: Hidden-State Recycling for Vision-Language Speculative Decoding**<br><sub>Ziyang Ma, Zihong Zhang, Lefei Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40301) · [PDF](https://arxiv.org/pdf/2611.40301) · [Code](https://github.com/whucs21Mzy/ReCue) |
 | 2026-11-29 | **Forget Faster, Think Shorter: Efficient Reasoning from Recurrent Memory in Hybrid Language Models**<br><sub>Md Jueal Mia, M. Hadi Amini</sub> | [arXiv](https://arxiv.org/abs/2611.40077) · [PDF](https://arxiv.org/pdf/2611.40077) |
 | 2026-11-29 | **Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding**<br><sub>Chao Fang, Xiaodong Liu, Robin Geens et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39994) · [PDF](https://arxiv.org/pdf/2611.39994) |

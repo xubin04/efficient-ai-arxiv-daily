@@ -4,10 +4,18 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-354 papers · newest submission first
+362 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-01 | **SCORE: Turning Quantization Perturbations into Multimodal Alignment Gains through Dynamic Routing**<br><sub>Guoqiang Yang, Yuedong Tan</sub> | [arXiv](https://arxiv.org/abs/2612.02106) · [PDF](https://arxiv.org/pdf/2612.02106) |
+| 2026-12-01 | **SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference**<br><sub>Lijie Yang, Tri Dao, Ravi Netravali et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02036) · [PDF](https://arxiv.org/pdf/2612.02036) |
+| 2026-12-01 | **Measured Once: How Far Do Visual-Token Reduction Speedups Travel Across Hardware?**<br><sub>Syed Ahad, Safi Haider Rizvi, Muhammad Rizwan Tahir et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01766) · [PDF](https://arxiv.org/pdf/2612.01766) |
+| 2026-12-01 | **BitState: Language Modeling with Binary Parameters and Discrete States**<br><sub>Shiguang Wu, Quanming Yao</sub> | [arXiv](https://arxiv.org/abs/2612.01664) · [PDF](https://arxiv.org/pdf/2612.01664) |
+| 2026-12-01 | **Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization**<br><sub>Yun Ye, Zhaoqi Wu, Xueshu Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01389) · [PDF](https://arxiv.org/pdf/2612.01389) · [Code](https://github.com/intel-samples/AACL-2026-Greedy-Hadamard-Alignment-Quantization) |
+| 2026-12-01 | **NeuroBlu Medication Insights Model: Expert-Reviewed LLM Pre-Annotation and Quantization for Efficient Medication Extraction from Clinical Notes**<br><sub>Deepali Kulkarni, Amey Girdhari, Padmagirisan Sai Subramanian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01198) · [PDF](https://arxiv.org/pdf/2612.01198) |
+| 2026-12-01 | **Direct, Proxy, or Joint? Tracing Compression-Induced Fairness Drift in LLMs with Harsanyi Interactions**<br><sub>Lingfeng Zhang, Min Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.01009) · [PDF](https://arxiv.org/pdf/2612.01009) · [Code](https://github.com/LingfengZhang98/FairDrift) |
+| 2026-11-30 | **Quantization Everywhere with Rotated Fourier Surrogate**<br><sub>Tianyi Chen, Sihan Chen, Xiaoyi Qu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.00568) · [PDF](https://arxiv.org/pdf/2612.00568) |
 | 2026-11-30 | **KLI-Quant: Task-Sensitive W4A4 Quantization for Diffusion Models via Decoupled Activation and Weight Error Control**<br><sub>Mo Song, Sen Dong, Ruiliang Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40827) · [PDF](https://arxiv.org/pdf/2611.40827) |
 | 2026-11-30 | **Accelerating Inference in Diffusion and Flow-Matching Models: A Cross-Task Survey from Sampling to System Execution**<br><sub>Huanlin Gao, Yantao Li, Shuting Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40667) · [PDF](https://arxiv.org/pdf/2611.40667) |
 | 2026-11-30 | **SelfQuant: How Language Models Quantize Themselves Under a Fixed Memory Budget**<br><sub>Linghua Zhang, Yunhe Li</sub> | [arXiv](https://arxiv.org/abs/2611.40586) · [PDF](https://arxiv.org/pdf/2611.40586) |

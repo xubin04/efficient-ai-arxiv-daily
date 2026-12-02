@@ -4,10 +4,12 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=diffusion-acceleration)
 
-181 papers · newest submission first
+183 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-01 | **Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers**<br><sub>Shangye Song, Yun Sing Koh, Xinyu Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.02451) · [PDF](https://arxiv.org/pdf/2612.02451) |
+| 2026-11-30 | **HERON: Electrocardiogram Reconstruction from Photoplethysmography with Multimodal Conditioning**<br><sub>Shuitsu Koyama, Shuntaro Suzuki, Shunya Nagashima</sub> | [arXiv](https://arxiv.org/abs/2612.00225) · [PDF](https://arxiv.org/pdf/2612.00225) |
 | 2026-11-30 | **Accelerating Inference in Diffusion and Flow-Matching Models: A Cross-Task Survey from Sampling to System Execution**<br><sub>Huanlin Gao, Yantao Li, Shuting Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40667) · [PDF](https://arxiv.org/pdf/2611.40667) |
 | 2026-11-29 | **Pegas: Perceptually Guided Heuristics for Accelerating Diffusion-based Video Streaming**<br><sub>Henry Kam, Bingxuan Li, Colin Groth et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40169) · [PDF](https://arxiv.org/pdf/2611.40169) |
 | 2026-11-29 | **FastLayered: Training-Free Acceleration for Image-to-Layer Generation via Composite-Guided Velocity Calibration**<br><sub>Changwang Mei, Peisong Wang, Meng Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39707) · [PDF](https://arxiv.org/pdf/2611.39707) |

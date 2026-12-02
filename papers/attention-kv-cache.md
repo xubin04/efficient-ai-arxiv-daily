@@ -4,10 +4,18 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-365 papers · newest submission first
+373 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-01 | **SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents**<br><sub>Minkyeong Jeon, Seokju Cho, Eunju Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02447) · [PDF](https://arxiv.org/pdf/2612.02447) |
+| 2026-12-01 | **Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference**<br><sub>Marc Neumann</sub> | [arXiv](https://arxiv.org/abs/2612.02368) · [PDF](https://arxiv.org/pdf/2612.02368) |
+| 2026-12-01 | **Anchor: Amortized KV-Cache Compaction for Procedural Skills**<br><sub>Weixing Wang, Kexin Wang, Benjamin Bergner et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02283) · [PDF](https://arxiv.org/pdf/2612.02283) |
+| 2026-12-01 | **SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference**<br><sub>Lijie Yang, Tri Dao, Ravi Netravali et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02036) · [PDF](https://arxiv.org/pdf/2612.02036) |
+| 2026-12-01 | **Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation**<br><sub>Zheng Liu, Kaixin Huang, Jiaxi Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01823) · [PDF](https://arxiv.org/pdf/2612.01823) |
+| 2026-12-01 | **CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling**<br><sub>Yanting Chen, Shijie Yu, Leyi Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01288) · [PDF](https://arxiv.org/pdf/2612.01288) |
+| 2026-12-01 | **Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs**<br><sub>Janis Zenkner, Christian Bartelt, Markus Herre et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01168) · [PDF](https://arxiv.org/pdf/2612.01168) |
+| 2026-12-01 | **Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt**<br><sub>Hriday Ampavatina, Magdalini Eirinaki</sub> | [arXiv](https://arxiv.org/abs/2612.00909) · [PDF](https://arxiv.org/pdf/2612.00909) · [Code](https://github.com/hriday1231/agent-kv-eviction) |
 | 2026-11-30 | **Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference**<br><sub>Riccardo Zaccone, Avi Trost, Martín Bravo et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41819) · [PDF](https://arxiv.org/pdf/2611.41819) |
 | 2026-11-30 | **From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs**<br><sub>Jiaqi Li, Guangming Wang, Shuntian Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41777) · [PDF](https://arxiv.org/pdf/2611.41777) · [Code](https://github.com/JiaqiLi404/TEC) |
 | 2026-11-30 | **ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression**<br><sub>Daehyeon Choi, Sangwoo Youn, Chanho Park et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41446) · [PDF](https://arxiv.org/pdf/2611.41446) |

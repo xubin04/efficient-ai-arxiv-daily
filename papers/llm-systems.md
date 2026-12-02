@@ -4,10 +4,19 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-388 papers · newest submission first
+397 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-01 | **Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking**<br><sub>Lei Huang, Jingrong Xie, Peiying Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02056) · [PDF](https://arxiv.org/pdf/2612.02056) |
+| 2026-12-01 | **SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference**<br><sub>Lijie Yang, Tri Dao, Ravi Netravali et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02036) · [PDF](https://arxiv.org/pdf/2612.02036) |
+| 2026-12-01 | **SERA: Coupling Representative Selection and Budget Allocation for Video Token Compression**<br><sub>Yangjian Chen, Yiting Wang, Libin Ma et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01812) · [PDF](https://arxiv.org/pdf/2612.01812) |
+| 2026-12-01 | **Emotion-Disentangled Memory Management Framework for LLM Agents**<br><sub>Peng Liu, Jihao Zhao, Zhen Tao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01725) · [PDF](https://arxiv.org/pdf/2612.01725) |
+| 2026-12-01 | **CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling**<br><sub>Yanting Chen, Shijie Yu, Leyi Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01288) · [PDF](https://arxiv.org/pdf/2612.01288) |
+| 2026-12-01 | **NeuroBlu Medication Insights Model: Expert-Reviewed LLM Pre-Annotation and Quantization for Efficient Medication Extraction from Clinical Notes**<br><sub>Deepali Kulkarni, Amey Girdhari, Padmagirisan Sai Subramanian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01198) · [PDF](https://arxiv.org/pdf/2612.01198) |
+| 2026-12-01 | **Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency**<br><sub>Bhavya Yajush Awasthi, Amit Khaparde</sub> | [arXiv](https://arxiv.org/abs/2612.01130) · [PDF](https://arxiv.org/pdf/2612.01130) |
+| 2026-12-01 | **CAR-KV: Conditional Visual KV Incremental Delivery for Disaggregated Edge VLM Serving**<br><sub>Han Shen, Fanyang Meng, Zhongqiang Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01105) · [PDF](https://arxiv.org/pdf/2612.01105) |
+| 2026-12-01 | **Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt**<br><sub>Hriday Ampavatina, Magdalini Eirinaki</sub> | [arXiv](https://arxiv.org/abs/2612.00909) · [PDF](https://arxiv.org/pdf/2612.00909) · [Code](https://github.com/hriday1231/agent-kv-eviction) |
 | 2026-11-30 | **Beyond Pairwise Similarity: Efficient Token Compression via Spatiotemporal Basis Construction in Video Large Language Models**<br><sub>Jiale Xin, Ke Li, Jiayi Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41374) · [PDF](https://arxiv.org/pdf/2611.41374) |
 | 2026-11-30 | **IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving**<br><sub>Yuzheng Wang, Yilong Luo, Junhao Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41127) · [PDF](https://arxiv.org/pdf/2611.41127) |
 | 2026-11-30 | **AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays**<br><sub>Yunfan Cui, Kaixuan Zhang, Shuhao Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41045) · [PDF](https://arxiv.org/pdf/2611.41045) |

@@ -4,10 +4,15 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-229 papers · newest submission first
+234 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-01 | **When to End, Which to Invoke Next: Transition-Aware Tokenized Procedural Memory for LLMs**<br><sub>Ruochen Cui, Qianqian Xu, Shilong Bao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01955) · [PDF](https://arxiv.org/pdf/2612.01955) |
+| 2026-12-01 | **SF-DST: Adapting Vision-Language Models for Anomaly Detection via Asymmetric Modulation and A-LoRA**<br><sub>Zhipeng Wang, Xiaofei Li, Dong Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01552) · [PDF](https://arxiv.org/pdf/2612.01552) |
+| 2026-12-01 | **Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning**<br><sub>Zhenyu Li, Shuhan Dong, Ruotong Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01396) · [PDF](https://arxiv.org/pdf/2612.01396) |
+| 2026-12-01 | **FedReCall: Recalling Client-Specific Directions in Federated LoRA Fine-tuning**<br><sub>Chang Liu, Jinqian Chen, Xiangyang Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01189) · [PDF](https://arxiv.org/pdf/2612.01189) |
+| 2026-11-30 | **Recovering LoRA Adapter Weights from Log-Probabilities**<br><sub>Xujun Che, Xi Niu, Haopeng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.00549) · [PDF](https://arxiv.org/pdf/2612.00549) |
 | 2026-11-30 | **LiT: Towards Efficient Training for Continual Learning Intelligence**<br><sub>Jingdi Lei, Di Zhang, Zhanqiu Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41224) · [PDF](https://arxiv.org/pdf/2611.41224) |
 | 2026-11-30 | **DAWN: Regression and Flow Matching on LoRA-Tuned DINOv3 for Thermal-to-Visible Drone Imagery**<br><sub>Chaitanya Dumbre, Rachit Udaseen, Trupti Baraskar</sub> | [arXiv](https://arxiv.org/abs/2611.40261) · [PDF](https://arxiv.org/pdf/2611.40261) |
 | 2026-11-29 | **Sparse Evidence, Decoupled Decisions: Task-Completion Attacks and Decision-Aligned Defenses for Video LLMs**<br><sub>Chao Pan, Hongrui Wang, Jiaqi Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.39624) · [PDF](https://arxiv.org/pdf/2611.39624) · [Code](https://github.com/fzjcdt/iscg-dtt) |

@@ -4,10 +4,19 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-317 papers · newest submission first
+326 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-01 | **Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation**<br><sub>Zheng Liu, Kaixin Huang, Jiaxi Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01823) · [PDF](https://arxiv.org/pdf/2612.01823) |
+| 2026-12-01 | **SERA: Coupling Representative Selection and Budget Allocation for Video Token Compression**<br><sub>Yangjian Chen, Yiting Wang, Libin Ma et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01812) · [PDF](https://arxiv.org/pdf/2612.01812) |
+| 2026-12-01 | **Measured Once: How Far Do Visual-Token Reduction Speedups Travel Across Hardware?**<br><sub>Syed Ahad, Safi Haider Rizvi, Muhammad Rizwan Tahir et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01766) · [PDF](https://arxiv.org/pdf/2612.01766) |
+| 2026-12-01 | **Laying Off Experts: Domain-Conditioned Pruning of Mixture-of-Experts Models**<br><sub>Chinmayee Raman, Haolin Yang, Reza Rawassizadeh</sub> | [arXiv](https://arxiv.org/abs/2612.01722) · [PDF](https://arxiv.org/pdf/2612.01722) |
+| 2026-12-01 | **NOVATE: Closed-Loop Rate--Distortion Optimization for Training-Free Video Token Compression**<br><sub>Haoyu Tong, Xintong Lu, Xiangpeng Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01353) · [PDF](https://arxiv.org/pdf/2612.01353) |
+| 2026-12-01 | **Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs**<br><sub>Kahyeon Kim, Byeonggeuk Lim, YoungBin Kim</sub> | [arXiv](https://arxiv.org/abs/2612.01178) · [PDF](https://arxiv.org/pdf/2612.01178) |
+| 2026-12-01 | **Adaptive Token Selection via Dynamic Routing Tree for Video Large Language Models**<br><sub>Yixin Li, Yue Wu, Shuhui Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01154) · [PDF](https://arxiv.org/pdf/2612.01154) |
+| 2026-12-01 | **Blind Equalization for Underwater Acoustic Channels Using Bernoulli Sparse Variational Autoencoders**<br><sub>Kaixuan Cong, Jun Tao, Yulin Wang</sub> | [arXiv](https://arxiv.org/abs/2612.00882) · [PDF](https://arxiv.org/pdf/2612.00882) |
+| 2026-12-01 | **StandIn: Restoring Position and Attention Mass in Training-Free Visual Token Pruning**<br><sub>Xia Guo, Huilong Pi</sub> | [arXiv](https://arxiv.org/abs/2612.00844) · [PDF](https://arxiv.org/pdf/2612.00844) |
 | 2026-11-30 | **Scaling Mixture-of-Experts Image Generators with Better Representations**<br><sub>Junchen Liu, Wei Xiong, Ruofan Liang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41781) · [PDF](https://arxiv.org/pdf/2611.41781) |
 | 2026-11-30 | **From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs**<br><sub>Jiaqi Li, Guangming Wang, Shuntian Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41777) · [PDF](https://arxiv.org/pdf/2611.41777) · [Code](https://github.com/JiaqiLi404/TEC) |
 | 2026-11-30 | **Beyond Pairwise Similarity: Efficient Token Compression via Spatiotemporal Basis Construction in Video Large Language Models**<br><sub>Jiale Xin, Ke Li, Jiayi Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41374) · [PDF](https://arxiv.org/pdf/2611.41374) |

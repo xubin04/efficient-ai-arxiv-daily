@@ -4,16 +4,29 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-673 papers · newest submission first
+686 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-01 | **Anchor: Amortized KV-Cache Compaction for Procedural Skills**<br><sub>Weixing Wang, Kexin Wang, Benjamin Bergner et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02283) · [PDF](https://arxiv.org/pdf/2612.02283) |
+| 2026-12-01 | **SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting**<br><sub>Donghwan Chi, Yongjin Kim, Erdembileg Davaasuren et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02025) · [PDF](https://arxiv.org/pdf/2612.02025) |
+| 2026-12-01 | **Use What Helps, Ignore What Doesn&#x27;t: Utility-Aware One-Step Diffusion for Reference-Based Super-Resolution**<br><sub>Jiachen Jiang, Tianyu Ding, Jinxin Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01952) · [PDF](https://arxiv.org/pdf/2612.01952) |
+| 2026-12-01 | **Time-Reversal On-Policy Distillation for Video LLMs**<br><sub>Samyak Jha, Harshvardhan Saini, Junho Kim et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01875) · [PDF](https://arxiv.org/pdf/2612.01875) |
+| 2026-12-01 | **AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection**<br><sub>Shanchen Pang, Junyi Li, Chenhao Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01782) · [PDF](https://arxiv.org/pdf/2612.01782) |
+| 2026-12-01 | **RISE-DMD: Reward-Improved Self-Evolving Distribution Matching Distillation for Black-Box Reward Optimization**<br><sub>Yixiang Zhou, An Zhao, Xuanyi Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01483) · [PDF](https://arxiv.org/pdf/2612.01483) · [Code](https://github.com/LiHuaMao0810/RISE-DMD-open) |
+| 2026-12-01 | **ScaleSR: Tiling-Free 4K Super-Resolution via Scale-Aligned One-Step Pixel Diffusion**<br><sub>Jiangang Wang, Wenqi Ren, Yuning Cui et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01466) · [PDF](https://arxiv.org/pdf/2612.01466) |
+| 2026-12-01 | **Video-PiD: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models**<br><sub>Xijun Wang, Yizhen Zhang, Zanwei Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01206) · [PDF](https://arxiv.org/pdf/2612.01206) |
+| 2026-12-01 | **ARLIFT: Training-Free Resolution Extrapolation for Few-Step Autoregressive Video Generation**<br><sub>Gezhi Zhu, Xuemei Zhou, Teng Long et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01190) · [PDF](https://arxiv.org/pdf/2612.01190) |
+| 2026-12-01 | **Student Decisions Also Matter in On-Policy Distillation**<br><sub>Ziwei Liu, Zhiyu Pan, Xiliang Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01081) · [PDF](https://arxiv.org/pdf/2612.01081) |
+| 2026-12-01 | **Let Diffusion Turn to Fidelity: A One-Step x-Prediction Diffusion Model for Faithful Real-World Image Super-Resolution**<br><sub>Luyang Xiao, Zijiu Yang, Yong Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.00983) · [PDF](https://arxiv.org/pdf/2612.00983) |
+| 2026-12-01 | **Trivialized Generative Models on Lie Groups**<br><sub>Neil He, Meenal Jhajharia, Qianxi Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.00609) · [PDF](https://arxiv.org/pdf/2612.00609) |
 | 2026-11-30 | **VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble**<br><sub>Zhewen Hou, Chuang Wang</sub> | [arXiv](https://arxiv.org/abs/2611.41660) · [PDF](https://arxiv.org/pdf/2611.41660) |
 | 2026-11-30 | **FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion**<br><sub>Savio Williams, Siddhanth Ramesh, Daan Visser</sub> | [arXiv](https://arxiv.org/abs/2611.41600) · [PDF](https://arxiv.org/pdf/2611.41600) |
-| 2026-11-30 | **Unlearning at the Starting Line: Adversarial Noise Unlearning for One-Step Diffusion Models**<br><sub>Arian Komaei Komae, Seyed Amir Kasaei, Matin Ghiasi et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41004) · [PDF](https://arxiv.org/pdf/2611.41004) |
+| 2026-11-30 | **Unlearning at the Starting Line: Adversarial Noise Unlearning for One-Step Diffusion Models**<br><sub>Arian Komaei Koma, Seyed Amir Kasaei, Matin Ghiasi et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41004) · [PDF](https://arxiv.org/pdf/2611.41004) |
 | 2026-11-30 | **OTTER: One-Step Teacher-Free Image Restoration via Nonparametric Score Distillation**<br><sub>Seungho Choi, Sanglim Han, Victoria Vesna et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40957) · [PDF](https://arxiv.org/pdf/2611.40957) |
 | 2026-11-30 | **GistPilot: Gist-Trace-Guided Adaptive Memory Access for Personalized LLMs**<br><sub>Zeyu Zhang, Shuai Nie, Xinyuan Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40860) · [PDF](https://arxiv.org/pdf/2611.40860) |
 | 2026-11-30 | **MLLM-as-an-Annotator: Online Video Annotation for On-Policy Self Distillation**<br><sub>Jiwook Kim, Jinwoo Lee, Byunghyun Jeon et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40814) · [PDF](https://arxiv.org/pdf/2611.40814) · [Code](https://github.com/kaist-cvml/MLLM_as_an_Annotator) |
+| 2026-11-30 | **AdaOPD: Multi-Turn Adaptive On-Policy Distillation of LLM Agents with Prefix Replay**<br><sub>Xiaolin Zhou, Jinbo Liu, Zheng Luo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.00078) · [PDF](https://arxiv.org/pdf/2612.00078) |
 | 2026-11-30 | **Lost in Reality: Measuring the Form Gap and Distilling Stronger, More Robust VLMs**<br><sub>Yutao Fan, Yibin Huang, Heng Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40644) · [PDF](https://arxiv.org/pdf/2611.40644) |
 | 2026-11-30 | **Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation**<br><sub>Yuyang Hu, Yashu Liu, Tong Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40408) · [PDF](https://arxiv.org/pdf/2611.40408) |
 | 2026-11-30 | **VideoTED: Tree-Guided Evidence Distillation for Open-Vocabulary Action Recognition**<br><sub>Weijie Zhu, Hanyu Fu, Yuzhe Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40371) · [PDF](https://arxiv.org/pdf/2611.40371) |

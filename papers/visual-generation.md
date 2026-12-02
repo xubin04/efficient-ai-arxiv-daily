@@ -4,13 +4,20 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-322 papers · newest submission first
+329 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-01 | **LeanWAM: Lean Imagination for Efficient World Action Model Training**<br><sub>Ruonan Yu, Junyi Hu, Zigeng Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02077) · [PDF](https://arxiv.org/pdf/2612.02077) · [Code](https://github.com/Lexie-YU/LeanWAM) |
+| 2026-12-01 | **SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting**<br><sub>Donghwan Chi, Yongjin Kim, Erdembileg Davaasuren et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02025) · [PDF](https://arxiv.org/pdf/2612.02025) |
+| 2026-12-01 | **GOCS: Gradient Backpropagation of One Chunk is All You Need for Streaming Video Generation**<br><sub>Xingyu Zhang, Yingjie Yin, Shihao Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01998) · [PDF](https://arxiv.org/pdf/2612.01998) |
+| 2026-12-01 | **Anisotropic Stochasticity for Inference-Time Scaling of Flow Models**<br><sub>Yeonwoo Cha, Yunseo Park, Seunghoon Hong</sub> | [arXiv](https://arxiv.org/abs/2612.01677) · [PDF](https://arxiv.org/pdf/2612.01677) · [Code](https://github.com/yeonwoo378/aniso-sde-scaling) |
+| 2026-12-01 | **ScaleSR: Tiling-Free 4K Super-Resolution via Scale-Aligned One-Step Pixel Diffusion**<br><sub>Jiangang Wang, Wenqi Ren, Yuning Cui et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01466) · [PDF](https://arxiv.org/pdf/2612.01466) |
+| 2026-12-01 | **DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models**<br><sub>Yinan Zhu, Jianjie Fang, Lizhi Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01440) · [PDF](https://arxiv.org/pdf/2612.01440) |
+| 2026-12-01 | **ARLIFT: Training-Free Resolution Extrapolation for Few-Step Autoregressive Video Generation**<br><sub>Gezhi Zhu, Xuemei Zhou, Teng Long et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01190) · [PDF](https://arxiv.org/pdf/2612.01190) |
 | 2026-11-30 | **LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control**<br><sub>Shu Han, Bohan Li, Shuaiwei Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41903) · [PDF](https://arxiv.org/pdf/2611.41903) |
 | 2026-11-30 | **Scaling Mixture-of-Experts Image Generators with Better Representations**<br><sub>Junchen Liu, Wei Xiong, Ruofan Liang et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41781) · [PDF](https://arxiv.org/pdf/2611.41781) |
-| 2026-11-30 | **Unlearning at the Starting Line: Adversarial Noise Unlearning for One-Step Diffusion Models**<br><sub>Arian Komaei Komae, Seyed Amir Kasaei, Matin Ghiasi et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41004) · [PDF](https://arxiv.org/pdf/2611.41004) |
+| 2026-11-30 | **Unlearning at the Starting Line: Adversarial Noise Unlearning for One-Step Diffusion Models**<br><sub>Arian Komaei Koma, Seyed Amir Kasaei, Matin Ghiasi et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41004) · [PDF](https://arxiv.org/pdf/2611.41004) |
 | 2026-11-30 | **OTTER: One-Step Teacher-Free Image Restoration via Nonparametric Score Distillation**<br><sub>Seungho Choi, Sanglim Han, Victoria Vesna et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40957) · [PDF](https://arxiv.org/pdf/2611.40957) |
 | 2026-11-30 | **KLI-Quant: Task-Sensitive W4A4 Quantization for Diffusion Models via Decoupled Activation and Weight Error Control**<br><sub>Mo Song, Sen Dong, Ruiliang Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40827) · [PDF](https://arxiv.org/pdf/2611.40827) |
 | 2026-11-30 | **Exceeding Structural Pruning for Diffusion Transformers without Training**<br><sub>Peizhen Zhang, Ziang Wu, Yang Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40797) · [PDF](https://arxiv.org/pdf/2611.40797) |
