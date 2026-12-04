@@ -1,9 +1,9 @@
 {
   "title": "Efficient AI · arXiv Daily",
   "repository": "xubin04/efficient-ai-arxiv-daily",
-  "updated": "2026-12-03 06:46 CST",
-  "scan_date": "2026-12-03",
-  "newest_submission": "2026-12-01",
+  "updated": "2026-12-04 10:01 CST",
+  "scan_date": "2026-12-04",
+  "newest_submission": "2026-12-03",
   "topics": [
     {
       "id": "quantization",
@@ -52,6 +52,1488 @@
     }
   ],
   "papers": [
+    {
+      "id": "2612.04959",
+      "versioned_id": "2612.04959v1",
+      "title": "What to Cache for Consistent Autoregressive Video Generation",
+      "authors": [
+        "Yishan Huang",
+        "Xiaoxi Liang",
+        "Haonan An",
+        "Jiasheng Zhang",
+        "Renlong Chen"
+      ],
+      "published": "2026-12-03T04:27:14Z",
+      "updated": "2026-12-03T04:27:14Z",
+      "abstract": "In autoregressive video generation, the historical key-value (KV) cache is crucial for long-term visual consistency, yet GPU memory and real-time constraints require it to remain bounded. Between the initial sink and recent window lies middle KV, which spans most of the history during long rollouts yet remains poorly understood, and is typically discarded or selected using online attention or similarity. Through extensive empirical analysis across diverse video generation backbones, we establish that retaining middle KV causally improves long-range consistency and reveal two key findings. (1) Attention to middle KV is broadly distributed rather than concentrated on specific historical frames or prompt-transition boundaries. (2) Middle KV serves as a continuous visual reference whose cached errors also propagate to later frames, so selecting history by similarity to the latest generated state risks reinforcing accumulated visual drift. Based on these findings, we propose SedimentKV, a training-free, content-agnostic KV-cache policy. SedimentKV maintains a bounded KV cache online during unknown-length video rollouts, preserving broad coverage of middle history while favoring earlier visual references with less accumulated drift. Extensive image-to-video and text-to-video evaluations up to 240 seconds across diverse backbones show that SedimentKV consistently improves long-horizon visual consistency while preserving visual quality, motion smoothness, and instruction following.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.04959",
+      "pdf_url": "https://arxiv.org/pdf/2612.04959",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "attention-kv-cache",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.04814",
+      "versioned_id": "2612.04814v1",
+      "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
+      "authors": [
+        "Nikhil Bhendawade",
+        "Chris Bartels",
+        "Lokesh Boominathan",
+        "Seyed Mohsen Moosavi Dezfooli",
+        "Moin Nabi",
+        "Irina Belousova"
+      ],
+      "published": "2026-12-03T01:50:53Z",
+      "updated": "2026-12-03T01:50:53Z",
+      "abstract": "Long-form generation is increasingly the dominant cost in high-throughput LLM serving and online reinforcement learning with verifiable rewards (RLVR). Speculative decoding increases token progress per target-model invocation by verifying multiple proposals in parallel, but at throughput-oriented batch sizes its effectiveness depends on keeping proposal and state overhead low as concurrency and context grow. Online RLVR adds a distinct challenge: as the target policy changes during training, a drafter calibrated once can become progressively stale. We introduce DStreamer, a lossless speculative decoding framework with a single-pass diffusion-based in-model adapter that reuses the target model's cached KV state and requires no separate draft KV cache. DStreamer warm-starts the adapter with consistency distillation, then optimizes proposal paths with an acceptance-aligned reinforcement-learning objective under autoregressive verification, directly targeting the prefix-sensitive criterion that determines speculative utility. We evaluate DStreamer in the throughput-oriented regimes where speculative decoding is most constrained by proposal and state overhead: continuous-batched serving, long-form generation, and synchronous online RLVR. Across Qwen and GPT-OSS models, DStreamer expands the serving frontier under concurrencies 64-1024, outperforming DFlash and EAGLE-3 throughout the evaluated range and reaching up to 3.8x higher aggregate throughput than autoregressive decoding at matched per-request rate, while requiring no separate draft KV cache. DStreamer++ extends acceptance-oriented training to evolving policies while preserving exact on-policy rollouts, achieving 1.93-2.15x end-to-end RLVR speedup across Qwen3-4B, 8B, and 14B under synchronous 8xH100 training, while preserving final policy quality.",
+      "arxiv_categories": [
+        "cs.CL"
+      ],
+      "url": "https://arxiv.org/abs/2612.04814",
+      "pdf_url": "https://arxiv.org/pdf/2612.04814",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "distillation",
+        "attention-kv-cache",
+        "decoding-reasoning",
+        "llm-systems",
+        "diffusion-acceleration"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.04759",
+      "versioned_id": "2612.04759v1",
+      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+      "authors": [
+        "Guoxi Huang"
+      ],
+      "published": "2026-12-03T00:20:18Z",
+      "updated": "2026-12-03T00:20:18Z",
+      "abstract": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, past tokens remain in their original camera views, so the scene drifts upon return. We present Nostos, a view-aligned projective memory for streaming video diffusion transformers (DiTs) that adds only 0.115% trainable parameters without modifying the backbone or its KV cache. At each segment, Nostos retrieves recent and long-lag past views by 3D frustum overlap, warps them into the live camera in pixel space, and re-encodes them with causal reliability cues. Simply injecting warped views would drag moving subjects back to past poses. Instead, a reader trained on causal past prefixes uses a static-surface prior and Null-slotted cross-attention to reuse static structure and keep foreground actors coherent and moving. Conditioning only the high-noise denoising steps anchors coarse 3D layout, while unconditioned low-noise steps avoid blurring fine texture under monocular warp errors. Nostos raises revisit background PSNR over native Hy-Nomas from 10.78 to 16.46 dB on third-person game loops and 8.55 to 14.46 dB in CARLA, and lifts held-out first-person endpoint PSNR from 9.72 to 13.67 dB. Across these benchmarks, it also outperforms Matrix-Game 3.5, Memorizon, and SANA-WM in revisit fidelity, even when they receive the initial frame on text-only prompts, and generalizes to single-image-initialized worlds.",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR",
+        "cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2612.04759",
+      "pdf_url": "https://arxiv.org/pdf/2612.04759",
+      "code_urls": [],
+      "comment": "29 pages, 11 figures, 7 tables. Project page: https://bincver.github.io/nostos",
+      "journal_ref": "",
+      "topics": [
+        "attention-kv-cache",
+        "diffusion-acceleration",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.04608",
+      "versioned_id": "2612.04608v1",
+      "title": "When Does a Cheaper LLM Serving Benchmark Pick the Wrong Deployment? A Preregistered Test Across Models and Engines",
+      "authors": [
+        "Prashant Kumar Pathak"
+      ],
+      "published": "2026-12-02T20:38:31Z",
+      "updated": "2026-12-02T20:38:31Z",
+      "abstract": "LLM serving benchmarks often flatten multi-call applications into independent requests. We distinguish score fidelity from deployment-selection quality, measuring tie-aware excess selection loss over a live-calibration baseline across latency deadlines. After exploratory analysis, we froze a confirmation protocol and evaluated fresh GSM8K test questions across eight configurations, two 7B models, and vLLM and SGLang on an RTX A6000. In all three model-engine blocks, dependency-preserving replay incurred no positive excess loss at any deadline; bootstrap upper bounds were at most 3.7 percentage points (pp). This is relative to live calibration, whose own loss reached 6.7 pp. Under worst-member tie loss, agreement with replay inherits this result by set containment, rather than providing independent evidence. Flattening's tie sets admitted Qwen deployments with excess losses up to 23.8 pp on vLLM and 30.8 pp on SGLang, both at 45.4 s. However, the preregistered hypothesis that mean harm over disagreement deadlines exceeds 5 pp failed on both engines, and Mistral showed no positive excess. The exploratory mean shrank from 11.9 to 4.2 pp. Post hoc analyses locate harm where latency compression saturates a slow configuration's benchmark score, creating false ties. Under uniform random or default-preferring tie-breaking, Qwen's peak excess was 6.1-11.0 pp and mean excess over disagreement deadlines was 1.9-2.4 pp. Replay required 5% more GPU wall time than flattening. The evidence is limited to one task family, one GPU type, and two repetitions; task-bootstrap bounds are conditional on measured runs. The study motivates evaluating serving benchmarks by selection loss across deadlines and confirming exploratory effects on fresh tasks.",
+      "arxiv_categories": [
+        "cs.PF"
+      ],
+      "url": "https://arxiv.org/abs/2612.04608",
+      "pdf_url": "https://arxiv.org/pdf/2612.04608",
+      "code_urls": [],
+      "comment": "10 pages, 5 figures",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.04334",
+      "versioned_id": "2612.04334v1",
+      "title": "Native Autoregressive Few-step Video Diffusion Model",
+      "authors": [
+        "Haoyu Wu",
+        "Weiyang Jin",
+        "Sijin Chen",
+        "Jun-hao Zhuang",
+        "Yaowei Li",
+        "Zihan Su",
+        "Songchun Zhang",
+        "Yuming Li",
+        "Zeyue Xue",
+        "Xihui Liu"
+      ],
+      "published": "2026-12-02T18:53:54Z",
+      "updated": "2026-12-02T18:53:54Z",
+      "abstract": "We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice of training autoregressive video generators starts from a bidirectional pretrained model, requiring an additional ODE-init stage to bridge the gap between bidirectional and AR models, yielding suboptimal performance. Our method introduces (1) multi-step autoregressive video pretraining with an independent KV writer and Decoupled Muon optimizer for faster convergence and better performance; and (2) Causal Score Distillation (CSD) that removes the need for a bidirectional score model in few-step distillation. For image-to-video generation on UCF-101, our NAR consistently outperforms the bidirectional model by 21.5% and bidirectional-teacher-forcing training by 24.2% in FVD. Evaluated on VBench text-to-video generation, our NAR outperforms Wan2.1-1.3B and MAGI-1-4.5B, and is comparable to Causal Forcing. To the best of our knowledge, we present the first complete native autoregressive video pipeline from pretraining to few-step distillation, achieving high-quality, few-step video generators.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.04334",
+      "pdf_url": "https://arxiv.org/pdf/2612.04334",
+      "code_urls": [],
+      "comment": "Project page: https://native-ar-video.github.io/",
+      "journal_ref": "",
+      "topics": [
+        "distillation",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.04321",
+      "versioned_id": "2612.04321v1",
+      "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+      "authors": [
+        "Yihao Qiao",
+        "Sihao Hu"
+      ],
+      "published": "2026-12-02T18:47:33Z",
+      "updated": "2026-12-02T18:47:33Z",
+      "abstract": "Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record, but linear attention mixes every token into fixed-size recurrent states without per-token entries. We identify two limitations of the existing remedies: (i) replay reprocesses everything read after the record, and (ii) cheaper remedies subtract a difference saved when the record is read and miss the record's effect on later tokens. We propose Unwrite, which addresses both limitations by maintaining the record-free state alongside the model as it reads the text. Specifically, Unwrite runs the model on a copy of its state that skips the record and stores the difference between the two states at low rank. This copy reads every later token in the same forward pass as the model and thus captures the record's effect on these tokens. While needing neither the text nor a checkpoint, a single deletion is one addition that equals replay at full rank on purely recurrent models. Empirically, Unwrite matches replay on answers on three linear attention models and removes more of the record's effect than attention masking on a hybrid model. Since its extra work is done during reading, a deletion takes about 1.4 ms and is up to $739\\times$ faster than checkpoint replay on Gated DeltaNet 1.3B.",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "url": "https://arxiv.org/abs/2612.04321",
+      "pdf_url": "https://arxiv.org/pdf/2612.04321",
+      "code_urls": [
+        "https://github.com/yihao-qiao/Unwrite"
+      ],
+      "comment": "Code: https://github.com/yihao-qiao/Unwrite. Project page: https://yihao-qiao.github.io/Unwrite",
+      "journal_ref": "",
+      "topics": [
+        "attention-kv-cache"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.04294",
+      "versioned_id": "2612.04294v1",
+      "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+      "authors": [
+        "Swapnil Gandhi",
+        "Christos Kozyrakis"
+      ],
+      "published": "2026-12-02T18:31:39Z",
+      "updated": "2026-12-02T18:31:39Z",
+      "abstract": "Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a cost: every request in a batch waits through the same decode step, so one request's draft tokens can lengthen the step for all, while only requests whose draft tokens are accepted are repaid. We call this shared cost the speculation externality: the step's latency beyond one autoregressive (AR) step, which generates one token per request. Acceptance varies across requests and over time, and requests with too few accepted draft tokens regress, running slower than under AR decoding. In one step with 112 requests, SGLang's default SD (SGL-SD) raises throughput 13% over AR decoding while 26% of requests regress. We introduce Cadence, a per-step controller that caps each request's delay, the time it loses compared with AR steps. Every step generates at least one token per request, so the most a step can add to any request's delay is its latency beyond one AR step, known before drafting. The caps therefore reduce to one allowed step latency, set by the request closest to its cap. Within this limit, an all-or-none floor makes every speculative step verify each request's first draft token whenever there is headroom for one per request. Cadence then fills the rest of each possible step within this limit with the draft tokens expected to add the most utility, using one offline acceptance curve, the same for every request, and runs the one that an operator's utility scores highest. On Qwen3-32B under high load (33.8 requests/s on average), Cadence raises throughput 1.30x over AR decoding and 1.26x over SGL-SD while cutting the regression rate, the share of requests that regress, from SGL-SD's 31.4% to 0.53%.",
+      "arxiv_categories": [
+        "cs.DC",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "url": "https://arxiv.org/abs/2612.04294",
+      "pdf_url": "https://arxiv.org/pdf/2612.04294",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.04275",
+      "versioned_id": "2612.04275v1",
+      "title": "Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization",
+      "authors": [
+        "Yangchengyu Zhou",
+        "Yuhang Zhou",
+        "Lisha Ji",
+        "Zhiping Wu",
+        "Wenbin Li"
+      ],
+      "published": "2026-12-02T18:15:21Z",
+      "updated": "2026-12-02T18:15:21Z",
+      "abstract": "Deploying vision-language models (VLMs) on memory-constrained GPUs motivates extremely low-bit KV cache quantization. In block-wise quantization of cached keys, the tokens in a block share a scale, so a single token can enlarge the quantization step size of the entire block, and the same key is reconstructed more or less accurately depending on which tokens share its block. This raises a central question: who should share a scale? Grouping by sequence position or key similarity does not account for the attention bias correction applied after quantization. Since regrouping changes the shared scales, it affects both key reconstruction and this correction, so lower key reconstruction error does not necessarily imply lower attention-output error after correction. We therefore propose Correction-Aware Token Regrouping (CATR), which optimizes scale sharing through token exchanges between blocks, guided by their estimated effect on the attention-layer output error after Jensen correction. CATR requires no training or calibration data and leaves the quantization bitwidth and KV cache storage unchanged. On five multimodal benchmarks with Qwen3-VL-2B, Qwen3-VL-4B, and InternVL3.5-4B, CATR attains the lowest effective KV bitwidth among the compared methods, using 14.0-24.9% fewer bits with comparable or higher average accuracy. Under a matched 2-bit configuration, it achieves the highest average accuracy on all three models.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.04275",
+      "pdf_url": "https://arxiv.org/pdf/2612.04275",
+      "code_urls": [],
+      "comment": "22 pages, including appendix",
+      "journal_ref": "",
+      "topics": [
+        "quantization",
+        "attention-kv-cache"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.04263",
+      "versioned_id": "2612.04263v1",
+      "title": "SparkStreamer: A unified acceleration framework for streaming audio-visual generation",
+      "authors": [
+        "Yuxi Liu",
+        "Zhengyang Huang",
+        "Haiming Sun",
+        "Shikun Ruan",
+        "Tengxu Sun",
+        "Tianle Liu",
+        "Baole Ai",
+        "Ang Wang",
+        "Haoyu Li",
+        "Jiamang Wang",
+        "Lin Qu",
+        "Yixiang Cai",
+        "Zekun Zhang",
+        "Kun Yuan"
+      ],
+      "published": "2026-12-02T18:04:06Z",
+      "updated": "2026-12-02T18:04:06Z",
+      "abstract": "MiniMax-H3, a 33B diffusion model, generates video with stereo sound at a quality smaller models cannot match, but it renders whole clips offline, and its weights do not fit on a consumer card. SparkStreamer is a unified acceleration framework for streaming audio-visual generation: it turns the frozen H3 into a model that generates video and stereo sound chunk by chunk (0.7 s of 24 fps video per 5-latent chunk, 4 denoising steps), from text, a first frame and a camera trajectory, for 20 s video generation. Sparse attention and MXFP8 quantization enter the pipeline as training stages, each placed where streaming makes it learnable, so the released model is the accelerated model. A 20 s rollout generates 22.0x faster than native H3 on four H200 GPUs (33.0 s DiT, 14.6 fps); on four consumer RTX 5090 GPUs without NVLink, a 20 s rollout of the Stage-5 model finishes end to end in 96.62 s (23.3x faster than 50-step native H3 at 2,250 s) with constant per-chunk latency, and a single RTX 5090 runs this full 33B audio-visual model, finishing a 6.6 s request in 126.7 s within 29.1 GiB.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.04263",
+      "pdf_url": "https://arxiv.org/pdf/2612.04263",
+      "code_urls": [
+        "https://github.com/AlibabaResearch/SparkDiffusion"
+      ],
+      "comment": "Code is open-sourced at https://github.com/AlibabaResearch/SparkDiffusion. Project page: https://sparkdiffusion-ar.github.io/",
+      "journal_ref": "",
+      "topics": [
+        "quantization",
+        "attention-kv-cache",
+        "diffusion-acceleration",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.04174",
+      "versioned_id": "2612.04174v1",
+      "title": "Fast and Adaptive Visual Memory for Video and World Models",
+      "authors": [
+        "Liyuan Zhu",
+        "Chao Liu",
+        "Julius Berner",
+        "Tao Sun",
+        "Ying Shen",
+        "Shengyu Huang",
+        "Tianye Li",
+        "Amrita Mazumdar",
+        "Rafał Karp",
+        "Enting Liu",
+        "Haithem Turki",
+        "Gordon Wetzstein",
+        "Iro Armeni",
+        "Shalini De Mello",
+        "Alex Trevithick"
+      ],
+      "published": "2026-12-02T17:02:56Z",
+      "updated": "2026-12-02T17:02:56Z",
+      "abstract": "We present CodecMem, a fast (100+ fps) and adaptive codec for long-context video and world models. We introduce the first motion-compensated tubelet codec designed for generative video models: to encode an observation, it warps its own reconstruction of the previous frame with estimated flow and stores additional multi-scale tubelets only where this warping fails. We condition video models on this codec memory, which spans the whole history, in place of dense attention over every token of every past frame. On our benchmark that jointly tests retrieval, tracking, and spatial memory with up to 60 s of context, CodecMem ranks first among 12 compressed-memory baselines with 18$\\times$ fewer inference FLOPs than dense attention, surpassing it on tracking beyond the training length. It also learns the best long-context policy among world action models (WAMs) on RoboMME, enables in-context learning over multiple trials, and preserves subject consistency better than dense attention in long video generation at lower cost.",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.04174",
+      "pdf_url": "https://arxiv.org/pdf/2612.04174",
+      "code_urls": [],
+      "comment": "Project Page: https://research.nvidia.com/labs/amri/projects/codecmem/",
+      "journal_ref": "",
+      "topics": [
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.04169",
+      "versioned_id": "2612.04169v1",
+      "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+      "authors": [
+        "Min-Seop Kwak",
+        "Hyelin Nam",
+        "Yunhao Luo",
+        "Praveen Abbaraju",
+        "Subrata Kumar Kundu",
+        "Seungryong Kim",
+        "Jeong Joon Park"
+      ],
+      "published": "2026-12-02T17:01:22Z",
+      "updated": "2026-12-02T17:01:22Z",
+      "abstract": "Video generative models promise driving simulators that can render arbitrary traffic scenarios, but this requires both precise control over the scene and consistency across long rollouts. Existing driving generators condition only on traffic participants and road layout, leaving the static world, and with it the ego motion, underspecified, while frame-level memories grow quickly and cannot tell which cached tokens belong to which instance. We present DriveBlox, a driving video diffusion model conditioned on a code-defined blocks world, a controllable abstraction of the world defined in code that a closed-loop coding agent builds from a single image or video. This representation densely specifies both instance motion and the ego trajectory, and enables instance-level KV caching: each instance's tokens are cached from its most complete observations and re-embedded where its block projects when it reappears, attending to far fewer tokens than frame-level caching. DriveBlox achieves the most accurate instance placement and ego-motion control among driving generators with competitive visual quality, faithfully places vehicles performing unseen maneuvers such as spin-outs, and substantially improves the identity consistency of returning vehicles. Project page: https://minseop-kwak.github.io/DriveBlox/.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.04169",
+      "pdf_url": "https://arxiv.org/pdf/2612.04169",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "diffusion-acceleration",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.04162",
+      "versioned_id": "2612.04162v1",
+      "title": "DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale",
+      "authors": [
+        "Sam Mady",
+        "Mohak Bhardwaj",
+        "Asif Rana",
+        "Nicholas Blauch",
+        "Jessica Yin",
+        "Jayjun Lee",
+        "Patrick Yin",
+        "Karl Van Wyk",
+        "Ankur Handa",
+        "Nathan Ratliff"
+      ],
+      "published": "2026-12-02T16:55:51Z",
+      "updated": "2026-12-02T16:55:51Z",
+      "abstract": "Training a single high-frequency motor control policy that captures many skills with reinforcement learning (RL) increasingly requires many GPUs working together. Yet today's pipelines run simulation, data storage, and policy optimization as one tightly coupled job, making training at this scale both fragile and rigid: a single failed GPU or process brings down the entire job; every environment must be designed and tuned in advance; curricula are fixed before training starts; and correcting an environment error means restarting the entire job from its last checkpoint. We present DexScale, a framework that turns RL training from a fixed job into a persistent, live-editable process directed by researchers and large language model (LLM) agents. DexScale splits training into separate components (simulators that produce training data, a shared GPU buffer that stores it, and learners that update the policy) so that any of them can be updated, replaced, or scaled without stopping the job. Each edit specifies which parts of the running job it preserves and which it resets. LLM agents monitor the job continuously and revise its tasks, objectives, data sources, and compute on the fly, turning each observed behavior into the next experiment without a restart. This enables elastic co-training, in which one policy learns from a changing mix of tasks and data sources while the compute behind it grows or shrinks. We open-source the framework at [https://dex-scale-framework.github.io/](https://dex-scale-framework.github.io/), alongside reusable instructions that guide LLM agents in diagnosing failures, tuning rewards, and warm-starting new training stages from earlier policies. We hope DexScale not only enables practical scaling for continuous-control RL, but also ushers in a new paradigm of agentic orchestration for long-running autoresearch and continual learning.",
+      "arxiv_categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.04162",
+      "pdf_url": "https://arxiv.org/pdf/2612.04162",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03959",
+      "versioned_id": "2612.03959v1",
+      "title": "VP-OBS: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon",
+      "authors": [
+        "Shiwen Wang",
+        "Pengxiang Zhao",
+        "Xing Li",
+        "Xianzhi Yu",
+        "Yaoyuan Wang",
+        "Xiaoming Yuan"
+      ],
+      "published": "2026-12-02T14:58:26Z",
+      "updated": "2026-12-02T14:58:26Z",
+      "abstract": "Visual token pruning reduces the prefill computation and KV-cache cost of multimodal language models, but selecting a compact subset alone does not account for changes in visual coverage and attention aggregation. We propose VP-OBS, which models visual token pruning as coupled selection and compensation through its structural correspondence with the deletion--compensation principle of Optimal Brain Surgeon (OBS). A shared reconstruction objective captures visual coverage, attention normalization, and the fixed-reference output response. For selection, conditional kernel coverage iteratively favors information not yet represented by the retained tokens and reduces the influence of dense, redundant visual directions. For compensation, a bound-constrained quadratic program computes positive reweighting coefficients that adjust attention contributions while preserving the original retained embeddings. We evaluate VP-OBS across model families, model sizes, and visual-token retention rates, with task comparisons and targeted analyses of selection and compensation. On Qwen3-VL-30B-A3B, VP-OBS achieves 84.36% TextVQA accuracy at 50% visual-token retention, compared with 84.72% for the dense model, and 88.01% POPE F1 at 25% retention, compared with 88.60% for the dense model. These results highlight the value of coupling token selection and compensation through a shared reconstruction objective for retaining useful visual information under limited token budgets.",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.LG",
+        "math.OC"
+      ],
+      "url": "https://arxiv.org/abs/2612.03959",
+      "pdf_url": "https://arxiv.org/pdf/2612.03959",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "pruning"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03900",
+      "versioned_id": "2612.03900v1",
+      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jun Xie",
+        "Jiacheng Liu",
+        "Jiaming Liu",
+        "Jiaqi Wang",
+        "Tao Lin"
+      ],
+      "published": "2026-12-02T14:18:52Z",
+      "updated": "2026-12-02T14:18:52Z",
+      "abstract": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over rollouts from the evolving policy. Using black-box rewards, DiffusionPOND ranks rollouts into positive and negative distributions and matches a mixture of the online and negative distributions to the positive target, pulling the generator toward high-reward outputs while pushing it away from low-reward ones. In text-to-image RL at four function evaluations (NFE = 4) on SD3.5-M-Turbo, DiffusionPOND leads few-step baselines on six of seven metrics and ranks among the top two methods on five of seven metrics against 40-step RL baselines. In text-to-video RL at NFE = 4 on Wan2.1, DiffusionPOND outperforms both multi-step and few-step baselines at 1.3B with a VBench score of 84.25, and scales to 14B to improve Gemini-judged test-set video quality by 20.1% over the four-step initialization and 10.9% over the 50-step base model. Scaling further to 33B MiniMax-H3 for joint audio-video RL at NFE = 6, DiffusionPOND effectively reinforces the Pika initialization and achieves competitive performance among open-source few-step H3 models. Beyond bidirectional generators, DiffusionPOND also directly reinforces autoregressive video models, providing a simple and scalable RL framework across few-step generative paradigms. Project page: https://zhenglin-cheng.com/diffusion_pond",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.03900",
+      "pdf_url": "https://arxiv.org/pdf/2612.03900",
+      "code_urls": [],
+      "comment": "v0",
+      "journal_ref": "",
+      "topics": [
+        "distillation",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03875",
+      "versioned_id": "2612.03875v1",
+      "title": "SP-ViSD: Student-Paced Visual Curriculum for Self-Distillation of Vision-Language Models",
+      "authors": [
+        "HyungRok Jung",
+        "Ayeong Cho",
+        "Jeany Son",
+        "Kwanyoung Kim"
+      ],
+      "published": "2026-12-02T14:03:46Z",
+      "updated": "2026-12-02T14:03:46Z",
+      "abstract": "On-policy self-distillation (OPSD) enables vision-language models to improve without external teachers or rewards, providing dense token-level supervision on their own responses. However, it requires an informative asymmetry between a self-teacher and a student with shared parameters, which visual OPSD commonly obtains from privileged information, an input given only to the self-teacher such as crops of annotated evidence regions. When only image-question pairs are given, existing methods instead rely on fixed or stochastic views set before training, which follow neither the evidence nor the evolving student. Interestingly, our analysis shows that the response attention of the student already localizes such evidence without region-level supervision. Building on this finding, we propose Student-Paced Visual Curriculum for Self-Distillation (SP-ViSD), which lets the evolving student design its own visual curriculum: a negative reference view starts fully masked and reveals the least-attended regions first at a pace set by student feedback. Since this target differs from the student only on a few candidates that softmax-based divergences barely register, we further propose C(SD)$^2$, which reweights Concrete Score Distillation toward the candidates whose prediction changes under the mask. Across Qwen3-VL and Qwen3.5 at 2B and 4B scales, SP-ViSD improves every base model and outperforms evidence-agnostic visual OPSD methods on average in most settings.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.03875",
+      "pdf_url": "https://arxiv.org/pdf/2612.03875",
+      "code_urls": [],
+      "comment": "27 pages, 10 figures, 9 tables",
+      "journal_ref": "",
+      "topics": [
+        "distillation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03856",
+      "versioned_id": "2612.03856v1",
+      "title": "AutoCache: Agent-Designed Caching for Image and Video Generation",
+      "authors": [
+        "Canyu Shen",
+        "Yang Chen",
+        "Gezhi Zhu",
+        "Xuemei Zhou",
+        "Teng Long",
+        "Vincent Tao Hu"
+      ],
+      "published": "2026-12-02T13:52:08Z",
+      "updated": "2026-12-02T13:52:08Z",
+      "abstract": "Diffusion sampling is expensive because it repeatedly evaluates a large backbone. Caching accelerates it by reusing computations across steps. Existing methods use hand-designed signals and decision rules to determine when reuse is appropriate. These choices require expertise to develop. We introduce AutoCache, a training-free framework that uses a large language model (LLM) search agent to automatically discover caching policies for image and video generation. Each policy extracts signals from the sampling state and decides whether to compute the full backbone or reuse its cached residual. AutoCache searches these policies through repeated proposal and evaluation. The selected policies run directly during sampling without additional LLM calls. Across Qwen-Image-2.1, FLUX3-Image-Klein-Base, and Wan2.1-T2V-1.3B, one selected policy per backbone achieves 1.99--3.14$\\times$ speedups over uncached inference while improving reference fidelity over the evaluated caching baselines. Our code will be released.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.03856",
+      "pdf_url": "https://arxiv.org/pdf/2612.03856",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "diffusion-acceleration",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03818",
+      "versioned_id": "2612.03818v1",
+      "title": "Reconstruct to Retain: Reinforced Visual Token Compression via Semantics-Preserving Rewards",
+      "authors": [
+        "Xinwei Long",
+        "Jiankang Chen",
+        "Bin Wen",
+        "Kaiyu Jiang",
+        "Changyi Liu",
+        "Tianke Zhang",
+        "Haonan Fan",
+        "Yingxin Li",
+        "Haoyu Zhang",
+        "Hongyi Fu",
+        "Jianxiong Wang",
+        "Xu Wang",
+        "Xuanyu Zheng",
+        "Muxi Diao",
+        "Lele Yang",
+        "Tingting Gao"
+      ],
+      "published": "2026-12-02T13:27:28Z",
+      "updated": "2026-12-02T13:27:28Z",
+      "abstract": "Long-video understanding incurs high inference costs due to visual token redundancy. Visual token compression mitigates these costs by retaining a representative subset of tokens, typically employing attention or similarity as heuristics for importance. Ideally, the retained subset should preserve the visual information contained in the discarded tokens; however, such heuristic scores often fail to align with this objective. Rather than relying on these ad-hoc criteria, a more direct approach is to evaluate information preservation via feature reconstruction, utilizing the reconstruction error as a learning signal to guide token selection. Building on this insight, we introduce Re2Re, which Reconstructs discarded visual features to learn how to Retain optimal visual tokens. We first train a masked feature reconstruction model to predict missing visual features from a visible token subset. Subsequently, we freeze this model to serve as a reward model to train a lightweight selector via reinforcement learning that assigns higher rewards to subsets with lower reconstruction error. At inference, the selector scores all visual tokens in a single forward pass and feeds the selected features directly to the language model. Experiments across diverse model families and video benchmarks show that Re2Re preserves accuracy, even outperforming uncompressed baselines in several settings, while achieving a $4.32\\times$ end-to-end speedup with a marginal compression overhead of 87ms. Furthermore, Re2Re generalizes effectively across model sizes within the same family, enabling plug-and-play selector transfer without retraining.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.03818",
+      "pdf_url": "https://arxiv.org/pdf/2612.03818",
+      "code_urls": [],
+      "comment": "25 pages, 11 figures, 13 tables. Includes supplementary material",
+      "journal_ref": "",
+      "topics": [
+        "pruning"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03783",
+      "versioned_id": "2612.03783v1",
+      "title": "MELD: Efficient Semantic-Aware Multi-Exposure Fusion via Large-Model Distillation",
+      "authors": [
+        "Jianfeng Ding",
+        "Linfeng Tang",
+        "Hao Zhang",
+        "Xunpeng Yi",
+        "Muhang Cheng",
+        "Huabing Zhou",
+        "Zhongyuan Wang",
+        "Jiayi Ma"
+      ],
+      "published": "2026-12-02T13:04:03Z",
+      "updated": "2026-12-02T13:04:03Z",
+      "abstract": "Existing multi-exposure image fusion (MEF) datasets derive their references from prior algorithms and manual processing, so their quality is bounded by the candidate algorithms and their scale is hard to expand. Meanwhile, current methods struggle to balance fusion quality and runtime efficiency. Large image-generation models produce appealing exposure, tone, and color, but they may hallucinate details and are expensive to run. We propose MELD, which decouples the appearance and content of fused images. A large-model teacher makes the appearance decisions, while local affine rendering helps preserve source structures and details. Specifically, Large-Model Teacher Projection projects the teacher reference onto a joint-exposure grid space and re-renders it at native resolution, yielding pixel-aligned supervision without per-scene manual selection or refinement. Joint-Exposure Grid Fusion predicts the grids from a thumbnail with a Semantic-Aware Grid Predictor, queries them with the luminance of both exposures, and applies local affine transforms at native resolution to fuse exposures while adjusting color and tone. The teacher is used only to build supervision. Experiments on three benchmarks show that MELD inherits the natural appearance of the large model without hallucinated details and ranks first on most perceptual, aesthetic, and fusion metrics. MELD also runs in real time at over 100 FPS for images with a long side of 1024 pixels on a single RTX 3090 GPU, substantially faster than all compared methods.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.03783",
+      "pdf_url": "https://arxiv.org/pdf/2612.03783",
+      "code_urls": [],
+      "comment": "14 pages, 11 figures, 8 tables, including supplementary material",
+      "journal_ref": "",
+      "topics": [
+        "distillation",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03708",
+      "versioned_id": "2612.03708v1",
+      "title": "DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation",
+      "authors": [
+        "Tianle Chen",
+        "Yizao Tang",
+        "Junhao Wang",
+        "Suzhe Xu",
+        "Yiyang Tian",
+        "Qiyu Dai",
+        "Mengyu Chu",
+        "Pengshuai Wang",
+        "Baoquan Chen",
+        "Wenzheng Chen"
+      ],
+      "published": "2026-12-02T12:11:43Z",
+      "updated": "2026-12-02T12:11:43Z",
+      "abstract": "Scalable training and evaluation of autonomous driving policies call for generative engines that support both controllable data synthesis and high-fidelity, real-time multi-camera simulation. Yet few open models jointly provide these capabilities. To address this gap, we introduce DriveForge, a multi-camera driving video model family supporting high-fidelity autoregressive video generation. Starting from a pre-trained video diffusion model, DriveForge incorporates multi-camera modeling and driving-specific conditioning to construct a bidirectional world model, then transfers these capabilities to a causal model through distillation. We further demonstrate the utility of DriveForge through several applications, including rare scenario synthesis, scenario editing and real-time interactive video generation, highlighting its potential as a foundation for further research in autonomous driving. On the validation sets of three driving datasets, DriveForge achieves state-of-the-art FID and FVD among the evaluated baselines.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.03708",
+      "pdf_url": "https://arxiv.org/pdf/2612.03708",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "distillation",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03685",
+      "versioned_id": "2612.03685v1",
+      "title": "Is High-Bandwidth Flash Cost-Effective? A Cross-Layer Analysis of When and Where It Pays Off in LLM Serving",
+      "authors": [
+        "Taixin Li",
+        "Yuhan Que",
+        "Tianyu Liao",
+        "Zekai Chen",
+        "Xiangqi Dong",
+        "Yu Wang",
+        "Huazhong Yang",
+        "Xueqing Li"
+      ],
+      "published": "2026-12-02T11:55:07Z",
+      "updated": "2026-12-02T11:55:07Z",
+      "abstract": "As model sizes and context lengths grow, high-bandwidth flash (HBF) offers a promising solution to the capacity demands of large language model (LLM) serving. Compared with HBM, HBF offers comparable bandwidth at a lower cost per bit. However, the extent to which these storage cost advantages translate into inference cost savings remains unclear. Evaluating the economic benefits of HBF necessitates a cross-layer analysis of its impact on serving. Existing studies give limited attention to cost-effectiveness, either adopt coarse HBF abstractions or time-consuming event-driven models, and focus on isolated architectures or scenarios. This compromises fair comparisons, limits accurate and efficient modeling to support cost analysis, and leaves the multi-level design space underexplored. To address this gap, this work proposes HBFCostSim, a cross-layer framework for cost analysis in HBF-augmented LLM serving. The proposed cost model quantifies capital expenditure per token, accounting for SLO-constrained throughput, acquisition cost, lifetime, and residual value. HBFCostSim integrates native vLLM scheduling, diverse architectures and data placements, and an efficient behavioral HBF model capturing internal flash mechanisms. With the modeling of scheduling-execution feedback and detailed flash behaviors, the framework achieves average errors of 2.01% against GPU measurements and 5.10% against an in-house event-driven HBF model. Multi-level exploration of HBF organization, architecture designs, and system provisioning provides design insights from an economic perspective.",
+      "arxiv_categories": [
+        "cs.AR"
+      ],
+      "url": "https://arxiv.org/abs/2612.03685",
+      "pdf_url": "https://arxiv.org/pdf/2612.03685",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03679",
+      "versioned_id": "2612.03679v1",
+      "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+      "authors": [
+        "Seungyoon Lee",
+        "Seongtae Hong",
+        "Sungbin Han",
+        "Jungseob Lee",
+        "Chanjun Park",
+        "Heuiseok Lim"
+      ],
+      "published": "2026-12-02T11:51:15Z",
+      "updated": "2026-12-02T11:51:15Z",
+      "abstract": "Effective context compression for Retrieval-Augmented Generation (RAG) requires a careful balance among three competing objectives: preserving evidence for accurate answer generation, achieving substantial context reduction, and minimizing latency introduced by the compression process. However, existing approaches struggle to harmonize these aspects, relying either on heuristic supervision or on large language models (LLMs), which fail to serve sufficient compression and incur considerable latency overhead. In this paper, we introduce LEAN, a lightweight, goal-aligned context compression framework that optimizes this triad of objectives through a tailored reward design and document-level inference. LEAN undergoes supervised warm-up to establish an evidence-aware policy and achieves a favorable balance through goal-aligned reinforcement learning, which employs answer quality and compression rate as a unified feedback signal. Empirical evaluations across various setups show that LEAN consistently achieves competitive RAG performance with high compression rates and extremely low compression latency compared to major baselines. Notably, these benefits become more evident as retrieval depth increases, as it discards a large portion of irrelevant content while maintaining essential cues. Furthermore, evidence-level analyses demonstrate LEAN's capacity to discriminate between supporting evidence and misleading distractors in noise-intensive environments. Our code and model are available at https://github.com/dltmddbs100/LEAN.",
+      "arxiv_categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.03679",
+      "pdf_url": "https://arxiv.org/pdf/2612.03679",
+      "code_urls": [
+        "https://github.com/dltmddbs100/LEAN"
+      ],
+      "comment": "AAAI 2027 Main Technical Track",
+      "journal_ref": "",
+      "topics": [
+        "attention-kv-cache"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03651",
+      "versioned_id": "2612.03651v1",
+      "title": "AutoCache: Agentic Search for LLM Prefix Cache Compression",
+      "authors": [
+        "Chi-Chih Chang",
+        "Chien-Yu Lin",
+        "Yahya Emara",
+        "Ziang Song",
+        "Zihao Lin",
+        "Xilai Dai",
+        "Xuan Kelvin Zou",
+        "Kai-Chiang Wu",
+        "Carole-Jean Wu",
+        "Yang Song",
+        "Qifan Wang",
+        "Ziheng Jiang",
+        "Mohamed S. Abdelfattah"
+      ],
+      "published": "2026-12-02T11:32:12Z",
+      "updated": "2026-12-02T11:32:12Z",
+      "abstract": "Storing and reusing computed states allows LLM serving systems to avoid redundant prefill computation for shared prefixes, reducing time to first token. As context lengths and the number of reusable prefixes grow, however, limited cache capacity forces evictions and expensive recomputation, making storage efficiency critical. This challenge is further complicated by modern hybrid architectures that maintain recurrent and sliding-window states in addition to KV caches, requiring compression strategies that account for model architecture, workload characteristics, and reconstruction cost. We present AutoCache, an agent-driven framework that automatically discovers compression and reconstruction programs for prefix caches. Given a model, dataset, and accuracy target, AutoCache explores a large combinatorial space of compression techniques to compose effective cache-compression recipes, refine existing methods, and discover data- and model-architecture-specific compression opportunities. On the RULER benchmark with 32K context, AutoCache achieves 291.1x KV-cache compression on Qwen3.5-9B, compared with 16.0x for the strongest evaluated baseline. It does so by composing factorization, quantization, entropy coding, and protection of high-saliency cache entries in ways that would be difficult to design manually. More importantly, AutoCache can seamlessly extend compression beyond KV caches to recurrent states in hybrid models. By discovering and exploiting a previously unexploited low-rank structure in these recurrent states, AutoCache achieves 222.6x compression of the total cache memory footprint. These results demonstrate the potential of automatically discovering compression algorithms that are tailored to the model architecture and workload, therefore enabling substantially more storage-efficient prefix caching for LLM serving.",
+      "arxiv_categories": [
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.03651",
+      "pdf_url": "https://arxiv.org/pdf/2612.03651",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "quantization",
+        "attention-kv-cache",
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03595",
+      "versioned_id": "2612.03595v1",
+      "title": "Not Intruders, but Over-Amplified Directions: Rethinking Forgetting in LoRA and Full Fine-Tuning",
+      "authors": [
+        "Rongguang Liang",
+        "Renchi Yang"
+      ],
+      "published": "2026-12-02T10:48:59Z",
+      "updated": "2026-12-02T10:48:59Z",
+      "abstract": "Fine-tuning pretrained language models can degrade capabilities acquired during pretraining under both full fine-tuning and LoRA, commonly known as forgetting. Recent work mitigates LoRA-induced forgetting by identifying and shrinking intruder dimensions, which implicitly reduces the magnitude of the model update. Our empirical study reveals that globally scaling the update towards the pretrained weights substantially reduces pretraining loss (i.e., mitigates forgetting) for both LoRA and full fine-tuning. We explain this effect through local loss geometry: around the fine-tuned solution, a small retraction reduces pretraining loss to first order, while second-order curvature makes a substantial contribution to the corresponding increase in downstream-task loss. This analysis further reveals that update directions differ substantially in their recovery-cost trade-offs. We call directions whose retraction provides large first-order pretraining-loss recovery with little increase in downstream-task loss over-amplified directions (OADs). A decomposition of first-order directional recovery reveals a term proportional to direction energy, motivating our energy-based proxy for selecting approximate OADs using only the pretrained and fine-tuned model weights. Our experiments covering four fine-tuning tasks exhibit that our energy-based OAD selection for both LoRA and full fine-tuning can improve upon global scaling at matched task cost across 16 RoBERTa settings and matches or exceeds every baseline in most settings among edits that reduce validation accuracy by at most 0.5%.",
+      "arxiv_categories": [
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.03595",
+      "pdf_url": "https://arxiv.org/pdf/2612.03595",
+      "code_urls": [],
+      "comment": "19 pages, 9 figures, 19 tables",
+      "journal_ref": "",
+      "topics": [
+        "efficient-training"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03585",
+      "versioned_id": "2612.03585v1",
+      "title": "Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?",
+      "authors": [
+        "Ashwini Mandal",
+        "Kashish Bataju",
+        "Projan Shakya",
+        "Supriya Adhikari",
+        "Shreya Shrestha",
+        "Kristina Ghimire",
+        "Vaghawan Ojha"
+      ],
+      "published": "2026-12-02T10:39:36Z",
+      "updated": "2026-12-02T10:39:36Z",
+      "abstract": "Fine-tuning adapts pretrained large language models (LLMs) to specific tasks and domains, but full-parameter fine-tuning requires substantial GPU memory and computational resources. Low-Rank Adaptation (LoRA) addresses this limitation by freezing pretrained weights and learning lightweight low-rank matrices. QLoRA further reduces memory requirements by quantizing the frozen model weights to 4-bit precision while maintaining trainable LoRA adapters. However, fine-tuning large quantized models are still constrained by GPU memory capacity. Layer-Streamed QLoRA addresses this challenge by keeping only a subset of model layers in GPU memory at a time and transferring layers between CPU and GPU as they are needed during the forward and backward passes. This reduces peak GPU memory use, at the cost of additional data-transfer overhead. We compare standard QLoRA and layer-streamed QLoRA on twelve configurations from the Phi-3, Qwen3, and Qwen3.5 families, spanning 0.6B to 32B parameters and fine-tuned on Dolly-15k. Ten configurations used the same GPU for both methods; the two largest standard runs used a second GPU. Across the twelve model configurations, benchmark scores are closely matched but not identical: the largest standard-versus-streamed gaps are 0.0099 on GSM8K and 0.0026 on MMLU, with no consistent direction favoring either method. Initial run final evaluation loss relative differences remain below 0.003, while logits and trained checkpoints are not numerically identical. We observed that streaming lowers peak GPU memory in every configuration, at the cost of 1.05$\\times$ to 4.99$\\times$ longer training on the same GPU, while retaining similar performance. This illustrates the possibility of training larger LLM models using lower computational resources.",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.03585",
+      "pdf_url": "https://arxiv.org/pdf/2612.03585",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "efficient-training"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03576",
+      "versioned_id": "2612.03576v1",
+      "title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
+      "authors": [
+        "Xiaolin Lin",
+        "Kai-Chiang Wu",
+        "Freddy Gabbay",
+        "Shaoyi Huang",
+        "Bing Li",
+        "Grace Li Zhang"
+      ],
+      "published": "2026-12-02T10:35:12Z",
+      "updated": "2026-12-02T10:35:12Z",
+      "abstract": "Speculative decoding speeds up large language models: a small drafter proposes several tokens, and the target model verifies them in one step. However, the acceptance of widely used drafters drops sharply on long inputs that the target handles well. We find that this drop comes mainly from distance: a drafter keeps its acceptance while the text it needs lies well within its effective range, the farthest distance it met in training and can attend to, and loses much of it once this text lies farther back. A longer input also lowers acceptance, but less. We observe this proximity law in EAGLE-3, DFlash and DSpark drafters of several targets, whether training or an attention window sets the range. It leads to a placement principle: a method restores much of the lost acceptance when it places the needed text within the effective range. As one way to apply this principle, we propose FreeLong, a training-free and lossless method that moves the needed text into the drafter's effective range. The target picks the needed sentences with its own attention, and the drafter reads only these sentences and the most recent tokens, in a 2K token working set. Across ten released drafters at 32K and 128K tokens, FreeLong raises acceptance to 1.8-2.6 times that of the original drafters on RULER and 1.2-2.6 times on AgentLongBench. In SGLang, it decodes 1.6-6.6 times faster than the target alone and 1.2-2.3 times faster than the original drafters.",
+      "arxiv_categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.03576",
+      "pdf_url": "https://arxiv.org/pdf/2612.03576",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "decoding-reasoning"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03474",
+      "versioned_id": "2612.03474v1",
+      "title": "GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization",
+      "authors": [
+        "Runqi Meng",
+        "Zonghao Lin",
+        "Anqi Tang",
+        "Ziyang Zong",
+        "An Yan",
+        "Yingfang Zhu",
+        "Fengjie Zhu",
+        "Leilei Cao"
+      ],
+      "published": "2026-12-02T09:25:52Z",
+      "updated": "2026-12-02T09:25:52Z",
+      "abstract": "Video relighting modifies scene illumination while preserving the content and motion of the source video. Text provides an intuitive way to specify lighting direction and atmosphere, yet achieving spatially accurate illumination changes and temporal consistency under scene motion remains challenging. We present GLOSS-Relight, a text-guided framework that integrates geometry-anchored lighting conditioning, one-step generation, and source-guided temporal stabilization. Specifically, we propose a Geometry-Anchored Relative Lighting Buffer (GeAR-Buffer) that combines first-frame geometry with text-specified lighting parameters to encode source-relative illumination changes and directional surface responses. Conditioned on the GeAR-Buffer, our one-step relighting model then predicts the relit latent directly from the source latent in a single diffusion transformer evaluation. Finally, source-guided temporal stabilization exploits optical flow from the source video to align neighboring relit frames, suppress residual flicker, and selectively restore high-resolution details. We evaluate GLOSS-Relight on two benchmarks. On the 300-case paired benchmark, GLOSS-Relight improves PSNR by 5.96 dB and reduces LPIPS by 47.1% relative to the strongest evaluated baseline on both metrics, using lighting recipes fitted to the first reference frame. On 120 unpaired DAVIS cases, qualitative results demonstrate control over lighting direction and atmosphere using only the source video and a text prompt. For 81-frame clips, GLOSS-Relight achieves a 2.85x speedup in model inference over the fastest evaluated baseline.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.03474",
+      "pdf_url": "https://arxiv.org/pdf/2612.03474",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "distillation",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03471",
+      "versioned_id": "2612.03471v1",
+      "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+      "authors": [
+        "Xin Li",
+        "Yuchen Xie",
+        "Hao Jiang",
+        "Wei Chow",
+        "Jia-Wang Bian",
+        "Chau Yuen"
+      ],
+      "published": "2026-12-02T09:23:51Z",
+      "updated": "2026-12-02T09:23:51Z",
+      "abstract": "Video generators can render a convincing bouncing ball, but its motion rarely follows the prompt. Recent agents simulate the motion first and have a generator render it, but none checks the delivered video against its simulation, and the generator can drift from it. We introduce PhysVideo, an agent that also measures acceleration, period and rebound ratio in each generated video and reconciles them with its own simulation. Where the two disagree, it repairs a wrong program by simulating again, at no generator cost, and a drifted render with one more generator call. Every delivered video comes with a physics bill that lists the requested, simulated and measured values. To test it, we build PhysSpec, 600 rigid-body tasks with simulated reference outcomes. On a sealed split of 300 tasks, PhysVideo passes 86.3% (55.7% under a verified check), while text-to-video generation reaches 1.6% when a vision-language model picks the best of eight samples. The verified check requires a correct program and a video whose tracked motion follows the simulation recorded in its bill. With each of five planners, PhysVideo passes 11.6 to 17.9 points more single-event tasks under an independent measurer than an agent that checks only the simulation. It uses 1.3 to 2.7 generator calls instead of eight. Verifiable outcomes also pick better renders than learned judges and train a better open planner than a judge's filter.",
+      "arxiv_categories": [
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.03471",
+      "pdf_url": "https://arxiv.org/pdf/2612.03471",
+      "code_urls": [],
+      "comment": "Project page: https://lixin.ai/PhysVideo",
+      "journal_ref": "",
+      "topics": [
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03406",
+      "versioned_id": "2612.03406v1",
+      "title": "MAB-Sparse: Accelerating MLLM Prefill via Modality-Aware Balanced N:M Activation Sparsity",
+      "authors": [
+        "Yaoxin Yang",
+        "Peng Ye",
+        "Maosen Zhao",
+        "Chenyu Huang",
+        "Xudong Tan",
+        "Jia Hao",
+        "Tao Chen"
+      ],
+      "published": "2026-12-02T08:37:27Z",
+      "updated": "2026-12-02T08:37:27Z",
+      "abstract": "Multimodal large language models (MLLMs) process many visual and text tokens during prefill, making decoder linear layers a major inference bottleneck. N:M activation sparsity can reduce this cost, but existing methods overlook multimodal activation characteristics. Our work presents the first systematic study of N:M activation sparsity for MLLM prefill and identifies two key challenges: visual and text tokens rely on different important channels, and important channels compete for a fixed retention budget within local groups. To this end, we propose MAB-Sparse, a Modality-Aware Balanced N:M Activation Sparsity framework. First, Modality-aware Channel Reordering (MCR) combines modality-specific activation statistics with weight sensitivity to distribute important channels across local groups at three activation sites. Second, Head-aware Balanced Grouping (HBG) exploits head-level importance to construct stratified cross-head groups at shared within-head dimensions. Third, a fused CUDA packing kernel performs mapped reads, dynamic Top-$N$ selection, and sparse packing for direct sparse-GEMM execution. Experiments on four MLLMs and nine multimodal benchmarks show that MAB-Sparse better preserves performance than existing methods under 2:4, 4:8, and 8:16 sparsity, while achieving up to $1.62\\times$ decoder-prefill speedup.",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.03406",
+      "pdf_url": "https://arxiv.org/pdf/2612.03406",
+      "code_urls": [],
+      "comment": "In peer review",
+      "journal_ref": "",
+      "topics": [
+        "pruning"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03321",
+      "versioned_id": "2612.03321v1",
+      "title": "Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering",
+      "authors": [
+        "Yang Gao",
+        "Zuoxu Zhao",
+        "Jianshu Zhang",
+        "Xing Wang",
+        "Lin Meng"
+      ],
+      "published": "2026-12-02T07:29:29Z",
+      "updated": "2026-12-02T07:29:29Z",
+      "abstract": "Growing data-privacy and governance demands increasingly compel institutions to self-host language models rather than transmitting sensitive queries and proprietary knowledge graphs (KGs) to external cloud services; under practical hardware and serving-cost constraints, locally deployed 8B-27B small-to-medium language models (SLMs) offer economical choices yet operate under tight context-memory limits. However, existing KG retrieval methods suffer from slow traversal speed, complex fine-tuning or multi-agent deployment, and heavy prompt token consumption that inflates inference latency, raising a central hypothesis: can accurate multi-hop KG retrieval be achieved with fewer tokens, faster speed, and simpler training-free deployment? To test this hypothesis, we propose Coupled Activation-Flow Gated Memory Knowledge Retrieval (CAF-GMKR), a single-step, training-free framework that couples unique-predicate hybrid priors and one-hop compound value type (CVT) sibling lookahead with a forgetting-contracted graph memory, multi-parent atomic path blocks, and twin-greedy submodular knapsack selection under exact byte-pair encoding (BPE) ceilings. Across locked evaluations on WebQSP (N=1,639) and zero-shot MetaQA (N=3,000) spanning three local 5-bit SLMs (Qwen3-27B, Qwen3-8B, and Llama-3.1-8B-Instruct) and five BPE ceilings (1k-12k), CAF-GMKR attains 0.6817-0.7458 Set F1 on 27B (0.8063-0.8093 on two-hop CVTs at 8k-12k), outperforming nine single-step baselines (p <= 0.0002) and iterative Think-on-Graph agents (+23.5-31.3 points at 1k). Notably, 27B CAF-GMKR at 2,048 tokens (0.7158 F1) surpasses 8,000-token baselines, 8B backbones peak at 2k-4k (0.7022 and 0.6821 F1, exceeding 8k), and 12k retrieval accelerates by 26.7x (357.5 ms), validating token-frugal, cross-family KG retrieval for private on-premise SLMs.",
+      "arxiv_categories": [
+        "cs.CL"
+      ],
+      "url": "https://arxiv.org/abs/2612.03321",
+      "pdf_url": "https://arxiv.org/pdf/2612.03321",
+      "code_urls": [],
+      "comment": "33 pages, 7 figures, 11 tables (including Supplementary Material Sections S1-S6 and Tables S1-S10). Yang Gao and Zuoxu Zhao contributed equally to this work",
+      "journal_ref": "",
+      "topics": [
+        "distillation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03308",
+      "versioned_id": "2612.03308v1",
+      "title": "CHARM: Compressible Hilbert Order Autoregressive Model for Image Generation",
+      "authors": [
+        "Enhan Zhao",
+        "Jingxing Gao",
+        "Sen Ye",
+        "Yuanrui Zhang",
+        "Wei Wu",
+        "Di He"
+      ],
+      "published": "2026-12-02T07:21:09Z",
+      "updated": "2026-12-02T07:21:09Z",
+      "abstract": "In this paper, we present CHARM, a Compressible Hilbert Order AutoRegressive Model that jointly considers spatial locality and inference efficiency in generation-order design. CHARM adopts the Hilbert order, a recursively constructed traversal that keeps contiguous intervals in the generation sequence spatially concentrated. By introducing the notion of $β$-Hölder locality, we prove that the Hilbert order achieves the optimal exponent $β=1/2$, which in turn guarantees high local-context coverage. In contrast, raster and diagonal zigzag orders admit only the trivial exponent $β=0$, leaving their worst-case local-context coverage without any non-trivial guarantee. We further show that the Hilbert order naturally induces meaningful spatial blocks for compression. To show this, we introduce a power-of-four partition for any sequence whose intervals always correspond to square regions at multiple scales under Hilbert order. Using learned summary tokens to represent each such region with a single KV cache entry, CHARM reduces the attention computation to $\\mathcal{O}(n^2\\log n)$ and KV cache space to $\\mathcal{O}(\\log n)$. On class-conditional ImageNet generation, our recursively compressed 1.5B model achieves 1.64 FID at 256 resolution and 1.87 FID at 512 resolution. Across model scales and resolutions, CHARM improves throughput by up to $19.75\\times$ over matched uncompressed baselines, achieving a favorable balance between generation quality and efficiency. Additional experiments show that the same design extends to continuous-latent autoregression.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.03308",
+      "pdf_url": "https://arxiv.org/pdf/2612.03308",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03269",
+      "versioned_id": "2612.03269v1",
+      "title": "Time Tells Difference: Temporal Mahalanobis-Guided Token Pruning in Large Video-Language Models",
+      "authors": [
+        "Zhe Liu",
+        "Yuxuan Liang",
+        "Xu Li",
+        "Xiaolei Chen",
+        "Haotian Chen",
+        "Rui Zhu",
+        "Wenjuan Meng",
+        "Fan Shi",
+        "Xiangyang Xue",
+        "Bohan Zhang",
+        "Haiyang Yu"
+      ],
+      "published": "2026-12-02T06:48:10Z",
+      "updated": "2026-12-02T06:48:10Z",
+      "abstract": "Video Large Language Models (Video-LLMs) have shown strong capabilities in video understanding, but their inference cost increases rapidly with the number of input frames and visual tokens. Compared with static images, videos contain richer temporal dynamics as well as substantial spatial and temporal redundancy, making efficient token compression essential for scalable reasoning. We propose TimeTD, a training-free video token compression method that performs adaptive frame-wise budget allocation and intra-frame token selection under a fixed compression ratio. Specifically, we first measure frame-level temporal novelty using a bounded Hellinger score between the current-frame token distribution and the accumulated history, and use it to allocate frame-wise token budgets. We then rank tokens within each frame using Mahalanobis distance and retain the most discriminative ones for downstream reasoning. This design enables the model to preserve more tokens for structurally informative frames while filtering redundant content within each frame. We integrate the method into LLaVA-OneVision and LLaVA-Video in a plug-and-play manner, and evaluate it on LongVideoBench, Video-MME, NExT-QA, and MVBench. Remarkably, under a 25\\% token budget, it achieves 101.0\\% performance retention on LLaVA-OneVision, highlighting the effectiveness of jointly modeling inter-frame heterogeneity and intra-frame token distinctiveness for efficient Video-LLM inference.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.03269",
+      "pdf_url": "https://arxiv.org/pdf/2612.03269",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "pruning"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03240",
+      "versioned_id": "2612.03240v1",
+      "title": "Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation",
+      "authors": [
+        "Jaa-Yeon Lee",
+        "Jong Chul Ye"
+      ],
+      "published": "2026-12-02T06:15:33Z",
+      "updated": "2026-12-02T06:15:33Z",
+      "abstract": "Existing forcing strategies mitigate drift in autoregressive video diffusion models by retaining selected historical key-value (KV) cache entries. However, such rule-based retention can restrict dynamic scene evolution, introduce visual artifacts, and propagate errors under prompt changes. These limitations arise from failing to distinguish useful from conflicting history and account for its varying utility across denoising steps and prompt changes. To address these limitations, here we present a framework, Policy Forcing, which learns a lightweight policy that selectively masks cached frames from a frozen generator's attention at each denoising step. Since each cache entry's utility depends on which others remain, a single video-level reward provides insufficient supervision for individual masking decisions. We thus formulate cache masking as a Markov decision process (MDP) that sequentially drops cached frames using counterfactual comparisons under shared conditions. We show that our policy improves temporal consistency and visual quality in minute-long videos, transfers to other generators without retraining, and composes with a separate task-specific policy for multi-prompt generation.",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.03240",
+      "pdf_url": "https://arxiv.org/pdf/2612.03240",
+      "code_urls": [],
+      "comment": "18 pages",
+      "journal_ref": "",
+      "topics": [
+        "attention-kv-cache",
+        "diffusion-acceleration",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03220",
+      "versioned_id": "2612.03220v1",
+      "title": "FastDIRE: Accelerating Diffusion-Generated Image Detection with Multi-Level Reconstruction Errors",
+      "authors": [
+        "Jingye Li",
+        "Hongyi Zhou",
+        "Yangjun Lu",
+        "Jinglai Li",
+        "Jin Zhu"
+      ],
+      "published": "2026-12-02T05:57:42Z",
+      "updated": "2026-12-02T05:57:42Z",
+      "abstract": "Diffusion models can generate highly realistic images, creating a need for accurate and efficient detectors to mitigate potential misuse and associated ethical concerns. Diffusion Reconstruction Error (DIRE) achieves strong detection performance by exploiting the difference between an input image and its diffusion-based reconstruction. However, its default inference procedure requires tens of forward and reverse diffusion steps, each involving an evaluation of a large neural network, which limits practical deployment. We propose FastDIRE, a multi-level reconstruction error framework that uses error signals at intermediate noise levels rather than relying solely on the final reconstruction. By aggregating these complementary signals, FastDIRE shortens the diffusion trajectory while retaining discriminative information by properly balancing the estimation bias and variance. Our experiments show that using reconstruction errors from three levels achieves detection accuracy nearly identical to that of DIRE while reducing the number of U-Net evaluations from 40 to 3. Across additional cross-generator, cross-dataset, and image-perturbation experiments, FastDIRE matches or even slightly improves upon DIRE and outperforms a range of baselines.",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.03220",
+      "pdf_url": "https://arxiv.org/pdf/2612.03220",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "diffusion-acceleration"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03091",
+      "versioned_id": "2612.03091v1",
+      "title": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
+      "authors": [
+        "Wenshui Luo",
+        "Jialiang Tang",
+        "Jie Yang",
+        "Chen Gong"
+      ],
+      "published": "2026-12-02T03:51:48Z",
+      "updated": "2026-12-02T03:51:48Z",
+      "abstract": "Knowledge Distillation (KD) is widely adopted to compress Large Language Models (LLMs) by aligning the output distributions of teacher model and student model. However, output matching alone does not explicitly characterize the internal computations reflecting the teacher's reasoning capability, and directly aligning the representations of paired Transformer components risks disrupting the student's intrinsic reasoning pattern. To address these limitations, we propose model-inherent Reasoning Circuit Distillation (RCD). RCD characterizes model-inherent reasoning patterns as critical circuits formed by Transformer edges, with a separate circuit identified for each model using Edge Attribution Patching with Integrated Gradients. Subsequently, to transfer the teacher's reasoning capability, RCD aligns the predictive effects of both circuits by matching the logit variations induced by circuit attenuation. Theoretically, we establish guarantees for recovering the ground-truth reasoning circuits and show that the empirical RCD loss controls the population discrepancy in predictive effects between the ground-truth circuits of the teacher model and the student model. Experiments on mathematical reasoning and code generation show that RCD consistently outperforms state-of-the-art KD methods.",
+      "arxiv_categories": [
+        "cs.CL"
+      ],
+      "url": "https://arxiv.org/abs/2612.03091",
+      "pdf_url": "https://arxiv.org/pdf/2612.03091",
+      "code_urls": [],
+      "comment": "27 pages, 10 figures, 9 tables",
+      "journal_ref": "",
+      "topics": [
+        "distillation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03067",
+      "versioned_id": "2612.03067v1",
+      "title": "Shallow Training, Deep Gains: Scaling Reward Fine-Tuning Across Depths in Looped Models",
+      "authors": [
+        "Boshi Zhang",
+        "SiYuan Ma",
+        "Yudong Gao",
+        "Yutian Zhang",
+        "Fenghua Zhang",
+        "Xiaojin Huang",
+        "Runhan Huang"
+      ],
+      "published": "2026-12-02T03:26:03Z",
+      "updated": "2026-12-02T03:26:03Z",
+      "abstract": "Looped models scale computation by repeatedly applying shared weights across depths, but reward fine-tuning typically pays for every pass used at deployment. We investigate whether improving a deep computation requires learning from equally deep rollouts. We evaluate mainstream open-weight looped models, including Looped-DiT, Ouro, Dory, Huginn, SenseNova-Loop, and LoopVL, across image generation, language reasoning, and vision-language understanding. Under matched training-time budgets, shallow training outperforms full-depth training in almost all primary image and language comparisons and remains competitive across additional seeds and rewards. Training at shallow depths with informative reward signals can unlock improvements at greater recurrent depths through shared weights. The effective training depth depends on whether shallow outputs provide informative reward signals. At deployment, reusing the trained core across all passes outperforms every single-position substitution on both image backbones. These gains extend across deployment depths and generalize beyond the training reward. Shallow reward fine-tuning thus offers a plug-and-play approach to depth-scalable improvement, without architectural changes or additional training objectives.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.03067",
+      "pdf_url": "https://arxiv.org/pdf/2612.03067",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "diffusion-acceleration"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03052",
+      "versioned_id": "2612.03052v1",
+      "title": "Strassen-Winograd Matrix Multiplies and Apple Silicon: Two Fast Things That Go Fast Together",
+      "authors": [
+        "David G. Andersen"
+      ],
+      "published": "2026-12-02T03:09:03Z",
+      "updated": "2026-12-02T03:09:03Z",
+      "abstract": "Matrix multiplication accounts for 84--94% of prompt-processing (prefill) runtime in local large language model (LLM) serving on Apple Silicon. Unified-memory Apple M1--M4 systems are designed with a relatively balanced compute/memory bandwidth ratio that makes using Strassen-Winograd-style sub-cubic matrix multiplication algorithms worthwhile: These algorithms reduce total computation at the expense of extra memory traffic. DropKS is a lightweight wrapper around system GEMM libraries that speeds large (roughly 2,048 x 2,048 and larger) matrix multiplies. It combines an optimized Strassen-Winograd implementation with LLM-specific folding of dequantization into adjacent operators, and corrects an important source of numerical error to which SW algorithms are vulnerable at low precision by selectively peeling rows with large values (<bos> peeling). End to end in mlx-lm, DropKS reduces time-to-first token, or TTFT, in Llama-3 by 5.5--12.3%. On 4-bit and 8-bit quantized 8B (Llama-3) and 27B (Qwen 3.8) models, the combination of techniques it provides reduces TTFT by 8.5--20% while preserving corpus perplexity and token agreement.",
+      "arxiv_categories": [
+        "cs.DC",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.03052",
+      "pdf_url": "https://arxiv.org/pdf/2612.03052",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "quantization",
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03043",
+      "versioned_id": "2612.03043v1",
+      "title": "Axolotl: Generation of Area Forecast Discussions From AI Weather Models",
+      "authors": [
+        "Aristeidis Panos",
+        "John Bronskill",
+        "Rupert Menneer",
+        "Cristiana Diaconu",
+        "Aliaksandra Shysheya",
+        "Katherine Collins",
+        "Shoaib Ahmed Siddiqui",
+        "Ryan Sze-Yin Chan",
+        "Wessel Bruinsma",
+        "Will Tebbutt",
+        "Anna Allen",
+        "Jonathan Weyn",
+        "Miri Zilka",
+        "Richard E. Turner"
+      ],
+      "published": "2026-12-02T03:01:41Z",
+      "updated": "2026-12-02T03:01:41Z",
+      "abstract": "AI weather models produce increasingly high-dimensional forecasts spanning many variables, atmospheric levels, locations, and lead times. For downstream use, these numerical forecasts often need to be interpreted and transformed into concise, application-relevant information such as area forecast discussions (AFDs). Large language models (LLMs) provide a natural mechanism for this transformation, but require an effective means to connect to the rich forecast state produced by the weather model. We introduce Axolotl, a parameter-efficient framework that connects an AI weather model to an LLM through the weather model's internal latent state. Latent forecast embeddings for the region of interest are projected into the LLM's input embedding space and processed alongside the text prompt. Both model backbones remain frozen, with only lightweight projection and adaptation parameters learned. We compare this latent interface with alternatives based on text summaries of selected variables and the native gridded spatial fields output by weather models. We train and evaluate our system using more than 800,000 paired weather states and forecast targets derived from National Weather Service Area Forecast Discussions. The latent interface achieves the strongest aggregate performance on a multiple-choice meteorological interpretation task, outperforming a frontier model by a margin of 21.8 percentage points. It also performs strongly on open-ended forecast generation where nearly 60% of the generated forecasts receive a score of 6 or 7 on a seven-point scale from an LLM-as-a-judge, while a novel learned weather-state-text evaluator classifies 93.6% of the generations as consistent with the provided weather state.",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.CE"
+      ],
+      "url": "https://arxiv.org/abs/2612.03043",
+      "pdf_url": "https://arxiv.org/pdf/2612.03043",
+      "code_urls": [],
+      "comment": "29 pages, 3 tables, 10 figures",
+      "journal_ref": "",
+      "topics": [
+        "efficient-training"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03029",
+      "versioned_id": "2612.03029v1",
+      "title": "Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error",
+      "authors": [
+        "Shrey Shah",
+        "Rohith Kukkala"
+      ],
+      "published": "2026-12-02T02:46:57Z",
+      "updated": "2026-12-02T02:46:57Z",
+      "abstract": "Local four-bit KV-cache quantization preserves language-model quality on some models and fails severely on others. Across eight models, we find small value penalties but widely varying key sensitivity. We investigate a source of this variation: persistent channel offsets that consume a shared key range. A fixed offset cancels in exact softmax attention, yet rounding can turn it into position-varying error that changes relative logits. Native-key measurements show that rare rounding-code changes account for substantial temporal-error energy. In two biased architectures, the rotated key-projection bias accounts for nearly all measured first-layer key energy. Subtracting it before quantization and restoring it afterward repairs severe four-bit degradation; StableLM also benefits from tracking its positional trajectory rather than removing only its fixed mean. To locate the prediction effects, we fit complete baseline and centred grids before substituting reconstructed outputs on shifted coordinates or their block neighbours. Shifted-coordinate outputs suffice for almost all four-bit recovery in Qwen2.5. At two bits, neighbouring outputs become consequential, with the attribution depending on the selected coordinates. Local reconstruction error and attention divergence can improve while prediction loss worsens. Whole-model comparisons establish a practical limit: centring repairs a retained channel-grouped layout, while token grouping gives lower loss at two-bit keys across the tested panel. The study connects shared ranges to prediction error and separates fixed-offset removal from reconstruction of a positional component.",
+      "arxiv_categories": [
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.03029",
+      "pdf_url": "https://arxiv.org/pdf/2612.03029",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "quantization"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03021",
+      "versioned_id": "2612.03021v1",
+      "title": "Multi-Signal Internal-State Online Quality Monitoring for LLM Serving",
+      "authors": [
+        "Yibo Zhao",
+        "Nengneng Yu",
+        "Sixian Xiong",
+        "Yunze Zhao",
+        "Zaoxing Liu"
+      ],
+      "published": "2026-12-02T02:39:49Z",
+      "updated": "2026-12-02T02:39:49Z",
+      "abstract": "Internal-state probes can flag hallucinations, unsafe outputs, and prompt injections while an LLM is still generating, at a fraction of the cost of text judges. Production deployments need many such probes at once, chosen per request and reading different layers and tokens. Yet serving engines replay CUDA graphs over continuously batched requests, leaving no clean way to reach activations: host hooks give up graph replay, in-graph probe kernels slow every decoding step, and data-collection layers copy fixed layers whether or not any monitor needs them. We present MISO (\\emph{Multi-Signal Internal-State Online} monitoring), a system for LLM serving built on one idea: integrate monitoring per \\emph{observation}, one request's activation at one layer and step, rather than per probe. Because probe demand is sparse and overlapping, MISO compiles all active monitors into a per-step capture plan, captures each planned observation once inside an unchanged CUDA graph, and shares it across monitors outside the graph. On vLLM, MISO adds at most 0.4\\% median TPOT by default and 1.4--3.8\\% under 16-monitor stress, versus 8.6--13.4\\% for in-graph kernels that support only 9 of the 16 monitors. It exports $67\\times$ fewer bytes than static capture and powers a multi-agent guard that cuts hijacking propagation in AutoGen from 52\\% to 8\\%.",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "url": "https://arxiv.org/abs/2612.03021",
+      "pdf_url": "https://arxiv.org/pdf/2612.03021",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.03006",
+      "versioned_id": "2612.03006v1",
+      "title": "Distilling Language Knowledge Across Generative Processes",
+      "authors": [
+        "Yangtian Zhang",
+        "Yizhe Zhang",
+        "Hanqing Zeng",
+        "Yuxin Xiao",
+        "David van Dijk",
+        "Rex Ying",
+        "Yang Song",
+        "Fei Sha"
+      ],
+      "published": "2026-12-02T02:27:40Z",
+      "updated": "2026-12-02T02:27:40Z",
+      "abstract": "Diffusion language models enable parallel text generation. Prior work has shown that distillation from pretrained autoregressive (AR) models offers a promising route to acquiring strong language capabilities. However, the causal-prefix supervision used in prior work does not fully account for the mismatch between the two generation processes: an AR teacher predicts from a left prefix, while a diffusion student reconstructs missing text using observed context on both sides. To address this mismatch, we introduce CrossDLM, a framework for distilling language knowledge across these generative processes. CrossDLM uses the teacher's sequence-level scores to evaluate candidate tokens in the context of subsequent text, providing supervision for bidirectional reconstruction. This supervision incorporates visible evidence while accounting for uncertainty in unresolved content. Shared teacher computation across token alternatives and aggregation over a small number of student-generated completions make this supervision practical. With on-policy self-distillation, CrossDLM converts pretrained AR checkpoints into DLMs using approximately 0.10B generated rollout tokens per model. It outperforms causal-prefix distillation across a range of benchmarks and model families.",
+      "arxiv_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.03006",
+      "pdf_url": "https://arxiv.org/pdf/2612.03006",
+      "code_urls": [],
+      "comment": "31 pages, including appendix",
+      "journal_ref": "",
+      "topics": [
+        "distillation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.02987",
+      "versioned_id": "2612.02987v1",
+      "title": "PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching",
+      "authors": [
+        "Geraldo F. Oliveira",
+        "Ahmet Caner Yüzügüler",
+        "Renzo Andri",
+        "Arash Tavakkol",
+        "Mohammad Sadrosadati",
+        "Onur Mutlu",
+        "Lukas Cavigelli"
+      ],
+      "published": "2026-12-02T01:50:57Z",
+      "updated": "2026-12-02T01:50:57Z",
+      "abstract": "The weights of frontier mixture-of-experts (MoE) large language models (LLMs) exceed the on-package memory capacity of modern accelerators. High bandwidth flash (HBF) addresses this capacity gap by stacking NAND flash dies in the form factor of high bandwidth memory (HBM). However, the sparse and dynamic expert selection of MoE models limits the performance of a demand-driven HBF controller. One possible solution is to prefetch experts ahead of time, as MoE offloading systems do. Our goal is to increase the decode throughput of MoE LLM inference on an HBF-equipped inference accelerator by efficiently prefetching experts from HBF into HBM. To this end, we propose PACER (Prefetching And Caching of Experts under Read disturb). The key idea of PACER is to make expert prefetching resource-aware, so that a prefetch uses only the HBM bandwidth that the inference accelerator leaves idle, the HBM capacity that the KV cache does not occupy, and the flash reads that storing experts in HBM saves. PACER leverages this key idea in software and in hardware. In software, the PACER runtime manages an HBM expert cache with a hint-protected replacement policy, which protects prefetched experts from eviction until the expert kernels of their layer finish. In hardware, the PACER controller comprises (i) a copy-preserving read unit, which serves demand reads from prefetched experts instead of reading these experts from HBF, (ii) an HBM write throttling engine, which throttles the HBM writes of prefetched experts, and (iii) a lifetime control engine, which limits the flash reads of useless prefetches to the flash reads that storing experts in HBM saves.",
+      "arxiv_categories": [
+        "cs.AR"
+      ],
+      "url": "https://arxiv.org/abs/2612.02987",
+      "pdf_url": "https://arxiv.org/pdf/2612.02987",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "attention-kv-cache",
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.02985",
+      "versioned_id": "2612.02985v1",
+      "title": "LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models",
+      "authors": [
+        "Haiyu Wang",
+        "Sai Qian Zhang",
+        "Steven Li"
+      ],
+      "published": "2026-12-02T01:48:45Z",
+      "updated": "2026-12-02T01:48:45Z",
+      "abstract": "Speculative decoding speeds up vision-language models (VLMs) without changing their outputs, but block drafters such as DFlash scale poorly with context: each keeps its own key-value (KV) cache of the prompt, which costs GPU memory and prefill, and its acceptance falls as documents grow. Hybrid VLMs already hold a memory of the context: the fixed-size states of their Gated DeltaNet (GDN) layers and the KV caches of a few full-attention layers. We propose LinearSpec, a drafter that reads this memory in place instead of building its own. Its four layers start from the target VLM's top four (three GDN layers and the last attention layer), continue the target's GDN states and attend to that attention layer's KV cache, so LinearSpec needs no KV cache or prefill of its own. An entry projection estimates the input to these layers, and a sequential GDN head conditions each draft on the earlier ones. Trained on the same data as DFlash and DSpark (DFlash's backbone with a sequential head) and run in SGLang on Qwen3.5-4B, LinearSpec matches DFlash on short prompts. On 128K-token documents given as page images, it decodes 17% faster than DFlash and 9% faster than DSpark. The gain holds for document questions about tables, charts and figures, and is small on videos without subtitles. Without a draft KV cache, more concurrent requests fit in GPU memory. The gains carry over to Qwen3.5-2B and 9B.",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.02985",
+      "pdf_url": "https://arxiv.org/pdf/2612.02985",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "attention-kv-cache",
+        "decoding-reasoning",
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.02918",
+      "versioned_id": "2612.02918v1",
+      "title": "Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays",
+      "authors": [
+        "Zhengle Wang",
+        "Hanxu Yan",
+        "Weizheng Wang",
+        "Kyoungmin Kim",
+        "Fuheng Zhao",
+        "Chunwei Liu"
+      ],
+      "published": "2026-12-02T00:20:11Z",
+      "updated": "2026-12-02T00:20:11Z",
+      "abstract": "Semantic database systems extend SQL with foundation-model inference over unstructured data, but scaling mixed relational-semantic queries remains bottlenecked by a massive time-scale gap: relational operators run in nanoseconds to microseconds, whereas frontier LLMs take seconds per call at high monetary cost. Existing engines apply over-parameterized generative models to discrete relational predicates (Booleans, Enums, and Scores) and optimize semantic operators in isolation without global quality control. We present UniBays, a scalable semantic database system that couples high-throughput, non-generative decision models with principled pruning and global optimization. Because decision models still lag relational operators and output uncalibrated raw scores, UniBays executes queries in three stages: (1) Yannakakis-inspired relational reduction over the query skeleton to eliminate unqualified tuples before semantic evaluation; (2) a reusable, proposition-based semantic index that derives record-level necessary conditions to screen candidates across queries and data snapshots; and (3) a quality-aware global optimizer over Boolean query lineage that uses online score-bin calibration, batched inference, and selective frontier-LLM escalation to jointly minimize cost and latency under query-level precision and recall targets. Evaluated on SemBench and two new workloads (Shelob-Maintenance and Shelob-Ops built on TPC-DS) against Palimpzest, LOTUS, and SEMA, UniBays achieves the lowest latency on all 21 SemBench queries (56.8x-82.4x faster, 3.2x-7.9x cheaper, and highest mean quality at 0.858). On Shelob--whose multi-join candidate spaces reach over a billion combinations and where baselines hit the 2,000 s timeout on most queries--UniBays completes all 27 query instances in 5.8-209.4 s with F1 scores of 0.77-1.00.",
+      "arxiv_categories": [
+        "cs.DB",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.02918",
+      "pdf_url": "https://arxiv.org/pdf/2612.02918",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "pruning"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.02912",
+      "versioned_id": "2612.02912v1",
+      "title": "What Predicts Forgetting in LoRA Fine-Tuning Across Optimizers",
+      "authors": [
+        "Zhiyong Jin"
+      ],
+      "published": "2026-12-02T00:11:27Z",
+      "updated": "2026-12-02T00:11:27Z",
+      "abstract": "Which property of a fine-tuning update determines how much a language model forgets? Recent work argues that the KL divergence from the base model on the new task is the one consistent predictor. We test candidate predictors under a stricter protocol: we change the optimizer while holding task, model and LoRA adapter fixed, fit forgetting as a monotone function of each candidate on all optimizers but one, and predict the held-out optimizer. On Llama-3.2 1B and 3B fine-tuned on grade-school math, KL and weight distance fit pooled runs in-sample but predict held-out optimizers no better than a constant ($R^2\\le0.11$): at equal KL, optimizers whose updates differ in shape from AdamW's forget 20-80% more. The predictor that transfers is the K-FAC form of the Fisher-weighted update size on general text, $\\operatorname{tr}(ΔW^\\top G\\,ΔW\\,Σ)$, which combines the second moment $Σ$ of each layer's inputs with the second moment $G$ of the loss gradient at its outputs: it predicts held-out optimizers with $R^2$ 0.55-0.79 in all four model, dataset and adapter settings, including LoRA on all linear layers. Its gradient-free special case $G=I$, $\\|ΔW\\|_Σ^2=\\mathbb{E}_x\\|ΔW x\\|^2$, does as well when only the attention projections are adapted ($R^2$ 0.67-0.77) but not when the MLP is adapted (0.22). A causal test confirms the role of the input subspace: removing from every update the principal subspace of general-text inputs reduces forgetting ninefold at unchanged task accuracy and unchanged KL, whereas removing a random or least-energy subspace of the same dimension does not reduce forgetting. Forgetting under LoRA fine-tuning is governed by where the update falls relative to the inputs and loss sensitivity of general text, not by how far the model moves in weight space or in its output distribution on the new task.",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.02912",
+      "pdf_url": "https://arxiv.org/pdf/2612.02912",
+      "code_urls": [],
+      "comment": "13 pages, 5 figures, 4 tables",
+      "journal_ref": "",
+      "topics": [
+        "efficient-training"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.02898",
+      "versioned_id": "2612.02898v1",
+      "title": "$μ$Smith: An Agentic Factory for the Fastest Specialized LLM Serving Engines",
+      "authors": [
+        "Yaoyao Ding",
+        "Qidong Su",
+        "Baorun Mu",
+        "Yang Hu",
+        "Zihao Ye",
+        "Caitlin Wang",
+        "Junru Shao",
+        "Shang Wang",
+        "Gennady Pekhimenko"
+      ],
+      "published": "2026-12-01T23:37:33Z",
+      "updated": "2026-12-01T23:37:33Z",
+      "abstract": "Software engineering has long been organized around the scarcity of human expert effort, which leads to generality and modularity that split systems into abstraction layers. As a prime example, general-purpose LLM serving engines such as vLLM and SGLang are split into reusable components to support many models, hardware and use cases from the same codebase. Yet peak performance requires specialization across the boundaries, and general-purpose engines leave much performance on the table. We show that coding agents resolve this tension by circumventing the underlying scarcity of human expert effort. Provided the right guidance, agents can build a specialized serving engine from scratch for a given model, hardware and use case, applying optimizations exhausting to humans, such as sophisticated kernel fusion and overlap. We propose $μ$Smith, a serving engine factory that contains the engine building blocks and optimization methodology for the agents. In $μ$Smith, each serving step is an explicit graph of kernels compiled from source, such that the agents control how each kernel is implemented, which kernels are fused and how they overlap. In our experiments with six models on NVIDIA GB300, the agent-built specialized engines outperform the best published vLLM, SGLang and TensorRT-LLM results along the whole Pareto frontier. They deliver up to 16.0x as much throughput per GPU at equal per-user speed and serve a single user up to 1.70x faster. $μ$Smith also covers deployments that general-purpose engines do not support. For DeepSeek-V4.1-Flash on the older NVIDIA A100, within 3 days, the agents built an engine that delivers up to 1.72x the throughput per GPU of the best published vLLM results on the newer NVIDIA H100. These results herald an agentic future where specialized serving engines are \"made-to-order\" with astonishing performance compared to today's general-purpose engines.",
+      "arxiv_categories": [
+        "cs.DC",
+        "cs.SE"
+      ],
+      "url": "https://arxiv.org/abs/2612.02898",
+      "pdf_url": "https://arxiv.org/pdf/2612.02898",
+      "code_urls": [],
+      "comment": "23 pages, 13 figures, 7 tables",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.02892",
+      "versioned_id": "2612.02892v1",
+      "title": "AdaOPD: Mitigating Language-Style Gap in On-Policy Distillation for Medical VLM Post-Training",
+      "authors": [
+        "Cheng Wan",
+        "Chenjun Li",
+        "Haomiao Chen",
+        "Rachit Saluja",
+        "Fengbei Liu",
+        "Johannes C. Paetzold",
+        "Qingyu Zhao"
+      ],
+      "published": "2026-12-01T23:25:23Z",
+      "updated": "2026-12-01T23:25:23Z",
+      "abstract": "Distilling specialist medical vision-language models (VLMs) can transfer radiology report generation and visual question answering (VQA) to a single compact model. On-policy distillation (OPD) gives the student token-level feedback on its own responses. For a specialist teacher, this feedback mixes the effect of visual evidence with a mismatch in the writing style between the student and teacher. When distilling a radiology report generator into a small general-purpose VLM, standard OPD collapses into repetition within a few steps and produces lower-quality reports than offline distillation. We score the same student-generated tokens with and without the image. The change in the teacher's score measures the image's contribution, while the difference that remains under image-free teacher scoring defines the language-style gap. For the report teacher this distance is 3.05 nats per token and dominates the signal. With such a gap, repeating earlier text results in smaller penalties, and the OPD loss falls even when the report degenerates. We propose AdaOPD, which adaptively weights OPD and supervised fine-tuning (SFT) on teacher outputs. One additional image-free teacher pass estimates the language-style gap on student rollouts. AdaOPD gives supervised training on teacher-generated reports more weight when the gap is large and shifts weight toward OPD as the gap narrows. On chest X-ray report generation, AdaOPD achieves the best 1/RadCliQ on MIMIC-CXR and IU X-ray among evaluated methods, including standard OPD, GKD, offline distillation, and fixed-schedule mixtures. In joint training for radiology report generation and VQA, AdaOPD uses only the report teacher's outputs for SFT and achieves the highest report score among evaluated methods while preserving VQA accuracy. It also adds report generation capability to a VQA-trained student in a setting where standard OPD collapses.",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.02892",
+      "pdf_url": "https://arxiv.org/pdf/2612.02892",
+      "code_urls": [],
+      "comment": "30 pages, 12 figures, 12 tables (including supplementary material). Project page: https://jornywan.github.io/AdaOPD/",
+      "journal_ref": "",
+      "topics": [
+        "distillation"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.02732",
+      "versioned_id": "2612.02732v1",
+      "title": "HAViST: Heterogeneous Audio-Visual Spatial-Temporal Distillation",
+      "authors": [
+        "Yifan Li",
+        "Zheda Mai",
+        "Yu Kong"
+      ],
+      "published": "2026-12-01T20:40:33Z",
+      "updated": "2026-12-01T20:40:33Z",
+      "abstract": "Efficient audio-visual perception is essential for real-time multimodal understanding in resource-constrained applications. To this end, audio-visual adaptation offers a lightweight solution, yet they typically learn cross-modal interactions separately for each task. Meanwhile, multimodal large language models (MLLMs) offer rich priors but are costly to deploy. We propose Heterogeneous Audio-Visual Spatial-Temporal distillation (HAViST), which distills a frozen MLLM's spatial-temporal and semantic knowledge into lightweight adapters and LoRA on frozen unimodal encoders. Direct distillation is difficult because teacher and student tokens differ in context and granularity. We place one bottleneck adapter per encoder stage to model cross-modal spatial interactions and temporal dependencies. Learnable resamplers reconcile token granularity, while spatial, temporal, and fusion losses align token features, inter-segment relations, and joint clip representations. After distillation, the same pretrained student is adapted with task-specific heads, without the teacher or resamplers. HAViST achieves 83.0% accuracy on AVE with 3.5% trainable parameters. The same distilled initialization transfers to segmentation and question answering, suggesting that MLLM priors can be reused across tasks with different spatial and semantic demands.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.02732",
+      "pdf_url": "https://arxiv.org/pdf/2612.02732",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "distillation",
+        "efficient-training"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.02689",
+      "versioned_id": "2612.02689v1",
+      "title": "SMART-Sharding: Scaling Per-tensor Sharding Search in LLM Training with Symbolic Dynamic Programming",
+      "authors": [
+        "Kimia Noorbakhsh",
+        "Samuel Kushnir",
+        "Kavya Sreedhar",
+        "Suvinay Subramanian",
+        "Mohammad Alizadeh"
+      ],
+      "published": "2026-12-01T19:59:42Z",
+      "updated": "2026-12-01T19:59:42Z",
+      "abstract": "Distributed training of frontier large language models partitions weights and activations across thousands of chips, with sharding decisions dictating communication costs and training efficiency under strict memory limits. Conventional frameworks bind network axes to static parallelism roles (e.g., FSDP, TP, EP) across a layer, excluding potentially faster partitioning strategies. We present SMART-Sharding, an automated framework that makes cluster-scale per-tensor sharding search tractable. SMART-Sharding compiles local roofline formulas into reusable symbolic cost tables and executes memory-aware dynamic programming to find the minimum-time feasible plan without enumerating complete plans. On a modeled 32,768-chip TPU cluster, SMART-Sharding builds these cost tables once in 206 seconds, then searches $2.1 \\times 10^{34}$ candidates per 3D-torus topology in a median of 92 seconds on CPUs. Across five frontier MoE models, it achieves predicted per-layer speedups of 1.22-1.78$\\times$ over the best conventional strategies and identifies feasible plans on topologies where conventional approaches fail.",
+      "arxiv_categories": [
+        "cs.DC"
+      ],
+      "url": "https://arxiv.org/abs/2612.02689",
+      "pdf_url": "https://arxiv.org/pdf/2612.02689",
+      "code_urls": [],
+      "comment": "16 pages",
+      "journal_ref": "",
+      "topics": [
+        "efficient-training"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.02686",
+      "versioned_id": "2612.02686v1",
+      "title": "QUOTE: Query-Anchored Unbalanced Optimal Transport for Efficient Video Temporal Grounding",
+      "authors": [
+        "An Yu",
+        "Ting Yu Tsai",
+        "Yu-Fan Lin",
+        "Zhenfei Zhang",
+        "Felix X. -F. Ye",
+        "Xin Li",
+        "Ming-Ching Chang"
+      ],
+      "published": "2026-12-01T19:57:23Z",
+      "updated": "2026-12-01T19:57:23Z",
+      "abstract": "Dense frame sampling improves temporal coverage for video temporal grounding, yet substantially increases the visual-token cost of video large language models, while query-agnostic compression risks diluting query-relevant evidence under tight budgets. We propose QUOTE, a parameter-free Query-Anchored Unbalanced Optimal Transport compressor integrated into standard projector and LoRA fine-tuning. Within each clip, QUOTE uses query similarity to initialize anchors and source priors, refines anchors with clip features, and merges source tokens via KL-unbalanced transport, whose relaxed marginals reduce the transported mass of poorly matched tokens. We evaluate QUOTE across three benchmarks on LLaVA-NeXT-Video, plus Charades-STA on LLaVA-OneVision and Qwen2.5-VL. On QVHighlights, compressing 128 frames to 576 tokens (3.13% retention) outperforms ToMe by 3.93 test R1-avg points at the same budget, and surpasses the uncompressed 16-frame baseline by 15.05 points using one-quarter as many visual tokens. On Charades-STA, compressing 32 frames to 288 tokens yields a 1.35$\\times$ speedup in time to first token and reduces peak GPU memory by 11\\% over the uncompressed input.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.02686",
+      "pdf_url": "https://arxiv.org/pdf/2612.02686",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "efficient-training"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "2612.02624",
+      "versioned_id": "2612.02624v1",
+      "title": "Skip Now, Correct Later: Hindsight Integration for Step-Skipping Diffusion Caching",
+      "authors": [
+        "Yazan Masoud",
+        "Anand Jayarajan",
+        "Gennady Pekhimenko"
+      ],
+      "published": "2026-12-01T19:06:51Z",
+      "updated": "2026-12-01T19:06:51Z",
+      "abstract": "Diffusion models underpin state-of-the-art image and video generation, but their iterative sampling remains expensive. Many caching methods offset the cost of repeated network evaluations by reusing or skipping network outputs, at the price of error that accumulates and samples that drift from their uncached counterparts. We show that the network outputs already computed during sampling can also correct much of this drift, by re-integrating the skipped steps once the next output arrives. We call this hindsight integration (HINT), a training-free correction that plugs into any step-skipping caching method and adds at most 1.4% to generation time. Building on HINT, we introduce HintCache, a caching method that uses the correction to skip more network evaluations, with one tunable hyperparameter and no per-model calibration. On eight image and video models under Euler and multistep solvers, HINT improves each of seven existing caching methods on LPIPS, PSNR and SSIM, reducing LPIPS distance to uncached outputs by up to 77%. HintCache outperforms all seven, with a median 1.5 to 7.2x lower LPIPS at the same speed-up, and runs up to 7x faster than uncached sampling.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.02624",
+      "pdf_url": "https://arxiv.org/pdf/2612.02624",
+      "code_urls": [],
+      "comment": "31 pages, 10 figures, 18 tables",
+      "journal_ref": "",
+      "topics": [
+        "diffusion-acceleration",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-04"
+    },
     {
       "id": "2612.02451",
       "versioned_id": "2612.02451v1",
@@ -431,7 +1913,7 @@
     },
     {
       "id": "2612.01875",
-      "versioned_id": "2612.01875v1",
+      "versioned_id": "2612.01875v2",
       "title": "Time-Reversal On-Policy Distillation for Video LLMs",
       "authors": [
         "Samyak Jha",
@@ -440,7 +1922,7 @@
         "James M. Rehg"
       ],
       "published": "2026-12-01T14:15:37Z",
-      "updated": "2026-12-01T14:15:37Z",
+      "updated": "2026-12-02T07:03:45Z",
       "abstract": "Video language models (Video-LLMs) are becoming increasingly important for understanding and reasoning about visual information, supporting applications such as video question answering, video captioning, and event recognition. While they have become increasingly capable of recognizing objects, scenes, and individual actions in videos, understanding how these events unfold over time remains challenging. In particular, they often struggle to distinguish a video from the same video played backwards, revealing a weakness in their ability to capture temporal directionality. We observe that Video-LLMs encode temporal direction information in their intermediate hidden representations, yet fail to reliably express it in their predictions. To address this, we employ temporal reversal as a source of counterfactual supervision: by considering a video alongside its exact reversal, we encourage the model to distinguish predictions associated with the correct temporal ordering from those associated with the opposite ordering. We propose time-reversal on-policy distillation (TRoD), which trains a student to selectively amplify the direction-sensitive component of a frozen teacher's predictions while retaining their shared, direction-invariant information, without requiring directional labels, external rewards, or architectural changes. We provide theoretical analysis to explain how TRoD improves temporal directionality and demonstrate its effectiveness across multiple Video-LLMs, improving the average score across eight temporal benchmark measures.",
       "arxiv_categories": [
         "cs.CV",
@@ -1163,15 +2645,15 @@
     },
     {
       "id": "2612.01130",
-      "versioned_id": "2612.01130v1",
+      "versioned_id": "2612.01130v2",
       "title": "Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency",
       "authors": [
         "Bhavya Yajush Awasthi",
         "Amit Khaparde"
       ],
       "published": "2026-12-01T06:57:58Z",
-      "updated": "2026-12-01T06:57:58Z",
-      "abstract": "Retrieval-augmented generation (RAG) can condition language-model responses on external evidence, but its usefulness in legal settings depends on more than fluent text generation. This study benchmarks five small language models (SLMs) in a local legal RAG pipeline using BM25 retrieval over the FIRE 2019 Artificial Intelligence for Legal Assistance (AILA) corpus and inference through llama.cpp. For each query, the system retrieves prior case documents, constructs a constrained prompt, and evaluates the generated response for structural usability, citation behaviour, and inference efficiency. Citation-grounded response rate is defined as the proportion of queries for which a structurally usable response contains at least one citation to a retrieved document; citation precision separately measures the proportion of extracted citations that refer to retrieved documents. Neither measure verifies whether a cited case substantively supports a legal claim. Qwen2.5-1.5B achieved a structural usability rate of 1.00 but a citation-grounded response rate of 0.16. Llama-3.2-1B achieved a structural usability rate of 0.92 and the highest mean end-to-end throughput (6.21 tokens/s), while Phi-3 Mini Q4 had the highest citation-grounded response rate (0.38) but the greatest mean time to first token (69.11 s). These results show that structural usability, citation behaviour, and inference efficiency are distinct properties of local SLM-based legal RAG. The study provides a controlled comparison under a shared retrieval and generation protocol and highlights the need to evaluate citation behaviour separately from fluency and latency.",
+      "updated": "2026-12-02T13:54:53Z",
+      "abstract": "Retrieval-augmented generation (RAG) can condition language-model responses on external evidence, but its usefulness in legal settings depends on more than fluent text generation. This study benchmarks five small language models (SLMs) in a local legal RAG pipeline using BM25 retrieval over the FIRE 2019 Artificial Intelligence for Legal Assistance (AILA) corpus and inference through llama$.$cpp. For each query, the system retrieves prior case documents, constructs a constrained prompt, and evaluates the generated response for structural usability, citation behaviour, and inference efficiency. Citation-grounded response rate is defined as the proportion of queries for which a structurally usable response contains at least one citation to a retrieved document; citation precision separately measures the proportion of extracted citations that refer to retrieved documents. Neither measure verifies whether a cited case substantively supports a legal claim. Qwen2.5-1.5B achieved a structural usability rate of 1.00 but a citation-grounded response rate of 0.16. Llama-3.2-1B achieved a structural usability rate of 0.92 and the highest mean end-to-end throughput (6.21 tokens/s), while Phi-3 Mini Q4 had the highest citation-grounded response rate (0.38) but the greatest mean time to first token (69.11 s). These results show that structural usability, citation behaviour, and inference efficiency are distinct properties of local SLM-based legal RAG. The study provides a controlled comparison under a shared retrieval and generation protocol and highlights the need to evaluate citation behaviour separately from fluency and latency.",
       "arxiv_categories": [
         "cs.AI",
         "cs.CL",
@@ -2306,7 +3788,7 @@
     },
     {
       "id": "2611.40556",
-      "versioned_id": "2611.40556v2",
+      "versioned_id": "2611.40556v3",
       "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
       "authors": [
         "Jiayi Xu",
@@ -2319,11 +3801,11 @@
         "Wei Wu",
         "Sai-Kit Yeung",
         "Maosheng Ye",
-        "Congyi Cao",
+        "Tongyi Cao",
         "Yuan Liu"
       ],
       "published": "2026-11-30T06:35:14Z",
-      "updated": "2026-12-01T14:58:30Z",
+      "updated": "2026-12-02T16:47:03Z",
       "abstract": "Novel-view synthesis (NVS) empowers realistic simulation along alternative camera trajectories in autonomous driving. However, 3DGS approaches continue to struggle with per-scene parameter estimation and restricted visibility under large viewpoint variations. While video diffusion priors offer a promising alternative, the iterative denoising incurs substantial computational costs, and autoregressive generation can lead to accumulating appearance drift over long sequences. In this paper, we present DriveRender, a geometry-grounded generative rendering framework for efficient and continuous driving NVS. Our core insight is that explicit geometric conditioning from point-cloud projections strictly constrains scene structure, allowing aggressive denoising step reduction without sacrificing fidelity. Built upon a coverage-aware warping strategy and a staged distillation pipeline, our framework preserves long-horizon temporal coherence with minimal inference steps. Extensive experiments on diverse driving datasets demonstrate that DriveRender achieves high-quality, temporally consistent novel-trajectory synthesis in only 1--4 denoising steps, unlocking efficient data generation for autonomous driving simulation.",
       "arxiv_categories": [
         "cs.CV"
@@ -2331,7 +3813,7 @@
       "url": "https://arxiv.org/abs/2611.40556",
       "pdf_url": "https://arxiv.org/pdf/2611.40556",
       "code_urls": [],
-      "comment": "",
+      "comment": "Project page: https://xujiayi777.github.io/DriveRender/",
       "journal_ref": "",
       "topics": [
         "visual-generation"
@@ -2453,7 +3935,7 @@
     },
     {
       "id": "2611.40408",
-      "versioned_id": "2611.40408v1",
+      "versioned_id": "2611.40408v2",
       "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
       "authors": [
         "Yuyang Hu",
@@ -2466,7 +3948,7 @@
         "Zhicheng Dou"
       ],
       "published": "2026-11-30T04:23:32Z",
-      "updated": "2026-11-30T04:23:32Z",
+      "updated": "2026-12-02T03:59:47Z",
       "abstract": "LLM-based agents can now handle longer tasks, such as web shopping and browser navigation. They often do well in the early steps but get stuck later. Outcome-based training such as group relative policy optimization (GRPO) offers little feedback about where these bottlenecks lie or how to overcome them. Another recent approach, on-policy distillation (OPD), provides dense feedback, but dense feedback alone does not specify where teaching should begin or when a rule should stop supervising. We argue that teaching should focus on the current bottleneck and advance as the agent learns. We introduce the error frontier: the position separating a mastered prefix, which the agent executes reliably, from an unmastered suffix, where progress becomes less reliable and success less likely. Our insight is to turn hindsight at this position into supervision for overcoming the bottleneck. We propose FRONTIERSD to combine frontier localization with local self-distillation. Entropy recall and action-support comparison select the teaching position, where the agent extracts a hindsight rule and distills rule-guided predictions in the original decision context. Rule influence controls teaching strength and scope, alongside full-trajectory GRPO. After initialization with externally labeled examples, the same agent generates fresh trajectories and rules for successive updates, forming a recursive self-improvement loop. We evaluate Qwen3-1.7B and Qwen3-4B in four environments without guidance at test time. FrontierSD improves success on WebShop, ALFWorld seen, and MiniHack at both scales. The 4B gains over the strongest reported baselines are 4.3 and 10.8 percentage points on WebShop and ALFWorld seen, respectively; success on ALFWorld unseen reaches 91.8%. During training, teaching generally moves to later positions and guidance is triggered less often, consistent with an expanding mastered prefix.",
       "arxiv_categories": [
         "cs.AI",
@@ -2857,7 +4339,7 @@
     },
     {
       "id": "2611.39847",
-      "versioned_id": "2611.39847v1",
+      "versioned_id": "2611.39847v2",
       "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
       "authors": [
         "Bowen Fang",
@@ -2871,7 +4353,7 @@
         "Pengjun Xie"
       ],
       "published": "2026-11-29T16:38:04Z",
-      "updated": "2026-11-29T16:38:04Z",
+      "updated": "2026-12-02T15:34:56Z",
       "abstract": "Self-evolving memory systems use large language model (LLM) agents to evaluate performance, diagnose failures, and revise shared memory components. These loops often improve early and then plateau. Their logic rests on three assumptions: evaluation identifies failures, edits repair them, and accepted repairs persist. Using question-level evidence independent of the agent, we test where each assumption fails in several self-evolution methods for memory systems on three conversational memory benchmarks and identify three failure modes. (1) Evaluation provides unstable feedback for repair. When an unchanged system is evaluated again, its set of failed questions changes, and at least half of the accepted single-step gains fall within this evaluation noise. (2) Edits break questions they do not target. Edits aimed at the stage with the most failures raise scores much more often than other edits, yet do not reduce regressions, largely because the components they change are shared across queries. (3) Across rounds, repairs do not accumulate reliably. Repairs decline toward the level of answer flips observed in an unchanged system, while regressions persist. To address these failure modes, we extend MemPro, one of the methods we study, with verified feedback, repair rounds, and paired acceptance. Each mechanism reduces the loss it targets and raises development accuracy. Held-out accuracy also improves by about 3-5 points with much lower run-to-run variation. Our results suggest that self-evolving loops should evaluate each revision more than once and track repairs and regressions at the question level.",
       "arxiv_categories": [
         "cs.AI"
@@ -2879,7 +4361,7 @@
       "url": "https://arxiv.org/abs/2611.39847",
       "pdf_url": "https://arxiv.org/pdf/2611.39847",
       "code_urls": [],
-      "comment": "52 pages",
+      "comment": "52 pages. Minor revision",
       "journal_ref": "",
       "topics": [
         "distillation"
@@ -4219,6 +5701,33 @@
         "distillation"
       ],
       "first_seen": "2026-11-30"
+    },
+    {
+      "id": "2612.02487",
+      "versioned_id": "2612.02487v1",
+      "title": "Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory Budget",
+      "authors": [
+        "Hariraam Kethisvarasuthan",
+        "Suresh Michael Peiris"
+      ],
+      "published": "2026-11-27T10:42:06Z",
+      "updated": "2026-11-27T10:42:06Z",
+      "abstract": "Memory limits how many requests a CPU language-model server can handle at once. llama.cpp commits its entire key-value (KV) cache before requests use it. Our kernel measurements identify start-up zero-filling and cache clearing as the cause. We adapt its multi-user server to commit pages on first write, return each finished request's pages to the kernel, and admit requests through an external proxy. The proxy reserves each request's maximum KV requirement, calculated from the model configuration, within a memory budget. In our tests, greedy output and perplexity match unmodified llama.cpp. For Qwen2.5-1.5B on identical requests with 16k context per slot and prompt caching disabled, unmodified llama.cpp uses 12.3 times as much peak memory. Across three sessions, we find no statistically detectable throughput difference (modified/unmodified ratio 0.996, 95% CI 0.92-1.08). Against unmodified llama.cpp running only the slots that fit and queueing other users, extra concurrency raises throughput 1.17-1.26x below CPU saturation. Once the CPU is saturated, throughput is similar. Requests start sooner, but each output token takes longer. We test 1-14B models on Intel and ARM. Of 199 outcomes predicted before testing, 179 match. We report every miss. Returning unused KV memory to the OS lets a CPU server handle more requests at once, but only improves throughput while the CPU has spare capacity.",
+      "arxiv_categories": [
+        "cs.OS",
+        "cs.DC",
+        "cs.LG",
+        "cs.PF"
+      ],
+      "url": "https://arxiv.org/abs/2612.02487",
+      "pdf_url": "https://arxiv.org/pdf/2612.02487",
+      "code_urls": [],
+      "comment": "23 pages, 6 figures, 21 tables. Code, data and scripts are included as an ancillary file (artifact.zip)",
+      "journal_ref": "",
+      "topics": [
+        "attention-kv-cache"
+      ],
+      "first_seen": "2026-12-04"
     },
     {
       "id": "2611.37223",

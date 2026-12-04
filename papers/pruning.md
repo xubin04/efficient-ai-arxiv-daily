@@ -4,10 +4,15 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-326 papers · newest submission first
+331 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-02 | **VP-OBS: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon**<br><sub>Shiwen Wang, Pengxiang Zhao, Xing Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03959) · [PDF](https://arxiv.org/pdf/2612.03959) |
+| 2026-12-02 | **Reconstruct to Retain: Reinforced Visual Token Compression via Semantics-Preserving Rewards**<br><sub>Xinwei Long, Jiankang Chen, Bin Wen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03818) · [PDF](https://arxiv.org/pdf/2612.03818) |
+| 2026-12-02 | **MAB-Sparse: Accelerating MLLM Prefill via Modality-Aware Balanced N:M Activation Sparsity**<br><sub>Yaoxin Yang, Peng Ye, Maosen Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03406) · [PDF](https://arxiv.org/pdf/2612.03406) |
+| 2026-12-02 | **Time Tells Difference: Temporal Mahalanobis-Guided Token Pruning in Large Video-Language Models**<br><sub>Zhe Liu, Yuxuan Liang, Xu Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03269) · [PDF](https://arxiv.org/pdf/2612.03269) |
+| 2026-12-02 | **Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays**<br><sub>Zhengle Wang, Hanxu Yan, Weizheng Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02918) · [PDF](https://arxiv.org/pdf/2612.02918) |
 | 2026-12-01 | **Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation**<br><sub>Zheng Liu, Kaixin Huang, Jiaxi Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01823) · [PDF](https://arxiv.org/pdf/2612.01823) |
 | 2026-12-01 | **SERA: Coupling Representative Selection and Budget Allocation for Video Token Compression**<br><sub>Yangjian Chen, Yiting Wang, Libin Ma et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01812) · [PDF](https://arxiv.org/pdf/2612.01812) |
 | 2026-12-01 | **Measured Once: How Far Do Visual-Token Reduction Speedups Travel Across Hardware?**<br><sub>Syed Ahad, Safi Haider Rizvi, Muhammad Rizwan Tahir et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01766) · [PDF](https://arxiv.org/pdf/2612.01766) |

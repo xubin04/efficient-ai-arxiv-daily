@@ -4,10 +4,21 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-373 papers · newest submission first
+385 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-03 | **What to Cache for Consistent Autoregressive Video Generation**<br><sub>Yishan Huang, Xiaoxi Liang, Haonan An et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04959) · [PDF](https://arxiv.org/pdf/2612.04959) |
+| 2026-12-03 | **DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR**<br><sub>Nikhil Bhendawade, Chris Bartels, Lokesh Boominathan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04814) · [PDF](https://arxiv.org/pdf/2612.04814) |
+| 2026-12-03 | **Nostos: Towards Place Permanence in Interactive World Generation**<br><sub>Guoxi Huang</sub> | [arXiv](https://arxiv.org/abs/2612.04759) · [PDF](https://arxiv.org/pdf/2612.04759) |
+| 2026-12-02 | **Unwrite: Deleting Records from Linear Attention Memory without Replay**<br><sub>Yihao Qiao, Sihao Hu</sub> | [arXiv](https://arxiv.org/abs/2612.04321) · [PDF](https://arxiv.org/pdf/2612.04321) · [Code](https://github.com/yihao-qiao/Unwrite) |
+| 2026-12-02 | **Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization**<br><sub>Yangchengyu Zhou, Yuhang Zhou, Lisha Ji et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04275) · [PDF](https://arxiv.org/pdf/2612.04275) |
+| 2026-12-02 | **SparkStreamer: A unified acceleration framework for streaming audio-visual generation**<br><sub>Yuxi Liu, Zhengyang Huang, Haiming Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04263) · [PDF](https://arxiv.org/pdf/2612.04263) · [Code](https://github.com/AlibabaResearch/SparkDiffusion) |
+| 2026-12-02 | **LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training**<br><sub>Seungyoon Lee, Seongtae Hong, Sungbin Han et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03679) · [PDF](https://arxiv.org/pdf/2612.03679) · [Code](https://github.com/dltmddbs100/LEAN) |
+| 2026-12-02 | **AutoCache: Agentic Search for LLM Prefix Cache Compression**<br><sub>Chi-Chih Chang, Chien-Yu Lin, Yahya Emara et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03651) · [PDF](https://arxiv.org/pdf/2612.03651) |
+| 2026-12-02 | **Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation**<br><sub>Jaa-Yeon Lee, Jong Chul Ye</sub> | [arXiv](https://arxiv.org/abs/2612.03240) · [PDF](https://arxiv.org/pdf/2612.03240) |
+| 2026-12-02 | **PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching**<br><sub>Geraldo F. Oliveira, Ahmet Caner Yüzügüler, Renzo Andri et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02987) · [PDF](https://arxiv.org/pdf/2612.02987) |
+| 2026-12-02 | **LinearSpec: Drafting from the Target&#x27;s Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models**<br><sub>Haiyu Wang, Sai Qian Zhang, Steven Li</sub> | [arXiv](https://arxiv.org/abs/2612.02985) · [PDF](https://arxiv.org/pdf/2612.02985) |
 | 2026-12-01 | **SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents**<br><sub>Minkyeong Jeon, Seokju Cho, Eunju Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02447) · [PDF](https://arxiv.org/pdf/2612.02447) |
 | 2026-12-01 | **Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference**<br><sub>Marc Neumann</sub> | [arXiv](https://arxiv.org/abs/2612.02368) · [PDF](https://arxiv.org/pdf/2612.02368) |
 | 2026-12-01 | **Anchor: Amortized KV-Cache Compaction for Procedural Skills**<br><sub>Weixing Wang, Kexin Wang, Benjamin Bergner et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02283) · [PDF](https://arxiv.org/pdf/2612.02283) |
@@ -38,6 +49,7 @@
 | 2026-11-27 | **SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation**<br><sub>Junsong Chen, Shuchen Xue, Yitong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2611.37711) · [PDF](https://arxiv.org/pdf/2611.37711) |
 | 2026-11-27 | **Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning**<br><sub>Md Salman Shamil, Md Adnan Arefeen</sub> | [arXiv](https://arxiv.org/abs/2611.37419) · [PDF](https://arxiv.org/pdf/2611.37419) |
 | 2026-11-27 | **Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B**<br><sub>Kapardhi Kannekanti, Durvankur Chavan, B Tarun Sandilya</sub> | [arXiv](https://arxiv.org/abs/2611.37273) · [PDF](https://arxiv.org/pdf/2611.37273) · [Code](https://github.com/professionaltarun2004/Block-Level-Comparison-of-7B-models) |
+| 2026-11-27 | **Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory Budget**<br><sub>Hariraam Kethisvarasuthan, Suresh Michael Peiris</sub> | [arXiv](https://arxiv.org/abs/2612.02487) · [PDF](https://arxiv.org/pdf/2612.02487) |
 | 2026-11-27 | **WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs**<br><sub>Zedong Liu, Xinyang Ma, Man Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36893) · [PDF](https://arxiv.org/pdf/2611.36893) |
 | 2026-11-26 | **EviCastKV: Query-Conditioned Multimodal KV Cache Compression**<br><sub>Arup Kumar Sarker, Mills Staylor, Aymen Alsaadi et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36649) · [PDF](https://arxiv.org/pdf/2611.36649) |
 | 2026-11-26 | **ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent**<br><sub>Jiahao Lu, Shicheng Fang, Jiajun Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2611.36517) · [PDF](https://arxiv.org/pdf/2611.36517) |

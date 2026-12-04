@@ -4,10 +4,15 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-362 papers · newest submission first
+367 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-02 | **Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization**<br><sub>Yangchengyu Zhou, Yuhang Zhou, Lisha Ji et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04275) · [PDF](https://arxiv.org/pdf/2612.04275) |
+| 2026-12-02 | **SparkStreamer: A unified acceleration framework for streaming audio-visual generation**<br><sub>Yuxi Liu, Zhengyang Huang, Haiming Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04263) · [PDF](https://arxiv.org/pdf/2612.04263) · [Code](https://github.com/AlibabaResearch/SparkDiffusion) |
+| 2026-12-02 | **AutoCache: Agentic Search for LLM Prefix Cache Compression**<br><sub>Chi-Chih Chang, Chien-Yu Lin, Yahya Emara et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03651) · [PDF](https://arxiv.org/pdf/2612.03651) |
+| 2026-12-02 | **Strassen-Winograd Matrix Multiplies and Apple Silicon: Two Fast Things That Go Fast Together**<br><sub>David G. Andersen</sub> | [arXiv](https://arxiv.org/abs/2612.03052) · [PDF](https://arxiv.org/pdf/2612.03052) |
+| 2026-12-02 | **Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error**<br><sub>Shrey Shah, Rohith Kukkala</sub> | [arXiv](https://arxiv.org/abs/2612.03029) · [PDF](https://arxiv.org/pdf/2612.03029) |
 | 2026-12-01 | **SCORE: Turning Quantization Perturbations into Multimodal Alignment Gains through Dynamic Routing**<br><sub>Guoqiang Yang, Yuedong Tan</sub> | [arXiv](https://arxiv.org/abs/2612.02106) · [PDF](https://arxiv.org/pdf/2612.02106) |
 | 2026-12-01 | **SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference**<br><sub>Lijie Yang, Tri Dao, Ravi Netravali et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02036) · [PDF](https://arxiv.org/pdf/2612.02036) |
 | 2026-12-01 | **Measured Once: How Far Do Visual-Token Reduction Speedups Travel Across Hardware?**<br><sub>Syed Ahad, Safi Haider Rizvi, Muhammad Rizwan Tahir et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01766) · [PDF](https://arxiv.org/pdf/2612.01766) |

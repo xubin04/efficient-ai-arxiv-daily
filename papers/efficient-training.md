@@ -4,10 +4,17 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-234 papers · newest submission first
+241 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-02 | **Not Intruders, but Over-Amplified Directions: Rethinking Forgetting in LoRA and Full Fine-Tuning**<br><sub>Rongguang Liang, Renchi Yang</sub> | [arXiv](https://arxiv.org/abs/2612.03595) · [PDF](https://arxiv.org/pdf/2612.03595) |
+| 2026-12-02 | **Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?**<br><sub>Ashwini Mandal, Kashish Bataju, Projan Shakya et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03585) · [PDF](https://arxiv.org/pdf/2612.03585) |
+| 2026-12-02 | **Axolotl: Generation of Area Forecast Discussions From AI Weather Models**<br><sub>Aristeidis Panos, John Bronskill, Rupert Menneer et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03043) · [PDF](https://arxiv.org/pdf/2612.03043) |
+| 2026-12-02 | **What Predicts Forgetting in LoRA Fine-Tuning Across Optimizers**<br><sub>Zhiyong Jin</sub> | [arXiv](https://arxiv.org/abs/2612.02912) · [PDF](https://arxiv.org/pdf/2612.02912) |
+| 2026-12-01 | **HAViST: Heterogeneous Audio-Visual Spatial-Temporal Distillation**<br><sub>Yifan Li, Zheda Mai, Yu Kong</sub> | [arXiv](https://arxiv.org/abs/2612.02732) · [PDF](https://arxiv.org/pdf/2612.02732) |
+| 2026-12-01 | **SMART-Sharding: Scaling Per-tensor Sharding Search in LLM Training with Symbolic Dynamic Programming**<br><sub>Kimia Noorbakhsh, Samuel Kushnir, Kavya Sreedhar et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02689) · [PDF](https://arxiv.org/pdf/2612.02689) |
+| 2026-12-01 | **QUOTE: Query-Anchored Unbalanced Optimal Transport for Efficient Video Temporal Grounding**<br><sub>An Yu, Ting Yu Tsai, Yu-Fan Lin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02686) · [PDF](https://arxiv.org/pdf/2612.02686) |
 | 2026-12-01 | **When to End, Which to Invoke Next: Transition-Aware Tokenized Procedural Memory for LLMs**<br><sub>Ruochen Cui, Qianqian Xu, Shilong Bao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01955) · [PDF](https://arxiv.org/pdf/2612.01955) |
 | 2026-12-01 | **SF-DST: Adapting Vision-Language Models for Anomaly Detection via Asymmetric Modulation and A-LoRA**<br><sub>Zhipeng Wang, Xiaofei Li, Dong Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01552) · [PDF](https://arxiv.org/pdf/2612.01552) |
 | 2026-12-01 | **Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning**<br><sub>Zhenyu Li, Shuhan Dong, Ruotong Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01396) · [PDF](https://arxiv.org/pdf/2612.01396) |

@@ -4,10 +4,21 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-397 papers · newest submission first
+408 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-03 | **DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR**<br><sub>Nikhil Bhendawade, Chris Bartels, Lokesh Boominathan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04814) · [PDF](https://arxiv.org/pdf/2612.04814) |
+| 2026-12-02 | **When Does a Cheaper LLM Serving Benchmark Pick the Wrong Deployment? A Preregistered Test Across Models and Engines**<br><sub>Prashant Kumar Pathak</sub> | [arXiv](https://arxiv.org/abs/2612.04608) · [PDF](https://arxiv.org/pdf/2612.04608) |
+| 2026-12-02 | **Cadence: Regulating the Speculation Externality in LLM Serving**<br><sub>Swapnil Gandhi, Christos Kozyrakis</sub> | [arXiv](https://arxiv.org/abs/2612.04294) · [PDF](https://arxiv.org/pdf/2612.04294) |
+| 2026-12-02 | **DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale**<br><sub>Sam Mady, Mohak Bhardwaj, Asif Rana et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04162) · [PDF](https://arxiv.org/pdf/2612.04162) |
+| 2026-12-02 | **Is High-Bandwidth Flash Cost-Effective? A Cross-Layer Analysis of When and Where It Pays Off in LLM Serving**<br><sub>Taixin Li, Yuhan Que, Tianyu Liao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03685) · [PDF](https://arxiv.org/pdf/2612.03685) |
+| 2026-12-02 | **AutoCache: Agentic Search for LLM Prefix Cache Compression**<br><sub>Chi-Chih Chang, Chien-Yu Lin, Yahya Emara et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03651) · [PDF](https://arxiv.org/pdf/2612.03651) |
+| 2026-12-02 | **Strassen-Winograd Matrix Multiplies and Apple Silicon: Two Fast Things That Go Fast Together**<br><sub>David G. Andersen</sub> | [arXiv](https://arxiv.org/abs/2612.03052) · [PDF](https://arxiv.org/pdf/2612.03052) |
+| 2026-12-02 | **Multi-Signal Internal-State Online Quality Monitoring for LLM Serving**<br><sub>Yibo Zhao, Nengneng Yu, Sixian Xiong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03021) · [PDF](https://arxiv.org/pdf/2612.03021) |
+| 2026-12-02 | **PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching**<br><sub>Geraldo F. Oliveira, Ahmet Caner Yüzügüler, Renzo Andri et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02987) · [PDF](https://arxiv.org/pdf/2612.02987) |
+| 2026-12-02 | **LinearSpec: Drafting from the Target&#x27;s Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models**<br><sub>Haiyu Wang, Sai Qian Zhang, Steven Li</sub> | [arXiv](https://arxiv.org/abs/2612.02985) · [PDF](https://arxiv.org/pdf/2612.02985) |
+| 2026-12-01 | **$μ$Smith: An Agentic Factory for the Fastest Specialized LLM Serving Engines**<br><sub>Yaoyao Ding, Qidong Su, Baorun Mu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02898) · [PDF](https://arxiv.org/pdf/2612.02898) |
 | 2026-12-01 | **Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking**<br><sub>Lei Huang, Jingrong Xie, Peiying Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02056) · [PDF](https://arxiv.org/pdf/2612.02056) |
 | 2026-12-01 | **SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference**<br><sub>Lijie Yang, Tri Dao, Ravi Netravali et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02036) · [PDF](https://arxiv.org/pdf/2612.02036) |
 | 2026-12-01 | **SERA: Coupling Representative Selection and Budget Allocation for Video Token Compression**<br><sub>Yangjian Chen, Yiting Wang, Libin Ma et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01812) · [PDF](https://arxiv.org/pdf/2612.01812) |

@@ -4,10 +4,19 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=diffusion-acceleration)
 
-183 papers · newest submission first
+192 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-03 | **DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR**<br><sub>Nikhil Bhendawade, Chris Bartels, Lokesh Boominathan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04814) · [PDF](https://arxiv.org/pdf/2612.04814) |
+| 2026-12-03 | **Nostos: Towards Place Permanence in Interactive World Generation**<br><sub>Guoxi Huang</sub> | [arXiv](https://arxiv.org/abs/2612.04759) · [PDF](https://arxiv.org/pdf/2612.04759) |
+| 2026-12-02 | **SparkStreamer: A unified acceleration framework for streaming audio-visual generation**<br><sub>Yuxi Liu, Zhengyang Huang, Haiming Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04263) · [PDF](https://arxiv.org/pdf/2612.04263) · [Code](https://github.com/AlibabaResearch/SparkDiffusion) |
+| 2026-12-02 | **DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory**<br><sub>Min-Seop Kwak, Hyelin Nam, Yunhao Luo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04169) · [PDF](https://arxiv.org/pdf/2612.04169) |
+| 2026-12-02 | **AutoCache: Agent-Designed Caching for Image and Video Generation**<br><sub>Canyu Shen, Yang Chen, Gezhi Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03856) · [PDF](https://arxiv.org/pdf/2612.03856) |
+| 2026-12-02 | **Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation**<br><sub>Jaa-Yeon Lee, Jong Chul Ye</sub> | [arXiv](https://arxiv.org/abs/2612.03240) · [PDF](https://arxiv.org/pdf/2612.03240) |
+| 2026-12-02 | **FastDIRE: Accelerating Diffusion-Generated Image Detection with Multi-Level Reconstruction Errors**<br><sub>Jingye Li, Hongyi Zhou, Yangjun Lu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03220) · [PDF](https://arxiv.org/pdf/2612.03220) |
+| 2026-12-02 | **Shallow Training, Deep Gains: Scaling Reward Fine-Tuning Across Depths in Looped Models**<br><sub>Boshi Zhang, SiYuan Ma, Yudong Gao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03067) · [PDF](https://arxiv.org/pdf/2612.03067) |
+| 2026-12-01 | **Skip Now, Correct Later: Hindsight Integration for Step-Skipping Diffusion Caching**<br><sub>Yazan Masoud, Anand Jayarajan, Gennady Pekhimenko</sub> | [arXiv](https://arxiv.org/abs/2612.02624) · [PDF](https://arxiv.org/pdf/2612.02624) |
 | 2026-12-01 | **Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers**<br><sub>Shangye Song, Yun Sing Koh, Xinyu Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.02451) · [PDF](https://arxiv.org/pdf/2612.02451) |
 | 2026-11-30 | **HERON: Electrocardiogram Reconstruction from Photoplethysmography with Multimodal Conditioning**<br><sub>Shuitsu Koyama, Shuntaro Suzuki, Shunya Nagashima</sub> | [arXiv](https://arxiv.org/abs/2612.00225) · [PDF](https://arxiv.org/pdf/2612.00225) |
 | 2026-11-30 | **Accelerating Inference in Diffusion and Flow-Matching Models: A Cross-Task Survey from Sampling to System Execution**<br><sub>Huanlin Gao, Yantao Li, Shuting Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40667) · [PDF](https://arxiv.org/pdf/2611.40667) |

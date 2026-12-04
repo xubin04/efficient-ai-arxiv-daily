@@ -4,10 +4,25 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-329 papers · newest submission first
+344 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-03 | **What to Cache for Consistent Autoregressive Video Generation**<br><sub>Yishan Huang, Xiaoxi Liang, Haonan An et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04959) · [PDF](https://arxiv.org/pdf/2612.04959) |
+| 2026-12-03 | **Nostos: Towards Place Permanence in Interactive World Generation**<br><sub>Guoxi Huang</sub> | [arXiv](https://arxiv.org/abs/2612.04759) · [PDF](https://arxiv.org/pdf/2612.04759) |
+| 2026-12-02 | **Native Autoregressive Few-step Video Diffusion Model**<br><sub>Haoyu Wu, Weiyang Jin, Sijin Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04334) · [PDF](https://arxiv.org/pdf/2612.04334) |
+| 2026-12-02 | **SparkStreamer: A unified acceleration framework for streaming audio-visual generation**<br><sub>Yuxi Liu, Zhengyang Huang, Haiming Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04263) · [PDF](https://arxiv.org/pdf/2612.04263) · [Code](https://github.com/AlibabaResearch/SparkDiffusion) |
+| 2026-12-02 | **Fast and Adaptive Visual Memory for Video and World Models**<br><sub>Liyuan Zhu, Chao Liu, Julius Berner et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04174) · [PDF](https://arxiv.org/pdf/2612.04174) |
+| 2026-12-02 | **DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory**<br><sub>Min-Seop Kwak, Hyelin Nam, Yunhao Luo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04169) · [PDF](https://arxiv.org/pdf/2612.04169) |
+| 2026-12-02 | **DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models**<br><sub>Zhenglin Cheng, Peng Sun, Jun Xie et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03900) · [PDF](https://arxiv.org/pdf/2612.03900) |
+| 2026-12-02 | **AutoCache: Agent-Designed Caching for Image and Video Generation**<br><sub>Canyu Shen, Yang Chen, Gezhi Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03856) · [PDF](https://arxiv.org/pdf/2612.03856) |
+| 2026-12-02 | **MELD: Efficient Semantic-Aware Multi-Exposure Fusion via Large-Model Distillation**<br><sub>Jianfeng Ding, Linfeng Tang, Hao Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03783) · [PDF](https://arxiv.org/pdf/2612.03783) |
+| 2026-12-02 | **DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation**<br><sub>Tianle Chen, Yizao Tang, Junhao Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03708) · [PDF](https://arxiv.org/pdf/2612.03708) |
+| 2026-12-02 | **GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization**<br><sub>Runqi Meng, Zonghao Lin, Anqi Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03474) · [PDF](https://arxiv.org/pdf/2612.03474) |
+| 2026-12-02 | **Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics**<br><sub>Xin Li, Yuchen Xie, Hao Jiang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03471) · [PDF](https://arxiv.org/pdf/2612.03471) |
+| 2026-12-02 | **CHARM: Compressible Hilbert Order Autoregressive Model for Image Generation**<br><sub>Enhan Zhao, Jingxing Gao, Sen Ye et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03308) · [PDF](https://arxiv.org/pdf/2612.03308) |
+| 2026-12-02 | **Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation**<br><sub>Jaa-Yeon Lee, Jong Chul Ye</sub> | [arXiv](https://arxiv.org/abs/2612.03240) · [PDF](https://arxiv.org/pdf/2612.03240) |
+| 2026-12-01 | **Skip Now, Correct Later: Hindsight Integration for Step-Skipping Diffusion Caching**<br><sub>Yazan Masoud, Anand Jayarajan, Gennady Pekhimenko</sub> | [arXiv](https://arxiv.org/abs/2612.02624) · [PDF](https://arxiv.org/pdf/2612.02624) |
 | 2026-12-01 | **LeanWAM: Lean Imagination for Efficient World Action Model Training**<br><sub>Ruonan Yu, Junyi Hu, Zigeng Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02077) · [PDF](https://arxiv.org/pdf/2612.02077) · [Code](https://github.com/Lexie-YU/LeanWAM) |
 | 2026-12-01 | **SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting**<br><sub>Donghwan Chi, Yongjin Kim, Erdembileg Davaasuren et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02025) · [PDF](https://arxiv.org/pdf/2612.02025) |
 | 2026-12-01 | **GOCS: Gradient Backpropagation of One Chunk is All You Need for Streaming Video Generation**<br><sub>Xingyu Zhang, Yingjie Yin, Shihao Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01998) · [PDF](https://arxiv.org/pdf/2612.01998) |

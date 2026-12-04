@@ -4,10 +4,22 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-686 papers · newest submission first
+698 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-03 | **DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR**<br><sub>Nikhil Bhendawade, Chris Bartels, Lokesh Boominathan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04814) · [PDF](https://arxiv.org/pdf/2612.04814) |
+| 2026-12-02 | **Native Autoregressive Few-step Video Diffusion Model**<br><sub>Haoyu Wu, Weiyang Jin, Sijin Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04334) · [PDF](https://arxiv.org/pdf/2612.04334) |
+| 2026-12-02 | **DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models**<br><sub>Zhenglin Cheng, Peng Sun, Jun Xie et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03900) · [PDF](https://arxiv.org/pdf/2612.03900) |
+| 2026-12-02 | **SP-ViSD: Student-Paced Visual Curriculum for Self-Distillation of Vision-Language Models**<br><sub>HyungRok Jung, Ayeong Cho, Jeany Son et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03875) · [PDF](https://arxiv.org/pdf/2612.03875) |
+| 2026-12-02 | **MELD: Efficient Semantic-Aware Multi-Exposure Fusion via Large-Model Distillation**<br><sub>Jianfeng Ding, Linfeng Tang, Hao Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03783) · [PDF](https://arxiv.org/pdf/2612.03783) |
+| 2026-12-02 | **DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation**<br><sub>Tianle Chen, Yizao Tang, Junhao Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03708) · [PDF](https://arxiv.org/pdf/2612.03708) |
+| 2026-12-02 | **GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization**<br><sub>Runqi Meng, Zonghao Lin, Anqi Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03474) · [PDF](https://arxiv.org/pdf/2612.03474) |
+| 2026-12-02 | **Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering**<br><sub>Yang Gao, Zuoxu Zhao, Jianshu Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03321) · [PDF](https://arxiv.org/pdf/2612.03321) |
+| 2026-12-02 | **Distilling Model-Inherent Reasoning Circuit for Large Language Models**<br><sub>Wenshui Luo, Jialiang Tang, Jie Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03091) · [PDF](https://arxiv.org/pdf/2612.03091) |
+| 2026-12-02 | **Distilling Language Knowledge Across Generative Processes**<br><sub>Yangtian Zhang, Yizhe Zhang, Hanqing Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03006) · [PDF](https://arxiv.org/pdf/2612.03006) |
+| 2026-12-01 | **AdaOPD: Mitigating Language-Style Gap in On-Policy Distillation for Medical VLM Post-Training**<br><sub>Cheng Wan, Chenjun Li, Haomiao Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02892) · [PDF](https://arxiv.org/pdf/2612.02892) |
+| 2026-12-01 | **HAViST: Heterogeneous Audio-Visual Spatial-Temporal Distillation**<br><sub>Yifan Li, Zheda Mai, Yu Kong</sub> | [arXiv](https://arxiv.org/abs/2612.02732) · [PDF](https://arxiv.org/pdf/2612.02732) |
 | 2026-12-01 | **Anchor: Amortized KV-Cache Compaction for Procedural Skills**<br><sub>Weixing Wang, Kexin Wang, Benjamin Bergner et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02283) · [PDF](https://arxiv.org/pdf/2612.02283) |
 | 2026-12-01 | **SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting**<br><sub>Donghwan Chi, Yongjin Kim, Erdembileg Davaasuren et al.</sub> | [arXiv](https://arxiv.org/abs/2612.02025) · [PDF](https://arxiv.org/pdf/2612.02025) |
 | 2026-12-01 | **Use What Helps, Ignore What Doesn&#x27;t: Utility-Aware One-Step Diffusion for Reference-Based Super-Resolution**<br><sub>Jiachen Jiang, Tianyu Ding, Jinxin Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01952) · [PDF](https://arxiv.org/pdf/2612.01952) |
