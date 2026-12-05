@@ -4,10 +4,14 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-220 papers · newest submission first
+224 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-03 | **Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets**<br><sub>Xinxin Zhang, Pu Zhao, Cheng Ji et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05672) · [PDF](https://arxiv.org/pdf/2612.05672) |
+| 2026-12-03 | **LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs**<br><sub>Zhe Dong, Guanyu Cai, Jiliang Wang</sub> | [arXiv](https://arxiv.org/abs/2612.05572) · [PDF](https://arxiv.org/pdf/2612.05572) |
+| 2026-12-03 | **CurveK: Throughput-Curve Estimation for Batched Speculative Decoding**<br><sub>Guanghui Wang, Ting Ma, Zhiyong Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05252) · [PDF](https://arxiv.org/pdf/2612.05252) · [Code](https://github.com/Alibaba-VELLDEPTH/CurveK) |
+| 2026-12-03 | **Native Draft Architectures for Speculative Decoding in the Coding Era**<br><sub>Haoyang Su, Weiran Huang</sub> | [arXiv](https://arxiv.org/abs/2612.05048) · [PDF](https://arxiv.org/pdf/2612.05048) |
 | 2026-12-03 | **DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR**<br><sub>Nikhil Bhendawade, Chris Bartels, Lokesh Boominathan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04814) · [PDF](https://arxiv.org/pdf/2612.04814) |
 | 2026-12-02 | **Far, Not Just Long: What Limits Long-Context Speculative Decoding**<br><sub>Xiaolin Lin, Kai-Chiang Wu, Freddy Gabbay et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03576) · [PDF](https://arxiv.org/pdf/2612.03576) |
 | 2026-12-02 | **LinearSpec: Drafting from the Target&#x27;s Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models**<br><sub>Haiyu Wang, Sai Qian Zhang, Steven Li</sub> | [arXiv](https://arxiv.org/abs/2612.02985) · [PDF](https://arxiv.org/pdf/2612.02985) |

@@ -4,10 +4,14 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-241 papers · newest submission first
+245 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-03 | **Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours**<br><sub>Jerry Xiong, Ying Shen, Ismini Lourentzou</sub> | [arXiv](https://arxiv.org/abs/2612.06312) · [PDF](https://arxiv.org/pdf/2612.06312) |
+| 2026-12-03 | **S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**<br><sub>Jiahang Bai, Leyang Wang, Zixuan Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06133) · [PDF](https://arxiv.org/pdf/2612.06133) |
+| 2026-12-03 | **SLED-LoRA: Streaming LoRA Expert Discovery for Metadata-Free Continual Adaptation of Large Language Models**<br><sub>Shuquan Man, Kai Tong, Xiang Tan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05200) · [PDF](https://arxiv.org/pdf/2612.05200) · [Code](https://github.com/ManFenn/SLED-LoRA) |
+| 2026-12-03 | **Exploiting Symmetry in Low-Rank Decomposition for LoRA Fusion**<br><sub>Zaiyi Zheng, Binchi Zhang, Liang Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05001) · [PDF](https://arxiv.org/pdf/2612.05001) · [Code](https://github.com/zhengzaiyi/GRA) |
 | 2026-12-02 | **Not Intruders, but Over-Amplified Directions: Rethinking Forgetting in LoRA and Full Fine-Tuning**<br><sub>Rongguang Liang, Renchi Yang</sub> | [arXiv](https://arxiv.org/abs/2612.03595) · [PDF](https://arxiv.org/pdf/2612.03595) |
 | 2026-12-02 | **Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?**<br><sub>Ashwini Mandal, Kashish Bataju, Projan Shakya et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03585) · [PDF](https://arxiv.org/pdf/2612.03585) |
 | 2026-12-02 | **Axolotl: Generation of Area Forecast Discussions From AI Weather Models**<br><sub>Aristeidis Panos, John Bronskill, Rupert Menneer et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03043) · [PDF](https://arxiv.org/pdf/2612.03043) |

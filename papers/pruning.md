@@ -4,10 +4,20 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-331 papers · newest submission first
+341 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-03 | **Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing**<br><sub>Hao Phung, Matan Levy, Kfir Aberman et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06310) · [PDF](https://arxiv.org/pdf/2612.06310) |
+| 2026-12-03 | **S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**<br><sub>Jiahang Bai, Leyang Wang, Zixuan Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06133) · [PDF](https://arxiv.org/pdf/2612.06133) |
+| 2026-12-03 | **RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs**<br><sub>Sihang Zhao, Chengjie Jiang, Jing Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06109) · [PDF](https://arxiv.org/pdf/2612.06109) · [Code](https://github.com/sihang-ok/RSPrune.git) |
+| 2026-12-03 | **DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models**<br><sub>Lin Sha, Qinghai Miao, Min Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06007) · [PDF](https://arxiv.org/pdf/2612.06007) |
+| 2026-12-03 | **Remove, Compensate, Fold or Factorize? Benchmarking FFN Neuron Pruning in LLMs**<br><sub>Jose I. Mestre, Alberto Fernández-Hernández, Cristian Pérez-Corral et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05711) · [PDF](https://arxiv.org/pdf/2612.05711) |
+| 2026-12-03 | **StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs**<br><sub>Jialong Xue, Junhao Du, Xuan Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05508) · [PDF](https://arxiv.org/pdf/2612.05508) |
+| 2026-12-03 | **AnoPrune: Training-Free Normality-Guided Token Pruning for Industrial Anomaly QA**<br><sub>Soohwan So, Hongyeob Kim, Inpyo Song et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05432) · [PDF](https://arxiv.org/pdf/2612.05432) |
+| 2026-12-03 | **SemCDCL: Conflict-Driven Semantic Backjumping for Efficient Language Model Reasoning**<br><sub>Jia Song, Chaoyang Zhang, Wei Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05374) · [PDF](https://arxiv.org/pdf/2612.05374) |
+| 2026-12-03 | **JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models**<br><sub>Zhengxin Li, Chongzhen Tian, Hui Yuan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05108) · [PDF](https://arxiv.org/pdf/2612.05108) |
+| 2026-12-02 | **Architectural Limits on Working Memory Make LLMs More Human-Like**<br><sub>Samuel Joseph Amouyal, Aya Meltzer-Asscher, Jonathan Berant</sub> | [arXiv](https://arxiv.org/abs/2612.04579) · [PDF](https://arxiv.org/pdf/2612.04579) |
 | 2026-12-02 | **VP-OBS: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon**<br><sub>Shiwen Wang, Pengxiang Zhao, Xing Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03959) · [PDF](https://arxiv.org/pdf/2612.03959) |
 | 2026-12-02 | **Reconstruct to Retain: Reinforced Visual Token Compression via Semantics-Preserving Rewards**<br><sub>Xinwei Long, Jiankang Chen, Bin Wen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03818) · [PDF](https://arxiv.org/pdf/2612.03818) |
 | 2026-12-02 | **MAB-Sparse: Accelerating MLLM Prefill via Modality-Aware Balanced N:M Activation Sparsity**<br><sub>Yaoxin Yang, Peng Ye, Maosen Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03406) · [PDF](https://arxiv.org/pdf/2612.03406) |

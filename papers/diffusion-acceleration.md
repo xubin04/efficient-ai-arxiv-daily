@@ -4,10 +4,14 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=diffusion-acceleration)
 
-192 papers · newest submission first
+196 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-03 | **LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration**<br><sub>Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06318) · [PDF](https://arxiv.org/pdf/2612.06318) |
+| 2026-12-03 | **Semantic Token Ordering for Faithful Video Diffusion Acceleration**<br><sub>Qinfeng Xiao, Chenhan Jiang, Hui Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05158) · [PDF](https://arxiv.org/pdf/2612.05158) |
+| 2026-12-03 | **CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion**<br><sub>Houze Zhu, Yuan Zhang, Tao Huang</sub> | [arXiv](https://arxiv.org/abs/2612.05037) · [PDF](https://arxiv.org/pdf/2612.05037) |
+| 2026-12-03 | **PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision**<br><sub>Taiga Ohbe, Taku Senoo, Atsushi Konno</sub> | [arXiv](https://arxiv.org/abs/2612.05027) · [PDF](https://arxiv.org/pdf/2612.05027) |
 | 2026-12-03 | **DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR**<br><sub>Nikhil Bhendawade, Chris Bartels, Lokesh Boominathan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04814) · [PDF](https://arxiv.org/pdf/2612.04814) |
 | 2026-12-03 | **Nostos: Towards Place Permanence in Interactive World Generation**<br><sub>Guoxi Huang</sub> | [arXiv](https://arxiv.org/abs/2612.04759) · [PDF](https://arxiv.org/pdf/2612.04759) |
 | 2026-12-02 | **SparkStreamer: A unified acceleration framework for streaming audio-visual generation**<br><sub>Yuxi Liu, Zhengyang Huang, Haiming Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04263) · [PDF](https://arxiv.org/pdf/2612.04263) · [Code](https://github.com/AlibabaResearch/SparkDiffusion) |

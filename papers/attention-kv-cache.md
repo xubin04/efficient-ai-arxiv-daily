@@ -4,10 +4,16 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-385 papers · newest submission first
+391 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-03 | **XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving**<br><sub>Donghua Jiang, Yuqing Yang, Yangjia Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05921) · [PDF](https://arxiv.org/pdf/2612.05921) |
+| 2026-12-03 | **E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries**<br><sub>Haoyue Zhang, Zeyu Liu, Jinghe Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05645) · [PDF](https://arxiv.org/pdf/2612.05645) |
+| 2026-12-03 | **Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix**<br><sub>Ruozhuo Gan, Yuedong Xu</sub> | [arXiv](https://arxiv.org/abs/2612.05370) · [PDF](https://arxiv.org/pdf/2612.05370) |
+| 2026-12-03 | **CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding**<br><sub>Yinghao Zeng, Qianyu Wang, Yuanchao Bai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05248) · [PDF](https://arxiv.org/pdf/2612.05248) |
+| 2026-12-03 | **Semantic Token Ordering for Faithful Video Diffusion Acceleration**<br><sub>Qinfeng Xiao, Chenhan Jiang, Hui Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05158) · [PDF](https://arxiv.org/pdf/2612.05158) |
+| 2026-12-03 | **CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion**<br><sub>Houze Zhu, Yuan Zhang, Tao Huang</sub> | [arXiv](https://arxiv.org/abs/2612.05037) · [PDF](https://arxiv.org/pdf/2612.05037) |
 | 2026-12-03 | **What to Cache for Consistent Autoregressive Video Generation**<br><sub>Yishan Huang, Xiaoxi Liang, Haonan An et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04959) · [PDF](https://arxiv.org/pdf/2612.04959) |
 | 2026-12-03 | **DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR**<br><sub>Nikhil Bhendawade, Chris Bartels, Lokesh Boominathan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04814) · [PDF](https://arxiv.org/pdf/2612.04814) |
 | 2026-12-03 | **Nostos: Towards Place Permanence in Interactive World Generation**<br><sub>Guoxi Huang</sub> | [arXiv](https://arxiv.org/abs/2612.04759) · [PDF](https://arxiv.org/pdf/2612.04759) |

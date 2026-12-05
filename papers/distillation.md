@@ -4,10 +4,19 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-698 papers · newest submission first
+707 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-03 | **Sphere Encoders for One-Step Text-to-Image Generation**<br><sub>Ruchit Rawal, Menglin Jia, Kaiyu Yue et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06311) · [PDF](https://arxiv.org/pdf/2612.06311) |
+| 2026-12-03 | **DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator**<br><sub>Jinbin Bai, Yuanzhi Zhu, Zheng Lu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06298) · [PDF](https://arxiv.org/pdf/2612.06298) · [Code](https://github.com/viiika/DDMD-V) |
+| 2026-12-03 | **GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning**<br><sub>Fan Yang, Yipu Wang, Han Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05871) · [PDF](https://arxiv.org/pdf/2612.05871) |
+| 2026-12-03 | **Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows**<br><sub>Azmi Haider, Hussen Abu Hamad, Dan Rosenbaum</sub> | [arXiv](https://arxiv.org/abs/2612.05828) · [PDF](https://arxiv.org/pdf/2612.05828) |
+| 2026-12-03 | **Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training**<br><sub>Qinhong Yang, Yanchen Dong, Xiuyu Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05807) · [PDF](https://arxiv.org/pdf/2612.05807) · [Code](https://github.com/LensFamily/Lens-MoRE) |
+| 2026-12-03 | **SensiDiff: Distilling Structured Text Comparison into Encoder Models**<br><sub>Jannis Vamvas, Michelle Wastl, Rico Sennrich</sub> | [arXiv](https://arxiv.org/abs/2612.05725) · [PDF](https://arxiv.org/pdf/2612.05725) |
+| 2026-12-03 | **AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression**<br><sub>Yuchao Gu, Guian Fang, Yiren Song et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05524) · [PDF](https://arxiv.org/pdf/2612.05524) |
+| 2026-12-03 | **Rethinking the Final Update: Recovering Quality in Few-Step Diffusion with Distilled Students**<br><sub>Jing Wang, Dehui Lin, Chen Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05142) · [PDF](https://arxiv.org/pdf/2612.05142) |
+| 2026-12-03 | **Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation**<br><sub>Ruijie Wang, Bowen Fan, Tarcisio Mendes de Farias et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04920) · [PDF](https://arxiv.org/pdf/2612.04920) |
 | 2026-12-03 | **DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR**<br><sub>Nikhil Bhendawade, Chris Bartels, Lokesh Boominathan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04814) · [PDF](https://arxiv.org/pdf/2612.04814) |
 | 2026-12-02 | **Native Autoregressive Few-step Video Diffusion Model**<br><sub>Haoyu Wu, Weiyang Jin, Sijin Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04334) · [PDF](https://arxiv.org/pdf/2612.04334) |
 | 2026-12-02 | **DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models**<br><sub>Zhenglin Cheng, Peng Sun, Jun Xie et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03900) · [PDF](https://arxiv.org/pdf/2612.03900) |

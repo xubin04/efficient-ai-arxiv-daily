@@ -4,10 +4,21 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-344 papers · newest submission first
+355 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-03 | **Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours**<br><sub>Jerry Xiong, Ying Shen, Ismini Lourentzou</sub> | [arXiv](https://arxiv.org/abs/2612.06312) · [PDF](https://arxiv.org/pdf/2612.06312) |
+| 2026-12-03 | **Sphere Encoders for One-Step Text-to-Image Generation**<br><sub>Ruchit Rawal, Menglin Jia, Kaiyu Yue et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06311) · [PDF](https://arxiv.org/pdf/2612.06311) |
+| 2026-12-03 | **Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing**<br><sub>Hao Phung, Matan Levy, Kfir Aberman et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06310) · [PDF](https://arxiv.org/pdf/2612.06310) |
+| 2026-12-03 | **DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator**<br><sub>Jinbin Bai, Yuanzhi Zhu, Zheng Lu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06298) · [PDF](https://arxiv.org/pdf/2612.06298) · [Code](https://github.com/viiika/DDMD-V) |
+| 2026-12-03 | **Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training**<br><sub>Qinhong Yang, Yanchen Dong, Xiuyu Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05807) · [PDF](https://arxiv.org/pdf/2612.05807) · [Code](https://github.com/LensFamily/Lens-MoRE) |
+| 2026-12-03 | **One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit**<br><sub>Haoxuan Jia, Yang Liu, Yingguang Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05638) · [PDF](https://arxiv.org/pdf/2612.05638) |
+| 2026-12-03 | **AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression**<br><sub>Yuchao Gu, Guian Fang, Yiren Song et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05524) · [PDF](https://arxiv.org/pdf/2612.05524) |
+| 2026-12-03 | **Semantic Token Ordering for Faithful Video Diffusion Acceleration**<br><sub>Qinfeng Xiao, Chenhan Jiang, Hui Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05158) · [PDF](https://arxiv.org/pdf/2612.05158) |
+| 2026-12-03 | **Rethinking the Final Update: Recovering Quality in Few-Step Diffusion with Distilled Students**<br><sub>Jing Wang, Dehui Lin, Chen Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05142) · [PDF](https://arxiv.org/pdf/2612.05142) |
+| 2026-12-03 | **Fixed-Point Smoothing for Group-Wise Quantization**<br><sub>Ba-Thinh Lam, Tam Ngoc-Bang Nguyen, Jingyi Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05140) · [PDF](https://arxiv.org/pdf/2612.05140) |
+| 2026-12-03 | **CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion**<br><sub>Houze Zhu, Yuan Zhang, Tao Huang</sub> | [arXiv](https://arxiv.org/abs/2612.05037) · [PDF](https://arxiv.org/pdf/2612.05037) |
 | 2026-12-03 | **What to Cache for Consistent Autoregressive Video Generation**<br><sub>Yishan Huang, Xiaoxi Liang, Haonan An et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04959) · [PDF](https://arxiv.org/pdf/2612.04959) |
 | 2026-12-03 | **Nostos: Towards Place Permanence in Interactive World Generation**<br><sub>Guoxi Huang</sub> | [arXiv](https://arxiv.org/abs/2612.04759) · [PDF](https://arxiv.org/pdf/2612.04759) |
 | 2026-12-02 | **Native Autoregressive Few-step Video Diffusion Model**<br><sub>Haoyu Wu, Weiyang Jin, Sijin Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04334) · [PDF](https://arxiv.org/pdf/2612.04334) |

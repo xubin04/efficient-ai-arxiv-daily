@@ -4,10 +4,13 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-367 papers · newest submission first
+370 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-03 | **Fixed-Point Smoothing for Group-Wise Quantization**<br><sub>Ba-Thinh Lam, Tam Ngoc-Bang Nguyen, Jingyi Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05140) · [PDF](https://arxiv.org/pdf/2612.05140) |
+| 2026-12-03 | **A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier**<br><sub>Haotian Gao, Feng Zhang, Changya Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04985) · [PDF](https://arxiv.org/pdf/2612.04985) · [Code](https://github.com/DUT-General-AI-Lab/Awesome-LLM-Quantization) |
+| 2026-12-03 | **CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization**<br><sub>Hongyaoxing Gu, Keke Li, Zhuoyuan Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04850) · [PDF](https://arxiv.org/pdf/2612.04850) |
 | 2026-12-02 | **Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization**<br><sub>Yangchengyu Zhou, Yuhang Zhou, Lisha Ji et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04275) · [PDF](https://arxiv.org/pdf/2612.04275) |
 | 2026-12-02 | **SparkStreamer: A unified acceleration framework for streaming audio-visual generation**<br><sub>Yuxi Liu, Zhengyang Huang, Haiming Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04263) · [PDF](https://arxiv.org/pdf/2612.04263) · [Code](https://github.com/AlibabaResearch/SparkDiffusion) |
 | 2026-12-02 | **AutoCache: Agentic Search for LLM Prefix Cache Compression**<br><sub>Chi-Chih Chang, Chien-Yu Lin, Yahya Emara et al.</sub> | [arXiv](https://arxiv.org/abs/2612.03651) · [PDF](https://arxiv.org/pdf/2612.03651) |
