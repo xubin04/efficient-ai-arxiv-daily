@@ -8,7 +8,7 @@
 
 **[Browse & search papers ↗](https://xubin04.github.io/efficient-ai-arxiv-daily/)** · [Atom feed](https://xubin04.github.io/efficient-ai-arxiv-daily/feed.xml) · [Search configuration](config.json) · [All paper metadata](data/papers.json)
 
-Last successful scan: **2026-12-05 17:08 CST** · **2363 unique papers** · Newest submission: **2026-12-03**
+Last successful scan: **2026-12-06 16:55 CST** · **2363 unique papers** · Newest submission: **2026-12-03**
 
 > Dates below are original arXiv submission dates. The scan time is shown separately. A paper can belong to multiple topics; topic counts overlap.
 
@@ -26,34 +26,11 @@ Last successful scan: **2026-12-05 17:08 CST** · **2363 unique papers** · Newe
 | [Diffusion Caching & Acceleration](#diffusion-acceleration) | 扩散模型/DiT 的特征缓存、复用与采样加速 | 196 |
 | [Efficient Image & Video Generation](#visual-generation) | 图像/视频生成的计算、显存与延迟优化 | 355 |
 
-## Newly indexed · 2026-12-05
+## Newly indexed · 2026-12-06
 
 These papers were first added to this repository today. The initial import includes older papers within the backfill window.
 
-| Published | Paper & authors | Links |
-|:---|:---|:---|
-| 2026-12-03 | **LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration**<br><sub>Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06318) · [PDF](https://arxiv.org/pdf/2612.06318) |
-| 2026-12-03 | **Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours**<br><sub>Jerry Xiong, Ying Shen, Ismini Lourentzou</sub> | [arXiv](https://arxiv.org/abs/2612.06312) · [PDF](https://arxiv.org/pdf/2612.06312) |
-| 2026-12-03 | **Sphere Encoders for One-Step Text-to-Image Generation**<br><sub>Ruchit Rawal, Menglin Jia, Kaiyu Yue et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06311) · [PDF](https://arxiv.org/pdf/2612.06311) |
-| 2026-12-03 | **Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing**<br><sub>Hao Phung, Matan Levy, Kfir Aberman et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06310) · [PDF](https://arxiv.org/pdf/2612.06310) |
-| 2026-12-03 | **DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator**<br><sub>Jinbin Bai, Yuanzhi Zhu, Zheng Lu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06298) · [PDF](https://arxiv.org/pdf/2612.06298) · [Code](https://github.com/viiika/DDMD-V) |
-| 2026-12-03 | **S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**<br><sub>Jiahang Bai, Leyang Wang, Zixuan Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06133) · [PDF](https://arxiv.org/pdf/2612.06133) |
-| 2026-12-03 | **RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs**<br><sub>Sihang Zhao, Chengjie Jiang, Jing Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06109) · [PDF](https://arxiv.org/pdf/2612.06109) · [Code](https://github.com/sihang-ok/RSPrune.git) |
-| 2026-12-03 | **DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models**<br><sub>Lin Sha, Qinghai Miao, Min Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06007) · [PDF](https://arxiv.org/pdf/2612.06007) |
-| 2026-12-03 | **XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving**<br><sub>Donghua Jiang, Yuqing Yang, Yangjia Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05921) · [PDF](https://arxiv.org/pdf/2612.05921) |
-| 2026-12-03 | **GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning**<br><sub>Fan Yang, Yipu Wang, Han Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05871) · [PDF](https://arxiv.org/pdf/2612.05871) |
-| 2026-12-03 | **Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows**<br><sub>Azmi Haider, Hussen Abu Hamad, Dan Rosenbaum</sub> | [arXiv](https://arxiv.org/abs/2612.05828) · [PDF](https://arxiv.org/pdf/2612.05828) |
-| 2026-12-03 | **RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement**<br><sub>Tianyuan Wu, Wei Gao, Ruibo Fan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05815) · [PDF](https://arxiv.org/pdf/2612.05815) |
-| 2026-12-03 | **Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training**<br><sub>Qinhong Yang, Yanchen Dong, Xiuyu Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05807) · [PDF](https://arxiv.org/pdf/2612.05807) · [Code](https://github.com/LensFamily/Lens-MoRE) |
-| 2026-12-03 | **SensiDiff: Distilling Structured Text Comparison into Encoder Models**<br><sub>Jannis Vamvas, Michelle Wastl, Rico Sennrich</sub> | [arXiv](https://arxiv.org/abs/2612.05725) · [PDF](https://arxiv.org/pdf/2612.05725) |
-| 2026-12-03 | **SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization**<br><sub>Jianxing Xu, Yuanbo Wen, Yihan Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05716) · [PDF](https://arxiv.org/pdf/2612.05716) |
-| 2026-12-03 | **Remove, Compensate, Fold or Factorize? Benchmarking FFN Neuron Pruning in LLMs**<br><sub>Jose I. Mestre, Alberto Fernández-Hernández, Cristian Pérez-Corral et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05711) · [PDF](https://arxiv.org/pdf/2612.05711) |
-| 2026-12-03 | **Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets**<br><sub>Xinxin Zhang, Pu Zhao, Cheng Ji et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05672) · [PDF](https://arxiv.org/pdf/2612.05672) |
-| 2026-12-03 | **E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries**<br><sub>Haoyue Zhang, Zeyu Liu, Jinghe Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05645) · [PDF](https://arxiv.org/pdf/2612.05645) |
-| 2026-12-03 | **One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit**<br><sub>Haoxuan Jia, Yang Liu, Yingguang Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05638) · [PDF](https://arxiv.org/pdf/2612.05638) |
-| 2026-12-03 | **LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs**<br><sub>Zhe Dong, Guanyu Cai, Jiliang Wang</sub> | [arXiv](https://arxiv.org/abs/2612.05572) · [PDF](https://arxiv.org/pdf/2612.05572) |
-
-[View all 41 newly indexed papers](https://xubin04.github.io/efficient-ai-arxiv-daily/?new=1).
+No newly indexed papers in this scan.
 
 <a id="quantization"></a>
 
