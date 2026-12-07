@@ -4,10 +4,16 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-341 papers · newest submission first
+347 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-04 | **Fast and Slow Thinking in AI**<br><sub>GuangYang Wu</sub> | [arXiv](https://arxiv.org/abs/2612.06928) · [PDF](https://arxiv.org/pdf/2612.06928) · [Code](https://github.com/JoeyMonki/Fast-and-Slow-Thinking-in-AI) |
+| 2026-12-04 | **SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding**<br><sub>Yunfeng Fan, Zien Wang, Jinqiang Cui et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06846) · [PDF](https://arxiv.org/pdf/2612.06846) · [Code](https://github.com/fanyunfeng-bit/SMVP) |
+| 2026-12-04 | **Learning Variable Length Visual Tokens for Efficient Vision Language Models**<br><sub>Yusen Peng, Valentin Hofmann, Yuki M Asano et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06803) · [PDF](https://arxiv.org/pdf/2612.06803) · [Code](https://github.com/skai-research/VLVLM) |
+| 2026-12-03 | **Too Many Paths to Forget: Adaptive Layer Skipping Defeats Unlearning in Vision-Language Models**<br><sub>Nima Naderloui, Shenao Yan, Binghui Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06638) · [PDF](https://arxiv.org/pdf/2612.06638) |
+| 2026-12-03 | **Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models**<br><sub>Jintao Cheng, Haozhe Wang, Weibin Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06518) · [PDF](https://arxiv.org/pdf/2612.06518) |
+| 2026-12-03 | **Scaling Parallel Spiking Language Models on WikiText-2: Benchmarking StateLeaky and Two Higher-Order Extensions**<br><sub>Glenn Grant Richards, Aidan Pinero, Jose Antonio Alvarez</sub> | [arXiv](https://arxiv.org/abs/2612.06446) · [PDF](https://arxiv.org/pdf/2612.06446) · [Code](https://github.com/arpinero/ECE210-Project) |
 | 2026-12-03 | **Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing**<br><sub>Hao Phung, Matan Levy, Kfir Aberman et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06310) · [PDF](https://arxiv.org/pdf/2612.06310) |
 | 2026-12-03 | **S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**<br><sub>Jiahang Bai, Leyang Wang, Zixuan Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06133) · [PDF](https://arxiv.org/pdf/2612.06133) |
 | 2026-12-03 | **RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs**<br><sub>Sihang Zhao, Chengjie Jiang, Jing Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06109) · [PDF](https://arxiv.org/pdf/2612.06109) · [Code](https://github.com/sihang-ok/RSPrune.git) |

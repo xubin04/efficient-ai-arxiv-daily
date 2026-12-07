@@ -4,10 +4,15 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-355 papers · newest submission first
+360 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-04 | **SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction**<br><sub>Zheng Fang, Hongyang He, Daizong Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07278) · [PDF](https://arxiv.org/pdf/2612.07278) |
+| 2026-12-04 | **PLID: Pixel-Latent Integration for High-Fidelity Image Motion Deblurring with One-Step Diffusion**<br><sub>Tianchen Wang, Xiaoyang Liu, Zheng Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07246) · [PDF](https://arxiv.org/pdf/2612.07246) |
+| 2026-12-04 | **TIDE: Time-Decoupled Iterative On-Policy Distillation for Aesthetics and Realism in Text-to-Image Generation**<br><sub>Yushuai Song, Weining Wang, Weize Quan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06998) · [PDF](https://arxiv.org/pdf/2612.06998) |
+| 2026-12-04 | **Unifying Expert Distillation for Multimodal Understanding and Generation**<br><sub>Quanfeng Lu, Yike Wang, Yuheng Lei et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06875) · [PDF](https://arxiv.org/pdf/2612.06875) |
+| 2026-12-04 | **PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association**<br><sub>Chi-Shiang Gau, Konstantinos D. Polyzos, Amirhosein Javadi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06674) · [PDF](https://arxiv.org/pdf/2612.06674) |
 | 2026-12-03 | **Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours**<br><sub>Jerry Xiong, Ying Shen, Ismini Lourentzou</sub> | [arXiv](https://arxiv.org/abs/2612.06312) · [PDF](https://arxiv.org/pdf/2612.06312) |
 | 2026-12-03 | **Sphere Encoders for One-Step Text-to-Image Generation**<br><sub>Ruchit Rawal, Menglin Jia, Kaiyu Yue et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06311) · [PDF](https://arxiv.org/pdf/2612.06311) |
 | 2026-12-03 | **Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing**<br><sub>Hao Phung, Matan Levy, Kfir Aberman et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06310) · [PDF](https://arxiv.org/pdf/2612.06310) |

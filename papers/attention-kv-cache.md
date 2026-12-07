@@ -4,10 +4,14 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-391 papers · newest submission first
+395 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-04 | **Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving**<br><sub>Runguo Li, Dezhen Lu, Lingxiang Gao</sub> | [arXiv](https://arxiv.org/abs/2612.07603) · [PDF](https://arxiv.org/pdf/2612.07603) |
+| 2026-12-04 | **PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents**<br><sub>Haoxiang Lei, Weikai Xu, Yuhang Zhan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07418) · [PDF](https://arxiv.org/pdf/2612.07418) |
+| 2026-12-04 | **RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference**<br><sub>Haoran Wang, Jie Ren, Nazek El-Atab</sub> | [arXiv](https://arxiv.org/abs/2612.07388) · [PDF](https://arxiv.org/pdf/2612.07388) |
+| 2026-12-04 | **SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction**<br><sub>Zheng Fang, Hongyang He, Daizong Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07278) · [PDF](https://arxiv.org/pdf/2612.07278) |
 | 2026-12-03 | **XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving**<br><sub>Donghua Jiang, Yuqing Yang, Yangjia Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05921) · [PDF](https://arxiv.org/pdf/2612.05921) |
 | 2026-12-03 | **E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries**<br><sub>Haoyue Zhang, Zeyu Liu, Jinghe Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05645) · [PDF](https://arxiv.org/pdf/2612.05645) |
 | 2026-12-03 | **Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix**<br><sub>Ruozhuo Gan, Yuedong Xu</sub> | [arXiv](https://arxiv.org/abs/2612.05370) · [PDF](https://arxiv.org/pdf/2612.05370) |

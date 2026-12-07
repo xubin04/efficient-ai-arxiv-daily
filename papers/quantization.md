@@ -4,10 +4,13 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-370 papers · newest submission first
+373 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-04 | **Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving**<br><sub>Runguo Li, Dezhen Lu, Lingxiang Gao</sub> | [arXiv](https://arxiv.org/abs/2612.07603) · [PDF](https://arxiv.org/pdf/2612.07603) |
+| 2026-12-04 | **GraphGram: Compressing LLM Input Embeddings with Shared Spelling Graphs**<br><sub>Chenyang Zhao</sub> | [arXiv](https://arxiv.org/abs/2612.07240) · [PDF](https://arxiv.org/pdf/2612.07240) |
+| 2026-12-04 | **Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization**<br><sub>Richard J. Young</sub> | [arXiv](https://arxiv.org/abs/2612.06673) · [PDF](https://arxiv.org/pdf/2612.06673) |
 | 2026-12-03 | **Fixed-Point Smoothing for Group-Wise Quantization**<br><sub>Ba-Thinh Lam, Tam Ngoc-Bang Nguyen, Jingyi Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05140) · [PDF](https://arxiv.org/pdf/2612.05140) |
 | 2026-12-03 | **A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier**<br><sub>Haotian Gao, Feng Zhang, Changya Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04985) · [PDF](https://arxiv.org/pdf/2612.04985) · [Code](https://github.com/DUT-General-AI-Lab/Awesome-LLM-Quantization) |
 | 2026-12-03 | **CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization**<br><sub>Hongyaoxing Gu, Keke Li, Zhuoyuan Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.04850) · [PDF](https://arxiv.org/pdf/2612.04850) |

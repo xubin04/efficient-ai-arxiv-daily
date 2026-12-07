@@ -4,10 +4,13 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=diffusion-acceleration)
 
-196 papers · newest submission first
+199 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-04 | **Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models**<br><sub>Xuning He, Qingyuan Shi, Binghuan Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07680) · [PDF](https://arxiv.org/pdf/2612.07680) |
+| 2026-12-04 | **REVE: Region-Aware Velocity Extrapolation for Accelerated Image Editing**<br><sub>Jingxuan He, Siyu Xu, Yunke Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07412) · [PDF](https://arxiv.org/pdf/2612.07412) |
+| 2026-12-04 | **SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction**<br><sub>Zheng Fang, Hongyang He, Daizong Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07278) · [PDF](https://arxiv.org/pdf/2612.07278) |
 | 2026-12-03 | **LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration**<br><sub>Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06318) · [PDF](https://arxiv.org/pdf/2612.06318) |
 | 2026-12-03 | **Semantic Token Ordering for Faithful Video Diffusion Acceleration**<br><sub>Qinfeng Xiao, Chenhan Jiang, Hui Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05158) · [PDF](https://arxiv.org/pdf/2612.05158) |
 | 2026-12-03 | **CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion**<br><sub>Houze Zhu, Yuan Zhang, Tao Huang</sub> | [arXiv](https://arxiv.org/abs/2612.05037) · [PDF](https://arxiv.org/pdf/2612.05037) |

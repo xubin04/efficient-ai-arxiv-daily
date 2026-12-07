@@ -4,10 +4,22 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-707 papers · newest submission first
+719 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-04 | **Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts**<br><sub>Yuyang Zhang, Yuxin Li</sub> | [arXiv](https://arxiv.org/abs/2612.07748) · [PDF](https://arxiv.org/pdf/2612.07748) · [Code](https://github.com/dwe-lab/DWC) |
+| 2026-12-04 | **VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling**<br><sub>Lingyuan Liu, Mengxiang Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.07534) · [PDF](https://arxiv.org/pdf/2612.07534) |
+| 2026-12-04 | **When the Crop View Becomes Privileged: Length-Routed Teachers for High-Resolution Visual Self-Distillation**<br><sub>Jongmok Kim, Junmo Koo, Haemoon Kim et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07441) · [PDF](https://arxiv.org/pdf/2612.07441) |
+| 2026-12-04 | **CycleDrift: One-Step Unpaired Image Translation with Drifting Models**<br><sub>Diego Hernández Antón, Serkan Sulun, Yuanzhi Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07383) · [PDF](https://arxiv.org/pdf/2612.07383) · [Code](https://github.com/Diiego-HA/CycleDrift) |
+| 2026-12-04 | **PLID: Pixel-Latent Integration for High-Fidelity Image Motion Deblurring with One-Step Diffusion**<br><sub>Tianchen Wang, Xiaoyang Liu, Zheng Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07246) · [PDF](https://arxiv.org/pdf/2612.07246) |
+| 2026-12-04 | **Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation**<br><sub>Maxim Iziumov, Rinat Mullakhmetov, Valentin Malykh et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07023) · [PDF](https://arxiv.org/pdf/2612.07023) |
+| 2026-12-04 | **TIDE: Time-Decoupled Iterative On-Policy Distillation for Aesthetics and Realism in Text-to-Image Generation**<br><sub>Yushuai Song, Weining Wang, Weize Quan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06998) · [PDF](https://arxiv.org/pdf/2612.06998) |
+| 2026-12-04 | **Unifying Expert Distillation for Multimodal Understanding and Generation**<br><sub>Quanfeng Lu, Yike Wang, Yuheng Lei et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06875) · [PDF](https://arxiv.org/pdf/2612.06875) |
+| 2026-12-04 | **The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads**<br><sub>Kangqiao Liu</sub> | [arXiv](https://arxiv.org/abs/2612.06810) · [PDF](https://arxiv.org/pdf/2612.06810) · [Code](https://github.com/KangqiaoLiu/aaai27-sgd-symmetry-defect) |
+| 2026-12-04 | **SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception**<br><sub>Ruosen Liao, Shuo Jin, Siyue Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06766) · [PDF](https://arxiv.org/pdf/2612.06766) |
+| 2026-12-04 | **RealCASSI: Bridging the Simulation-to-Real Gap in Spectral Snapshot Compressive Imaging with Physics-Guided One-Step Diffusion**<br><sub>Yihong Leng, Siming Zheng, Jinwei Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06717) · [PDF](https://arxiv.org/pdf/2612.06717) |
+| 2026-12-03 | **CanvasDrift: Ultra-High-Resolution Generation with Few-Step Diffusion Models via Cross-Scale Self-Verification**<br><sub>Yuyao Zhang, Junwei Zhou, Yu-Wing Tai</sub> | [arXiv](https://arxiv.org/abs/2612.06508) · [PDF](https://arxiv.org/pdf/2612.06508) |
 | 2026-12-03 | **Sphere Encoders for One-Step Text-to-Image Generation**<br><sub>Ruchit Rawal, Menglin Jia, Kaiyu Yue et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06311) · [PDF](https://arxiv.org/pdf/2612.06311) |
 | 2026-12-03 | **DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator**<br><sub>Jinbin Bai, Yuanzhi Zhu, Zheng Lu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06298) · [PDF](https://arxiv.org/pdf/2612.06298) · [Code](https://github.com/viiika/DDMD-V) |
 | 2026-12-03 | **GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning**<br><sub>Fan Yang, Yipu Wang, Han Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05871) · [PDF](https://arxiv.org/pdf/2612.05871) |

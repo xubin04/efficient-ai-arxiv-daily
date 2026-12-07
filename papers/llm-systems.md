@@ -4,10 +4,13 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-416 papers · newest submission first
+419 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-04 | **CENT$: Cost-Efficient Token Serving at Scale**<br><sub>Hakbeom Jang, Inho Song, Younghun Min et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07902) · [PDF](https://arxiv.org/pdf/2612.07902) |
+| 2026-12-04 | **Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving**<br><sub>Runguo Li, Dezhen Lu, Lingxiang Gao</sub> | [arXiv](https://arxiv.org/abs/2612.07603) · [PDF](https://arxiv.org/pdf/2612.07603) |
+| 2026-12-04 | **DepthPivot: Moving the Prefill-Decode Boundary in LLM Serving**<br><sub>Hao Zhou, Long Zhou, Mëmëdhe Ibrahimi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07221) · [PDF](https://arxiv.org/pdf/2612.07221) |
 | 2026-12-03 | **DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models**<br><sub>Lin Sha, Qinghai Miao, Min Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06007) · [PDF](https://arxiv.org/pdf/2612.06007) |
 | 2026-12-03 | **XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving**<br><sub>Donghua Jiang, Yuqing Yang, Yangjia Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05921) · [PDF](https://arxiv.org/pdf/2612.05921) |
 | 2026-12-03 | **RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement**<br><sub>Tianyuan Wu, Wei Gao, Ruibo Fan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05815) · [PDF](https://arxiv.org/pdf/2612.05815) |

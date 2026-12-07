@@ -4,10 +4,14 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-245 papers · newest submission first
+249 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-04 | **Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts**<br><sub>Yuyang Zhang, Yuxin Li</sub> | [arXiv](https://arxiv.org/abs/2612.07748) · [PDF](https://arxiv.org/pdf/2612.07748) · [Code](https://github.com/dwe-lab/DWC) |
+| 2026-12-04 | **Embedding Metagenomes via Parameter-Efficient Fine-Tuning**<br><sub>Theo Karaboghossian, Yann Chevaleyre, Kaiyuan Gong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07352) · [PDF](https://arxiv.org/pdf/2612.07352) |
+| 2026-12-04 | **Tracing What LoRA Learns in Continual Biomedical Vision-Language Adaptation**<br><sub>Zhengshan Wang, Yingxu Wang, Yang Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07248) · [PDF](https://arxiv.org/pdf/2612.07248) |
+| 2026-12-04 | **Beyond Text Anchors: Learning Discriminative Visual Details for Domain-Generalized Class-Incremental Learning**<br><sub>Ruihua Ding, Yulin He, Wei Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06778) · [PDF](https://arxiv.org/pdf/2612.06778) |
 | 2026-12-03 | **Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours**<br><sub>Jerry Xiong, Ying Shen, Ismini Lourentzou</sub> | [arXiv](https://arxiv.org/abs/2612.06312) · [PDF](https://arxiv.org/pdf/2612.06312) |
 | 2026-12-03 | **S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**<br><sub>Jiahang Bai, Leyang Wang, Zixuan Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06133) · [PDF](https://arxiv.org/pdf/2612.06133) |
 | 2026-12-03 | **SLED-LoRA: Streaming LoRA Expert Discovery for Metadata-Free Continual Adaptation of Large Language Models**<br><sub>Shuquan Man, Kai Tong, Xiang Tan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05200) · [PDF](https://arxiv.org/pdf/2612.05200) · [Code](https://github.com/ManFenn/SLED-LoRA) |
