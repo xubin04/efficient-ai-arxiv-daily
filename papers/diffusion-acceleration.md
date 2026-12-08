@@ -4,10 +4,18 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=diffusion-acceleration)
 
-199 papers · newest submission first
+207 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-07 | **AVCache: Cross-Modal-Aware Diffusion Caching for Fast Audio-Video Generation**<br><sub>Jiahao Tian, Qingsong Xie, Zhifeng Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11383) · [PDF](https://arxiv.org/pdf/2612.11383) |
+| 2026-12-07 | **TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs**<br><sub>Bochong Zhang, Peng-Tao Jiang, Chengcheng Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10823) · [PDF](https://arxiv.org/pdf/2612.10823) |
+| 2026-12-07 | **RegGraft: Region-Aware Block Reuse in Diffusion Transformers**<br><sub>Donghao Song, Dongxiao Hu, Yaoxu Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10774) · [PDF](https://arxiv.org/pdf/2612.10774) |
+| 2026-12-07 | **StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration**<br><sub>Runguo Li, Zhixuan Liang, Xuhan Sheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10628) · [PDF](https://arxiv.org/pdf/2612.10628) |
+| 2026-12-07 | **Scaling Event-Based Deblurring Supervision via Event-Guided Reblurring**<br><sub>Yuhwan Jeong, Hoonhee Cho, Kuk-Jin Yoon</sub> | [arXiv](https://arxiv.org/abs/2612.10575) · [PDF](https://arxiv.org/pdf/2612.10575) |
+| 2026-12-06 | **ViPFixer: View-Aware Video Diffusion with Anchored Photographic Memory for Repairing 3D Gaussian Splatting Renders**<br><sub>Minh-Quan Viet Bui, Pablo Garrido, Juan Luis Gonzalez et al.</sub> | [arXiv](https://arxiv.org/abs/2612.09748) · [PDF](https://arxiv.org/pdf/2612.09748) |
+| 2026-12-05 | **TeleServe: Serving Interactive Action-Conditioned World Models for Fast Visual Responses**<br><sub>Wenbin Li, Hao Du, Yuankai Fan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.08979) · [PDF](https://arxiv.org/pdf/2612.08979) |
+| 2026-12-05 | **FRESH: Keeping Residual Caches Fresh to Track Full Attention in Sparse Diffusion Transformers**<br><sub>Chengwu Long, Lichen Ma, Yu He et al.</sub> | [arXiv](https://arxiv.org/abs/2612.08694) · [PDF](https://arxiv.org/pdf/2612.08694) |
 | 2026-12-04 | **Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models**<br><sub>Xuning He, Qingyuan Shi, Binghuan Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07680) · [PDF](https://arxiv.org/pdf/2612.07680) |
 | 2026-12-04 | **REVE: Region-Aware Velocity Extrapolation for Accelerated Image Editing**<br><sub>Jingxuan He, Siyu Xu, Yunke Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07412) · [PDF](https://arxiv.org/pdf/2612.07412) |
 | 2026-12-04 | **SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction**<br><sub>Zheng Fang, Hongyang He, Daizong Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07278) · [PDF](https://arxiv.org/pdf/2612.07278) |

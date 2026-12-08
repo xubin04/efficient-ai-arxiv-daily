@@ -4,10 +4,18 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-225 papers · newest submission first
+233 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-07 | **LoopMax: Aggressive Speculative Decoding for Looped Transformers**<br><sub>Haiquan Lu, Zigeng Chen, Xinchao Wang</sub> | [arXiv](https://arxiv.org/abs/2612.11533) · [PDF](https://arxiv.org/pdf/2612.11533) |
+| 2026-12-07 | **cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding**<br><sub>Qi He, Yiyang Fang, Minghao Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11346) · [PDF](https://arxiv.org/pdf/2612.11346) · [Code](https://github.com/H0key-22/cd1) |
+| 2026-12-07 | **Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs**<br><sub>Weiyang Huang, Xuefeng Bai, Kehai Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10965) · [PDF](https://arxiv.org/pdf/2612.10965) · [Code](https://github.com/byxw13/Native-Fine-Grained-Controllability-for-Token-Efficient) |
+| 2026-12-06 | **EAAR: Reliability-Controlled Verification for Visual Autoregressive Speculative Decoding**<br><sub>Zhenbang Ren, Jingyu Li, Juntao Liang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.09566) · [PDF](https://arxiv.org/pdf/2612.09566) |
+| 2026-12-06 | **Fine-Tuned or Just Prompted? Pitfalls in Evaluating Reasoning Compression for Small Language Models**<br><sub>Jiayi Chen, Guiling Wang</sub> | [arXiv](https://arxiv.org/abs/2612.09347) · [PDF](https://arxiv.org/pdf/2612.09347) |
+| 2026-12-05 | **SimpleFold2: Efficient Biomolecular Co-folding with Transformers**<br><sub>Yuyang Wang, Rohit Dilip, Joshua M. Susskind et al.</sub> | [arXiv](https://arxiv.org/abs/2612.08478) · [PDF](https://arxiv.org/pdf/2612.08478) |
+| 2026-12-04 | **Training-Free Correlation-Aware Parallel Decoding for Diffusion Language Models**<br><sub>Vadim Alperovich, Bulat Sharipov, Ilya Makarov et al.</sub> | [arXiv](https://arxiv.org/abs/2612.08309) · [PDF](https://arxiv.org/pdf/2612.08309) |
+| 2026-12-04 | **SPIRIT: Speed-Driven Online Adaptation for Self-Speculative Decoding**<br><sub>Chenghao Liu, Chengbo Zhan, Hui Lu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.08211) · [PDF](https://arxiv.org/pdf/2612.08211) |
 | 2026-12-03 | **Coordination or Conditioning? What Parallel Decoding Loses in Diffusion Language Models**<br><sub>Jipeng Li, Yanning Shen</sub> | [arXiv](https://arxiv.org/abs/2612.06600) · [PDF](https://arxiv.org/pdf/2612.06600) |
 | 2026-12-03 | **Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets**<br><sub>Xinxin Zhang, Pu Zhao, Cheng Ji et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05672) · [PDF](https://arxiv.org/pdf/2612.05672) |
 | 2026-12-03 | **LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs**<br><sub>Zhe Dong, Guanyu Cai, Jiliang Wang</sub> | [arXiv](https://arxiv.org/abs/2612.05572) · [PDF](https://arxiv.org/pdf/2612.05572) |

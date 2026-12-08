@@ -4,16 +4,26 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-419 papers · newest submission first
+429 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-07 | **Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill**<br><sub>Siran Liu, Changxu Shao, Jie Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11674) · [PDF](https://arxiv.org/pdf/2612.11674) |
+| 2026-12-07 | **Estimating the Energy of LLM Inference Services on Unmeasured GPUs**<br><sub>Mauricio Fadel Argerich, Jonathan Fürst, Marta Patiño-Martínez</sub> | [arXiv](https://arxiv.org/abs/2612.11374) · [PDF](https://arxiv.org/pdf/2612.11374) |
+| 2026-12-07 | **SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload**<br><sub>Jie Dai, Meng Hao, Weizhe Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11196) · [PDF](https://arxiv.org/pdf/2612.11196) |
+| 2026-12-07 | **Sillage: Fast Serving of Block-Diffusion Mixture-of-Experts Language Models**<br><sub>Sungyoon Kim, Ki-Hwan Kim, Youngjun Kim et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10463) · [PDF](https://arxiv.org/pdf/2612.10463) |
+| 2026-12-07 | **AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure**<br><sub>Guang, Yuan, Qisheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10291) · [PDF](https://arxiv.org/pdf/2612.10291) |
+| 2026-12-06 | **Tokens in the Bank: Cumulative Deadlines and Slack Reserves for Chunked-Prefill LLM Serving**<br><sub>Chao Wang, Ye Liu, Siyu Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10091) · [PDF](https://arxiv.org/pdf/2612.10091) |
+| 2026-12-06 | **FACT: High-throughput Constrained Decoding for Agent Function Call Serving via GPU Acceleration**<br><sub>Ziheng Qin, Jiuchen Shi, Zhiyuan Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.09790) · [PDF](https://arxiv.org/pdf/2612.09790) |
+| 2026-12-06 | **MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving**<br><sub>Weiqi Xu, Weiwei Chen, Xunhao Lai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.09588) · [PDF](https://arxiv.org/pdf/2612.09588) |
+| 2026-12-05 | **Not All Tokens Deserve Equal Resolution: Score-Adaptive Indexing for Sparse Attention in Long-Context LLMs**<br><sub>Yanlin Qi, Jingze Shi, Sijie Dong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.09048) · [PDF](https://arxiv.org/pdf/2612.09048) · [Code](https://github.com/amy-77/Scale) |
+| 2026-12-04 | **SPIRIT: Speed-Driven Online Adaptation for Self-Speculative Decoding**<br><sub>Chenghao Liu, Chengbo Zhan, Hui Lu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.08211) · [PDF](https://arxiv.org/pdf/2612.08211) |
 | 2026-12-04 | **CENT$: Cost-Efficient Token Serving at Scale**<br><sub>Hakbeom Jang, Inho Song, Younghun Min et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07902) · [PDF](https://arxiv.org/pdf/2612.07902) |
 | 2026-12-04 | **Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving**<br><sub>Runguo Li, Dezhen Lu, Lingxiang Gao</sub> | [arXiv](https://arxiv.org/abs/2612.07603) · [PDF](https://arxiv.org/pdf/2612.07603) |
 | 2026-12-04 | **DepthPivot: Moving the Prefill-Decode Boundary in LLM Serving**<br><sub>Hao Zhou, Long Zhou, Mëmëdhe Ibrahimi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07221) · [PDF](https://arxiv.org/pdf/2612.07221) |
 | 2026-12-03 | **DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models**<br><sub>Lin Sha, Qinghai Miao, Min Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.06007) · [PDF](https://arxiv.org/pdf/2612.06007) |
 | 2026-12-03 | **XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving**<br><sub>Donghua Jiang, Yuqing Yang, Yangjia Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05921) · [PDF](https://arxiv.org/pdf/2612.05921) |
-| 2026-12-03 | **RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement**<br><sub>Tianyuan Wu, Wei Gao, Ruibo Fan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05815) · [PDF](https://arxiv.org/pdf/2612.05815) |
+| 2026-12-03 | **RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers**<br><sub>Tianyuan Wu, Wei Gao, Ruibo Fan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05815) · [PDF](https://arxiv.org/pdf/2612.05815) |
 | 2026-12-03 | **SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization**<br><sub>Jianxing Xu, Yuanbo Wen, Yihan Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05716) · [PDF](https://arxiv.org/pdf/2612.05716) |
 | 2026-12-03 | **LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs**<br><sub>Zhe Dong, Guanyu Cai, Jiliang Wang</sub> | [arXiv](https://arxiv.org/abs/2612.05572) · [PDF](https://arxiv.org/pdf/2612.05572) |
 | 2026-12-03 | **Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix**<br><sub>Ruozhuo Gan, Yuedong Xu</sub> | [arXiv](https://arxiv.org/abs/2612.05370) · [PDF](https://arxiv.org/pdf/2612.05370) |

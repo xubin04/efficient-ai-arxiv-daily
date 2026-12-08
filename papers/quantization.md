@@ -4,10 +4,16 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-373 papers · newest submission first
+380 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-07 | **Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill**<br><sub>Siran Liu, Changxu Shao, Jie Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11674) · [PDF](https://arxiv.org/pdf/2612.11674) |
+| 2026-12-07 | **AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure**<br><sub>Guang, Yuan, Qisheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10291) · [PDF](https://arxiv.org/pdf/2612.10291) |
+| 2026-12-07 | **Compressed Yet More Agreeable? Evaluating and Understanding Impact of Quantization on Sycophancy in Large Language Models**<br><sub>Xiangpeng Deng, Jie Fu, Wendy Hui Wang</sub> | [arXiv](https://arxiv.org/abs/2612.10185) · [PDF](https://arxiv.org/pdf/2612.10185) |
+| 2026-12-06 | **GALA: Global Amortized Latent Attention for KV Cache Compression**<br><sub>Guang Yang, Fengchen Liu</sub> | [arXiv](https://arxiv.org/abs/2612.10105) · [PDF](https://arxiv.org/pdf/2612.10105) |
+| 2026-12-05 | **LLMGD: Compressing LLMs with Layerwise Geodesic Distances**<br><sub>Soumen Sikder Shuvo, Jinwen Wu, Zhuo Feng</sub> | [arXiv](https://arxiv.org/abs/2612.09079) · [PDF](https://arxiv.org/pdf/2612.09079) |
+| 2026-12-05 | **Dhīr: Sovereign Compact Foundation Models Pretrained from Scratch on TPUs**<br><sub>Sashikumaar Ganesan, Paranidharan M, Pinakin Choudhary et al.</sub> | [arXiv](https://arxiv.org/abs/2612.09052) · [PDF](https://arxiv.org/pdf/2612.09052) |
 | 2026-12-04 | **Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving**<br><sub>Runguo Li, Dezhen Lu, Lingxiang Gao</sub> | [arXiv](https://arxiv.org/abs/2612.07603) · [PDF](https://arxiv.org/pdf/2612.07603) |
 | 2026-12-04 | **GraphGram: Compressing LLM Input Embeddings with Shared Spelling Graphs**<br><sub>Chenyang Zhao</sub> | [arXiv](https://arxiv.org/abs/2612.07240) · [PDF](https://arxiv.org/pdf/2612.07240) |
 | 2026-12-04 | **Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization**<br><sub>Richard J. Young</sub> | [arXiv](https://arxiv.org/abs/2612.06673) · [PDF](https://arxiv.org/pdf/2612.06673) |
@@ -26,6 +32,7 @@
 | 2026-12-01 | **Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization**<br><sub>Yun Ye, Zhaoqi Wu, Xueshu Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01389) · [PDF](https://arxiv.org/pdf/2612.01389) · [Code](https://github.com/intel-samples/AACL-2026-Greedy-Hadamard-Alignment-Quantization) |
 | 2026-12-01 | **NeuroBlu Medication Insights Model: Expert-Reviewed LLM Pre-Annotation and Quantization for Efficient Medication Extraction from Clinical Notes**<br><sub>Deepali Kulkarni, Amey Girdhari, Padmagirisan Sai Subramanian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01198) · [PDF](https://arxiv.org/pdf/2612.01198) |
 | 2026-12-01 | **Direct, Proxy, or Joint? Tracing Compression-Induced Fairness Drift in LLMs with Harsanyi Interactions**<br><sub>Lingfeng Zhang, Min Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.01009) · [PDF](https://arxiv.org/pdf/2612.01009) · [Code](https://github.com/LingfengZhang98/FairDrift) |
+| 2026-12-01 | **Locating Visual Information in Hybrid Linear-Attention Vision-Language Models: Training-Free Interventions on the KV Cache, Recurrent State and Convolution Cache**<br><sub>Minseok Shin</sub> | [arXiv](https://arxiv.org/abs/2612.08134) · [PDF](https://arxiv.org/pdf/2612.08134) |
 | 2026-11-30 | **Quantization Everywhere with Rotated Fourier Surrogate**<br><sub>Tianyi Chen, Sihan Chen, Xiaoyi Qu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.00568) · [PDF](https://arxiv.org/pdf/2612.00568) |
 | 2026-11-30 | **KLI-Quant: Task-Sensitive W4A4 Quantization for Diffusion Models via Decoupled Activation and Weight Error Control**<br><sub>Mo Song, Sen Dong, Ruiliang Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40827) · [PDF](https://arxiv.org/pdf/2611.40827) |
 | 2026-11-30 | **Accelerating Inference in Diffusion and Flow-Matching Models: A Cross-Task Survey from Sampling to System Execution**<br><sub>Huanlin Gao, Yantao Li, Shuting Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2611.40667) · [PDF](https://arxiv.org/pdf/2611.40667) |

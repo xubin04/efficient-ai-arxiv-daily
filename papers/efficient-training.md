@@ -4,10 +4,20 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-249 papers · newest submission first
+259 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-07 | **Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers**<br><sub>Aryan Das, Rini Smita Thakur, Vinod K. Kurmi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11251) · [PDF](https://arxiv.org/pdf/2612.11251) |
+| 2026-12-07 | **LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction**<br><sub>Xiaofeng Mao, Peijia Lin, Shaohao Rui et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11071) · [PDF](https://arxiv.org/pdf/2612.11071) |
+| 2026-12-07 | **Quantum Spectral Adapter: Parameter-Efficient Fine-Tuning of Large Language Models via Spectral-Block Parameterized Quantum Circuits**<br><sub>Zhaoqun Sun, Ningyi Xie, Jinshan Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10917) · [PDF](https://arxiv.org/pdf/2612.10917) |
+| 2026-12-07 | **TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs**<br><sub>Bochong Zhang, Peng-Tao Jiang, Chengcheng Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10823) · [PDF](https://arxiv.org/pdf/2612.10823) |
+| 2026-12-07 | **UniScene: A Unified Generative Scene Model for Jointly Predicting Appearance, Geometry, and Semantics from Sparse Views**<br><sub>Tingjun Li, He Guan, Yuxi Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10796) · [PDF](https://arxiv.org/pdf/2612.10796) |
+| 2026-12-07 | **Lightweight Structured Chain-of-Thought Learning for Low-Resource Taiwanese Hokkien ASR**<br><sub>Wei-Jun Mao, Kuan-Tang Huang, Tien-Hong Lo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10578) · [PDF](https://arxiv.org/pdf/2612.10578) |
+| 2026-12-07 | **PaCoLA: Guiding Low-Rank Adaptation with Paired-Prototype Completion for Visual Recognition with Missing Modalities**<br><sub>Yuqi Ji, Junjie Ke, Kaifan Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10402) · [PDF](https://arxiv.org/pdf/2612.10402) · [Code](https://github.com/Jandsome/PaCoLA) |
+| 2026-12-07 | **Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons**<br><sub>Zihao He, Songhua Liu</sub> | [arXiv](https://arxiv.org/abs/2612.10365) · [PDF](https://arxiv.org/pdf/2612.10365) · [Code](https://github.com/RedRoman/Omni-H3-AV) |
+| 2026-12-07 | **HERA: High Effective Rank Adaptation via Kronecker-Structured Bases for Parameter-Efficient Fine-Tuning**<br><sub>Changya Li, Xiaotong Zhang, Haotian Gao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10249) · [PDF](https://arxiv.org/pdf/2612.10249) |
+| 2026-12-05 | **Beyond Activation Snapshots: Interpreting Sparse Autoencoder Features through Natural Visual Trajectories**<br><sub>Jiayuan Zhang, Quanshi Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.09091) · [PDF](https://arxiv.org/pdf/2612.09091) |
 | 2026-12-04 | **Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts**<br><sub>Yuyang Zhang, Yuxin Li</sub> | [arXiv](https://arxiv.org/abs/2612.07748) · [PDF](https://arxiv.org/pdf/2612.07748) · [Code](https://github.com/dwe-lab/DWC) |
 | 2026-12-04 | **Embedding Metagenomes via Parameter-Efficient Fine-Tuning**<br><sub>Theo Karaboghossian, Yann Chevaleyre, Kaiyuan Gong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07352) · [PDF](https://arxiv.org/pdf/2612.07352) |
 | 2026-12-04 | **Tracing What LoRA Learns in Continual Biomedical Vision-Language Adaptation**<br><sub>Zhengshan Wang, Yingxu Wang, Yang Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07248) · [PDF](https://arxiv.org/pdf/2612.07248) |

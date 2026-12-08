@@ -4,10 +4,24 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-395 papers · newest submission first
+410 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-07 | **Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill**<br><sub>Siran Liu, Changxu Shao, Jie Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11674) · [PDF](https://arxiv.org/pdf/2612.11674) |
+| 2026-12-07 | **Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers**<br><sub>Aryan Das, Rini Smita Thakur, Vinod K. Kurmi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11251) · [PDF](https://arxiv.org/pdf/2612.11251) |
+| 2026-12-07 | **SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload**<br><sub>Jie Dai, Meng Hao, Weizhe Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11196) · [PDF](https://arxiv.org/pdf/2612.11196) |
+| 2026-12-07 | **StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration**<br><sub>Runguo Li, Zhixuan Liang, Xuhan Sheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10628) · [PDF](https://arxiv.org/pdf/2612.10628) |
+| 2026-12-06 | **GALA: Global Amortized Latent Attention for KV Cache Compression**<br><sub>Guang Yang, Fengchen Liu</sub> | [arXiv](https://arxiv.org/abs/2612.10105) · [PDF](https://arxiv.org/pdf/2612.10105) |
+| 2026-12-06 | **MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving**<br><sub>Weiqi Xu, Weiwei Chen, Xunhao Lai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.09588) · [PDF](https://arxiv.org/pdf/2612.09588) |
+| 2026-12-06 | **Making Self-Play Generalize for LLM Recursive Self-Improvement**<br><sub>Xiaoxian Duan</sub> | [arXiv](https://arxiv.org/abs/2612.09570) · [PDF](https://arxiv.org/pdf/2612.09570) |
+| 2026-12-06 | **BitAcc: An End-to-End High-Performance Processing-Near-Memory BitNet Decoding Accelerator**<br><sub>Zhihao Zhou, Shengzhe Lyu, Haocong Luo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.09494) · [PDF](https://arxiv.org/pdf/2612.09494) · [Code](https://github.com/Jihochau/bitacc_release) |
+| 2026-12-05 | **TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets**<br><sub>Hossein Entezari Zarch, Lingyi Liu, Binh Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.09221) · [PDF](https://arxiv.org/pdf/2612.09221) |
+| 2026-12-05 | **Not All Tokens Deserve Equal Resolution: Score-Adaptive Indexing for Sparse Attention in Long-Context LLMs**<br><sub>Yanlin Qi, Jingze Shi, Sijie Dong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.09048) · [PDF](https://arxiv.org/pdf/2612.09048) · [Code](https://github.com/amy-77/Scale) |
+| 2026-12-05 | **GlanceAttn: Glance-Compensated Sparse Attention for Fast and Accurate Video Diffusion**<br><sub>Enhuai Liu, Yunke Wang, Chuyang Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.08952) · [PDF](https://arxiv.org/pdf/2612.08952) |
+| 2026-12-05 | **QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction**<br><sub>Bao Nguyen, Hieu Trung Nguyen, Dimitris Tsaras et al.</sub> | [arXiv](https://arxiv.org/abs/2612.08713) · [PDF](https://arxiv.org/pdf/2612.08713) · [Code](https://github.com/nguyenngocbaocmt02/QUILL) |
+| 2026-12-05 | **FRESH: Keeping Residual Caches Fresh to Track Full Attention in Sparse Diffusion Transformers**<br><sub>Chengwu Long, Lichen Ma, Yu He et al.</sub> | [arXiv](https://arxiv.org/abs/2612.08694) · [PDF](https://arxiv.org/pdf/2612.08694) |
+| 2026-12-05 | **Universal Neuralese: Cross-Family KV-Cache Communication for Multi-Agent LLM Swarms**<br><sub>Ayan Bandyopadhyay</sub> | [arXiv](https://arxiv.org/abs/2612.08683) · [PDF](https://arxiv.org/pdf/2612.08683) |
 | 2026-12-04 | **Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving**<br><sub>Runguo Li, Dezhen Lu, Lingxiang Gao</sub> | [arXiv](https://arxiv.org/abs/2612.07603) · [PDF](https://arxiv.org/pdf/2612.07603) |
 | 2026-12-04 | **PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents**<br><sub>Haoxiang Lei, Weikai Xu, Yuhang Zhan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.07418) · [PDF](https://arxiv.org/pdf/2612.07418) |
 | 2026-12-04 | **RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference**<br><sub>Haoran Wang, Jie Ren, Nazek El-Atab</sub> | [arXiv](https://arxiv.org/abs/2612.07388) · [PDF](https://arxiv.org/pdf/2612.07388) |
@@ -37,6 +51,7 @@
 | 2026-12-01 | **CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling**<br><sub>Yanting Chen, Shijie Yu, Leyi Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01288) · [PDF](https://arxiv.org/pdf/2612.01288) |
 | 2026-12-01 | **Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs**<br><sub>Janis Zenkner, Christian Bartelt, Markus Herre et al.</sub> | [arXiv](https://arxiv.org/abs/2612.01168) · [PDF](https://arxiv.org/pdf/2612.01168) |
 | 2026-12-01 | **Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt**<br><sub>Hriday Ampavatina, Magdalini Eirinaki</sub> | [arXiv](https://arxiv.org/abs/2612.00909) · [PDF](https://arxiv.org/pdf/2612.00909) · [Code](https://github.com/hriday1231/agent-kv-eviction) |
+| 2026-12-01 | **Locating Visual Information in Hybrid Linear-Attention Vision-Language Models: Training-Free Interventions on the KV Cache, Recurrent State and Convolution Cache**<br><sub>Minseok Shin</sub> | [arXiv](https://arxiv.org/abs/2612.08134) · [PDF](https://arxiv.org/pdf/2612.08134) |
 | 2026-11-30 | **Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference**<br><sub>Riccardo Zaccone, Avi Trost, Martín Bravo et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41819) · [PDF](https://arxiv.org/pdf/2611.41819) |
 | 2026-11-30 | **From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs**<br><sub>Jiaqi Li, Guangming Wang, Shuntian Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41777) · [PDF](https://arxiv.org/pdf/2611.41777) · [Code](https://github.com/JiaqiLi404/TEC) |
 | 2026-11-30 | **ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression**<br><sub>Daehyeon Choi, Sangwoo Youn, Chanho Park et al.</sub> | [arXiv](https://arxiv.org/abs/2611.41446) · [PDF](https://arxiv.org/pdf/2611.41446) |
