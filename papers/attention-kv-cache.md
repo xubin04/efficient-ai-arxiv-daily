@@ -4,10 +4,18 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-410 papers · newest submission first
+418 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-08 | **TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale**<br><sub>Dongha Yoon, Junesoo Kang, Younghoon Min et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13607) · [PDF](https://arxiv.org/pdf/2612.13607) |
+| 2026-12-08 | **Improving Hybrid Attention for Efficient Autoregressive Video Generation**<br><sub>Liuzhou Zhang, Disen Lan, Harold Haodong Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13428) · [PDF](https://arxiv.org/pdf/2612.13428) |
+| 2026-12-08 | **Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3**<br><sub>Zhonghao Dai, Yunfeng Wu, Songhua Liu</sub> | [arXiv](https://arxiv.org/abs/2612.13358) · [PDF](https://arxiv.org/pdf/2612.13358) |
+| 2026-12-08 | **A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs**<br><sub>Guowei Zhu</sub> | [arXiv](https://arxiv.org/abs/2612.12722) · [PDF](https://arxiv.org/pdf/2612.12722) |
+| 2026-12-08 | **Recoverable Context Compression for Long-Horizon LLM Agents**<br><sub>Sungyeon Kim, Kevin Cheang, Murali Krishna Ramanathan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12493) · [PDF](https://arxiv.org/pdf/2612.12493) |
+| 2026-12-08 | **StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation**<br><sub>Qirui Chen, Lunjie Zhu, Yumeng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12344) · [PDF](https://arxiv.org/pdf/2612.12344) |
+| 2026-12-07 | **Rearchitecting the KV Cache for On-CPU LLM Serving**<br><sub>Gyuyeong Kim, Soobin Cho</sub> | [arXiv](https://arxiv.org/abs/2612.12029) · [PDF](https://arxiv.org/pdf/2612.12029) · [Code](https://github.com/GyuyeongKim/TileKV-public) |
+| 2026-12-07 | **LAMP: Efficient Online Video Understanding via Read-While-Write KV Cache**<br><sub>Rui Yang, Wentao Zheng, Yiran Qiao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12010) · [PDF](https://arxiv.org/pdf/2612.12010) |
 | 2026-12-07 | **Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill**<br><sub>Siran Liu, Changxu Shao, Jie Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11674) · [PDF](https://arxiv.org/pdf/2612.11674) |
 | 2026-12-07 | **Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers**<br><sub>Aryan Das, Rini Smita Thakur, Vinod K. Kurmi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11251) · [PDF](https://arxiv.org/pdf/2612.11251) |
 | 2026-12-07 | **SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload**<br><sub>Jie Dai, Meng Hao, Weizhe Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11196) · [PDF](https://arxiv.org/pdf/2612.11196) |

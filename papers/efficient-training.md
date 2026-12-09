@@ -4,10 +4,19 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-259 papers · newest submission first
+268 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-08 | **WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization**<br><sub>Ravi Kiran Chikkala, Jemsungba Walling, Lennart Keller et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13565) · [PDF](https://arxiv.org/pdf/2612.13565) · [Code](https://github.com/formallinguist/Icon_2026) |
+| 2026-12-08 | **Scaling Looped Language Models: Regularization and Efficiency in Depth**<br><sub>Boyi Zeng, Jianyu Wei, Bo Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13385) · [PDF](https://arxiv.org/pdf/2612.13385) |
+| 2026-12-08 | **Adaptive SLM-Based Guardrails via Hybrid Loss LoRA Fine-tuning for Adversarial Robustness**<br><sub>Tran Sinh Phuong Pham</sub> | [arXiv](https://arxiv.org/abs/2612.12682) · [PDF](https://arxiv.org/pdf/2612.12682) |
+| 2026-12-08 | **WaDi: Weight Direction-aware Distillation for Few-step Visual Generation**<br><sub>Lei Wang, Dong Xiang, Senmao Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12549) · [PDF](https://arxiv.org/pdf/2612.12549) · [Code](https://github.com/gudaochangsheng/WaDi) |
+| 2026-12-08 | **Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution**<br><sub>Rahul Chandelkar</sub> | [arXiv](https://arxiv.org/abs/2612.12500) · [PDF](https://arxiv.org/pdf/2612.12500) · [Code](https://github.com/HACKE-RC/rosetta) |
+| 2026-12-08 | **Variance-Restored Associative Right-Whitening for Continual Low-Rank Adaptation of Large Language Models**<br><sub>YongShun Wang, Yong Ma</sub> | [arXiv](https://arxiv.org/abs/2612.12461) · [PDF](https://arxiv.org/pdf/2612.12461) · [Code](https://github.com/legend91019/VR_WhitenLoRA) |
+| 2026-12-08 | **RiboLoop: A parameter-efficient and interpretable RNA foundation Model**<br><sub>Jiahao Zhang, Shiyu Jiang, Xinyue Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12434) · [PDF](https://arxiv.org/pdf/2612.12434) |
+| 2026-12-08 | **ARMem: Autoregressive Latent Memory for Streaming Video Generation**<br><sub>Ruoyu Wang, Qingdong He, Xu Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12341) · [PDF](https://arxiv.org/pdf/2612.12341) · [Code](https://github.com/wangruoyu02/ARMem) |
+| 2026-12-07 | **DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs**<br><sub>Hannah Sansford, Peter A. Devine, Nick Ryan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12067) · [PDF](https://arxiv.org/pdf/2612.12067) |
 | 2026-12-07 | **Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers**<br><sub>Aryan Das, Rini Smita Thakur, Vinod K. Kurmi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11251) · [PDF](https://arxiv.org/pdf/2612.11251) |
 | 2026-12-07 | **LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction**<br><sub>Xiaofeng Mao, Peijia Lin, Shaohao Rui et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11071) · [PDF](https://arxiv.org/pdf/2612.11071) |
 | 2026-12-07 | **Quantum Spectral Adapter: Parameter-Efficient Fine-Tuning of Large Language Models via Spectral-Block Parameterized Quantum Circuits**<br><sub>Zhaoqun Sun, Ningyi Xie, Jinshan Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10917) · [PDF](https://arxiv.org/pdf/2612.10917) |

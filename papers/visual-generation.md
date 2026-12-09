@@ -4,10 +4,19 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-385 papers · newest submission first
+394 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-08 | **Improving Hybrid Attention for Efficient Autoregressive Video Generation**<br><sub>Liuzhou Zhang, Disen Lan, Harold Haodong Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13428) · [PDF](https://arxiv.org/pdf/2612.13428) |
+| 2026-12-08 | **Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3**<br><sub>Zhonghao Dai, Yunfeng Wu, Songhua Liu</sub> | [arXiv](https://arxiv.org/abs/2612.13358) · [PDF](https://arxiv.org/pdf/2612.13358) |
+| 2026-12-08 | **Unifying Trajectory and Distribution Supervision for Efficient Two-Step Diffusion Generation**<br><sub>Zhijun Song, Yinbo Liu, Peng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12794) · [PDF](https://arxiv.org/pdf/2612.12794) · [Code](https://github.com/PixCtrol/StepBridge) |
+| 2026-12-08 | **WaDi: Weight Direction-aware Distillation for Few-step Visual Generation**<br><sub>Lei Wang, Dong Xiang, Senmao Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12549) · [PDF](https://arxiv.org/pdf/2612.12549) · [Code](https://github.com/gudaochangsheng/WaDi) |
+| 2026-12-08 | **StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation**<br><sub>Qirui Chen, Lunjie Zhu, Yumeng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12344) · [PDF](https://arxiv.org/pdf/2612.12344) |
+| 2026-12-08 | **ARMem: Autoregressive Latent Memory for Streaming Video Generation**<br><sub>Ruoyu Wang, Qingdong He, Xu Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12341) · [PDF](https://arxiv.org/pdf/2612.12341) · [Code](https://github.com/wangruoyu02/ARMem) |
+| 2026-12-08 | **DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer**<br><sub>Haoxiang Rao, Kailai Feng, Yuxiang Wei et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12225) · [PDF](https://arxiv.org/pdf/2612.12225) |
+| 2026-12-07 | **Plan2Stream: Real-Time Long Audio-Video Generation with Continuous Planning**<br><sub>Lin Zhao, Xinru Jiang, Zhengang Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12018) · [PDF](https://arxiv.org/pdf/2612.12018) |
+| 2026-12-07 | **EdenLive: Real-Time Generative Rendering from Any Visual Reference**<br><sub>Zehuan Huang, Tian-Xing Xu, Chunli Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11880) · [PDF](https://arxiv.org/pdf/2612.11880) |
 | 2026-12-07 | **Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation**<br><sub>Zixiang Zhao, Yanfei Gong, Hyojun Go et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11706) · [PDF](https://arxiv.org/pdf/2612.11706) |
 | 2026-12-07 | **Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps**<br><sub>Chih-Hao Lin, Jin Huang, Haoxiang Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11698) · [PDF](https://arxiv.org/pdf/2612.11698) |
 | 2026-12-07 | **UniWAVE: Unifying World as Video for Embodied Intelligence**<br><sub>Yikun Miao, Hongrui Yin, Zhiming Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11656) · [PDF](https://arxiv.org/pdf/2612.11656) |

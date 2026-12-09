@@ -4,10 +4,17 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-429 papers · newest submission first
+436 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-08 | **TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale**<br><sub>Dongha Yoon, Junesoo Kang, Younghoon Min et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13607) · [PDF](https://arxiv.org/pdf/2612.13607) |
+| 2026-12-08 | **Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings**<br><sub>David Tarjan</sub> | [arXiv](https://arxiv.org/abs/2612.13575) · [PDF](https://arxiv.org/pdf/2612.13575) |
+| 2026-12-08 | **dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving**<br><sub>Mona Moghadampanah, Adib Rezaei Shahmirzadi, Farhana Amin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13541) · [PDF](https://arxiv.org/pdf/2612.13541) |
+| 2026-12-08 | **OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams**<br><sub>Jianxin Zhao, Mohammad Khoshkdahan, Jiawen Meng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13518) · [PDF](https://arxiv.org/pdf/2612.13518) |
+| 2026-12-08 | **Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving**<br><sub>Jeffrey T. H. Wong, Cheng Zhang, Wayne Luk et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12957) · [PDF](https://arxiv.org/pdf/2612.12957) |
+| 2026-12-07 | **Rearchitecting the KV Cache for On-CPU LLM Serving**<br><sub>Gyuyeong Kim, Soobin Cho</sub> | [arXiv](https://arxiv.org/abs/2612.12029) · [PDF](https://arxiv.org/pdf/2612.12029) · [Code](https://github.com/GyuyeongKim/TileKV-public) |
+| 2026-12-07 | **FlashMEM: Bridging Agent Memory and Efficient LLM Inference**<br><sub>Huanming Shen, Mengyao Xu, Jiahao Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11982) · [PDF](https://arxiv.org/pdf/2612.11982) · [Code](https://github.com/kvcache-ai/FlashMEM) |
 | 2026-12-07 | **Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill**<br><sub>Siran Liu, Changxu Shao, Jie Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11674) · [PDF](https://arxiv.org/pdf/2612.11674) |
 | 2026-12-07 | **Estimating the Energy of LLM Inference Services on Unmeasured GPUs**<br><sub>Mauricio Fadel Argerich, Jonathan Fürst, Marta Patiño-Martínez</sub> | [arXiv](https://arxiv.org/abs/2612.11374) · [PDF](https://arxiv.org/pdf/2612.11374) |
 | 2026-12-07 | **SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload**<br><sub>Jie Dai, Meng Hao, Weizhe Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11196) · [PDF](https://arxiv.org/pdf/2612.11196) |

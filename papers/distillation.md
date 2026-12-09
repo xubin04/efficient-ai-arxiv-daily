@@ -4,10 +4,22 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-746 papers · newest submission first
+758 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-08 | **Recovery, Transfer and Forgetting with On-Policy Distillation**<br><sub>Ashutosh Adhikari, Florian Strub, Tom Hosking</sub> | [arXiv](https://arxiv.org/abs/2612.13544) · [PDF](https://arxiv.org/pdf/2612.13544) |
+| 2026-12-08 | **Improving Hybrid Attention for Efficient Autoregressive Video Generation**<br><sub>Liuzhou Zhang, Disen Lan, Harold Haodong Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13428) · [PDF](https://arxiv.org/pdf/2612.13428) |
+| 2026-12-08 | **SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking**<br><sub>Yichen Sun, Qirui Liu, Yan Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12969) · [PDF](https://arxiv.org/pdf/2612.12969) |
+| 2026-12-08 | **Unifying Trajectory and Distribution Supervision for Efficient Two-Step Diffusion Generation**<br><sub>Zhijun Song, Yinbo Liu, Peng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12794) · [PDF](https://arxiv.org/pdf/2612.12794) · [Code](https://github.com/PixCtrol/StepBridge) |
+| 2026-12-08 | **Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams**<br><sub>Dingcheng Zhen, Qian Qiao, Bo Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12697) · [PDF](https://arxiv.org/pdf/2612.12697) |
+| 2026-12-08 | **RADI: Reasoning Anchor Guided Implicit Chain-of-Thought Distillation for Conversational Stance Detection**<br><sub>Kunjie Qian, Hui Ma, Xiaodong Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12649) · [PDF](https://arxiv.org/pdf/2612.12649) · [Code](https://github.com/HFUT-ACCLab/RADI-CSD) |
+| 2026-12-08 | **WaDi: Weight Direction-aware Distillation for Few-step Visual Generation**<br><sub>Lei Wang, Dong Xiang, Senmao Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12549) · [PDF](https://arxiv.org/pdf/2612.12549) · [Code](https://github.com/gudaochangsheng/WaDi) |
+| 2026-12-08 | **Reconstruct and Verify: One-Step Diffusion for High-Fidelity Makeup Transfer**<br><sub>Bo Wei, Xianhui Lin, Yi Dong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12476) · [PDF](https://arxiv.org/pdf/2612.12476) |
+| 2026-12-08 | **LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models**<br><sub>Yucheng Zhang, Yuhang Zhou, Bo Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12385) · [PDF](https://arxiv.org/pdf/2612.12385) |
+| 2026-12-08 | **DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer**<br><sub>Haoxiang Rao, Kailai Feng, Yuxiang Wei et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12225) · [PDF](https://arxiv.org/pdf/2612.12225) |
+| 2026-12-07 | **BasisFlow: Accelerating Flow Matching Model via Global Temporal-Basis Distillation**<br><sub>Yunxiang Liu, Shuai Fu, Zicheng Duan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12152) · [PDF](https://arxiv.org/pdf/2612.12152) · [Code](https://github.com/iClaude1998/Basis-Flow) |
+| 2026-12-07 | **EdenLive: Real-Time Generative Rendering from Any Visual Reference**<br><sub>Zehuan Huang, Tian-Xing Xu, Chunli Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11880) · [PDF](https://arxiv.org/pdf/2612.11880) |
 | 2026-12-07 | **Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps**<br><sub>Chih-Hao Lin, Jin Huang, Haoxiang Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11698) · [PDF](https://arxiv.org/pdf/2612.11698) |
 | 2026-12-07 | **SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics**<br><sub>Olivier Gandouet, Paul Kelendji, Armelle Jezequel et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11667) · [PDF](https://arxiv.org/pdf/2612.11667) |
 | 2026-12-07 | **Inference-Time Self-Aligned Drift for Few-Step Flow Matching**<br><sub>Shigui Li, Jian Xu, Wei Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11580) · [PDF](https://arxiv.org/pdf/2612.11580) |
