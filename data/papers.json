@@ -1,55 +1,1279 @@
 {
   "schema_version": 1,
-  "last_success_utc": "2026-12-09T12:51:23.413323+00:00",
-  "last_scan_date": "2026-12-09",
+  "last_success_utc": "2026-12-10T15:25:25.399713+00:00",
+  "last_scan_date": "2026-12-10",
   "last_scan_stats": [
     {
       "topic": "quantization",
-      "api_results": 51,
-      "accepted": 28
+      "api_results": 40,
+      "accepted": 23
     },
     {
       "topic": "pruning",
-      "api_results": 82,
-      "accepted": 49
+      "api_results": 78,
+      "accepted": 47
     },
     {
       "topic": "distillation",
-      "api_results": 195,
-      "accepted": 77
+      "api_results": 179,
+      "accepted": 75
     },
     {
       "topic": "efficient-training",
-      "api_results": 89,
-      "accepted": 35
+      "api_results": 80,
+      "accepted": 30
     },
     {
       "topic": "attention-kv-cache",
-      "api_results": 76,
-      "accepted": 48
+      "api_results": 81,
+      "accepted": 49
     },
     {
       "topic": "decoding-reasoning",
       "api_results": 36,
-      "accepted": 19
+      "accepted": 20
     },
     {
       "topic": "llm-systems",
       "api_results": 141,
-      "accepted": 43
+      "accepted": 48
     },
     {
       "topic": "diffusion-acceleration",
-      "api_results": 61,
-      "accepted": 31
+      "api_results": 52,
+      "accepted": 26
     },
     {
       "topic": "visual-generation",
-      "api_results": 128,
-      "accepted": 68
+      "api_results": 120,
+      "accepted": 64
     }
   ],
   "papers": [
+    {
+      "id": "2612.15470",
+      "versioned_id": "2612.15470v1",
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "authors": [
+        "Xvyuan Liu",
+        "Honglin Zhang",
+        "Zhiheng Zheng",
+        "Zhaolu Wang",
+        "Zhuohang Li",
+        "Jingbo Xu",
+        "Yuwei Du",
+        "Jianjie Fang",
+        "Xin Zhang",
+        "Rongze Tang",
+        "Wentao Jiang",
+        "Zinuo Zhang",
+        "Changxi Wen",
+        "Xinchang Zhang",
+        "Zekai Chen",
+        "Lihong Wang",
+        "Liangwei Qin",
+        "Yiping Ma",
+        "Shuohang Zhang",
+        "Haisheng Su",
+        "Fengli Xu",
+        "Chen Gao",
+        "Wei Wu",
+        "Yong Li"
+      ],
+      "published": "2026-12-09T18:51:44Z",
+      "updated": "2026-12-09T18:51:44Z",
+      "abstract": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn transcript length, and applying single-state text RL across branching physical trajectories. We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework. Inside a constant Markov state of live RGB views and verified physical receipts, Phycoder compiles scene understanding into executable 6-DoF motion chunks while preserving native <think>, optimized by SPARK through state-aligned credit assignment, balanced thought-action gradients, and frontier self-replay with zero demonstrations, zero 3D tools, and zero manual curricula. Trained from the Qwen3.8-27B base model across all 40 LIBERO tasks from Step 0, Phycoder surpasses PEAR at 75.0% versus 74.4% in 3.1k H100 GPU-hours, using over 10x less compute, 6.8x fewer interaction rounds, and zero context overflow. It further reaches 72.5% zero-shot on LIBERO-Plus, leading PEAR by 10.3 percentage points overall and doubling initial-state robustness to 80.0%.",
+      "arxiv_categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.15470",
+      "pdf_url": "https://arxiv.org/pdf/2612.15470",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "distillation"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.15467",
+      "versioned_id": "2612.15467v1",
+      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "authors": [
+        "Yongjun He",
+        "Boran Han",
+        "Annan Yu",
+        "Yu Huang",
+        "Xiyuan Zhang",
+        "Bernie Wang",
+        "Shuai Zhang"
+      ],
+      "published": "2026-12-09T18:50:22Z",
+      "updated": "2026-12-09T18:50:22Z",
+      "abstract": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range of accuracy-latency trade-offs, creating an opportunity to accommodate requests with diverse compute budgets. Exploiting this flexibility requires improving both model quality at target recurrence depths and system efficiency when serving requests with heterogeneous compute budgets. This paper presents MixLoop, a system for mixed-depth serving of looped language models (LoopLMs) that efficiently serves requests with heterogeneous, user-specified compute budgets. At its core is a depth-specific low-rank adaptation scheme, which independently trains adapters for each target total recurrence depth on a shared recurrent backbone. We co-design a serving system around this adaptation scheme, adopting loop-level scheduling and a new depth-aware memory-management design. Our theoretical analysis establishes sufficient conditions for depth-specific adaptation to reduce cross-entropy at a fixed depth, accounting for approximation, optimization, and generalization errors. Our evaluation shows that MixLoop achieves up to 2.36x the throughput of prior approaches built on state-of-the-art serving systems, with lower latency when serving requests with heterogeneous compute budgets.",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "url": "https://arxiv.org/abs/2612.15467",
+      "pdf_url": "https://arxiv.org/pdf/2612.15467",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.15379",
+      "versioned_id": "2612.15379v1",
+      "title": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+      "authors": [
+        "Swastik Bhattacharya",
+        "Dipali Jain",
+        "Amisha Srivastava",
+        "Shamik Kundu",
+        "Sanjay Das",
+        "Samit Shahnawaz Miftah",
+        "Arnab Raha",
+        "Kanad Basu"
+      ],
+      "published": "2026-12-09T17:52:40Z",
+      "updated": "2026-12-09T17:52:40Z",
+      "abstract": "The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, energy consumption, and reliability. Low-precision quantization, particularly 4-bit floating-point (FP4) formats, has emerged as an effective approach for reducing memory and computational costs while maintaining high model accuracy. However, the fault resilience of FP4-quantized LLMs remains largely unexplored. Existing mitigation techniques, such as Error-Correcting Codes (ECCs), incur substantial storage and energy overheads that diminish the benefits of FP4 quantization. In this work, we perform systematic bit-flip fault injection experiments on models quantized using different FP4 quantization schemes to characterize their fault sensitivity. Guided by these findings, we propose FR-FP4, a fault-tolerant FP4 quantization format that balances model accuracy, numerical fidelity, and fault resilience. Our results demonstrate that FR-FP4 effectively mitigates the impact of hardware faults without compromising the efficiency gains of low-precision quantization. Under faults affecting 3% of scale values, models quantized using FR-FP4 achieve up to a $1.39\\times$ lower $R_{ppl}$ than models quantized using FP4 with only E4M3 scales on LLaMA-3.1-8B. When faults affect 3% of the weights, FR-FP4 achieves a $3.96\\times$ lower $R_{ppl}$ than NVFP4 on LLaMA-3.1-8B.",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.AR"
+      ],
+      "url": "https://arxiv.org/abs/2612.15379",
+      "pdf_url": "https://arxiv.org/pdf/2612.15379",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "quantization"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.15336",
+      "versioned_id": "2612.15336v1",
+      "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+      "authors": [
+        "Hanyun Cui",
+        "Fansen Meng",
+        "Yuan Meng",
+        "Yufeng Yao",
+        "Kangye Ji",
+        "Zhi Wang"
+      ],
+      "published": "2026-12-09T17:23:17Z",
+      "updated": "2026-12-09T17:23:17Z",
+      "abstract": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward stream across heterogeneous modules, leaving the optimization potential of calibration data largely unexplored. In this work, we present the first systematic study of this overlooked design space and explore two fundamental questions: what calibration data should be used, and how should it be used across heterogeneous VLM modules? Specifically, across five VLM backbones spanning frozen and multimodally adapted language models, representative pruning families, and four evaluation benchmarks, we establish three key findings. First, task matching is an unreliable calibration-source heuristic. Input-representation proximity to the evaluation data does not predict post-pruning activation fidelity. Second, joint and factorized calibration are not interchangeable. A shared multimodal stream favors visual-token fidelity at the expense of textual representations, and the preferred stream is governed by whether the language model underwent multimodal adaptation during training. Third, factorization exposes asymmetric source requirements across modules that source diversity alone cannot explain. The vision encoder remains broadly robust across natural-image sources and visual domain shifts, whereas the language model degrades with generic web text and benefits from text that preserves visually grounded linguistic structure. Overall, our study reframes calibration from a fixed procedural step into a practical optimization dimension for VLM pruning, revealing cross-modal heterogeneity as a key to unlocking the performance potential of model compression.",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.15336",
+      "pdf_url": "https://arxiv.org/pdf/2612.15336",
+      "code_urls": [
+        "https://github.com/ZzzzzzHhhhhhh/Rethinking-VLM-Calibration"
+      ],
+      "comment": "Accepted to AAAI 2027. 17 pages (including appendix). Code: https://github.com/ZzzzzzHhhhhhh/Rethinking-VLM-Calibration",
+      "journal_ref": "",
+      "topics": [
+        "pruning"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.15211",
+      "versioned_id": "2612.15211v1",
+      "title": "Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training",
+      "authors": [
+        "Zhuoru Ma",
+        "Jiahao Zhang",
+        "Chuijing Zeng",
+        "Jinyuan Li",
+        "Xiaoling Zhou",
+        "Yiqiao Liao",
+        "Chengru Song"
+      ],
+      "published": "2026-12-09T16:01:47Z",
+      "updated": "2026-12-09T16:01:47Z",
+      "abstract": "Variable-length multimodal Diffusion Transformer (DiT) training has no single notion of \"sample size.\" Joint sequence lengths in one step span over an order of magnitude across resolutions, frame counts, and modality mixes. Quadratic FlashAttention, subset-routed Mixture-of-Experts (MoE) compute, per-tier piecewise activation memory, and the Ulysses-to-Ring shift in 2D Unified Sequence Parallelism (USP) form a three-way trade-off among equal rank time, bounded memory, and lean communication that cannot be attained simultaneously, tightened by Expert Parallelism (EP) coupling across buckets at every MoE barrier. This study proposes Dynamic-USP, a deterministic three-stage scheduler running in dataloader prefetch on every rank with zero decision broadcasts and zero kernel changes. Its white-box cost engine is calibrated during training to predict layout step time and memory across quadratic attention, chunked SonicMoE saturation, exposed Ulysses/Ring communication under GPU clock skew, EP group synchronization, and piecewise-linear active memory. Stage 1 fixes aligned 2D USP bucket widths; Stage 2 optimizes intra-topology packing under Ring-overlap and memory swap-repair guards; Stage 3 co-optimizes EP group critical path and in-group wait. Calibrated in training, Dynamic-USP closes diverse traces within +/-2.6% without refitting (peak memory r >= 0.9975), matches offline CP-SAT bucket widths on 96.0% of evaluated steps, and recovers 89.9% of memory violations (vs. 0% for cross-node merging). Across Load 1x-8x, one untuned configuration matches or outperforms tested static USP baselines (up to 2.64% over the best static degree, saving 37% step time vs. SP8 at Load 1x, and avoiding +37.4% thrashing and OOM at Load 8x). Under EP, Stage 3 cuts inter-group skew by 43% (-1.58% pooled step time, up to -1.84%) and in-group wait by 28% in replay.",
+      "arxiv_categories": [
+        "cs.DC"
+      ],
+      "url": "https://arxiv.org/abs/2612.15211",
+      "pdf_url": "https://arxiv.org/pdf/2612.15211",
+      "code_urls": [],
+      "comment": "41 pages, 21 figures, 19 tables",
+      "journal_ref": "",
+      "topics": [
+        "distillation",
+        "attention-kv-cache",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.15197",
+      "versioned_id": "2612.15197v1",
+      "title": "UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving",
+      "authors": [
+        "Jiazhi Mi",
+        "Zicong Hong",
+        "Jian Lin",
+        "Ye Yang",
+        "Jiawei You",
+        "Haodong Wang",
+        "Yi Xiong",
+        "Qianli Liu",
+        "Yangjia Hu",
+        "Bochao Wang",
+        "Song Guo"
+      ],
+      "published": "2026-12-09T15:54:29Z",
+      "updated": "2026-12-09T15:54:29Z",
+      "abstract": "Conventional prefill-decode disaggregation separates phase computation but confines all key-value (KV) caches to decode-side high-bandwidth memory (HBM). Native sparse attention makes this capacity limit the main bottleneck: although it reduces per-step KV reads, the complete KV history must stay resident for future selections, saturating decode HBM well before compute. Existing approaches trade latency for capacity: data-parallel attention avoids tensor-parallel KV replication at the cost of higher compute and communication overheads, while host-memory offloading places slow PCIe transfers on the decode critical path. We observe that prefill and decode have complementary memory demands. Prefill GPUs use little HBM for active prompts and can offload prefix caches to host DRAM, leaving substantial HBM available to store decode KV for low-latency access over intra-node NVLink. Based on this observation, we present UnifiedKV, a cross-phase KV management system that decouples KV storage from decode parallelism. By co-locating paired prefill and decode GPUs within the same NVLink domain, UnifiedKV retains hot sparse KV pages on decode GPUs and pools cold pages in prefill HBM while keeping phase computation disaggregated. It introduces per-layer KV block management to decouple block allocation and reclamation across layers, capacity-aware scheduling to coordinate persistent decode KV with bursty prefill demand, and dual-granularity caching with an overlapped NVLink Switch retrieval kernel that hides remote fetches behind local attention. Across three frontier sparse-attention MoE models under long-context agentic workloads, UnifiedKV improves SLO-constrained goodput by $1.49\\times$-$1.77\\times$ over pure-HBM vLLM and $1.51\\times$-$1.70\\times$ over host-offloading HiSparse. Under stricter latency SLOs, UnifiedKV outperforms HiSparse by up to $5.30\\times$.",
+      "arxiv_categories": [
+        "cs.DC"
+      ],
+      "url": "https://arxiv.org/abs/2612.15197",
+      "pdf_url": "https://arxiv.org/pdf/2612.15197",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "attention-kv-cache",
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.15109",
+      "versioned_id": "2612.15109v1",
+      "title": "Poppins: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compressio",
+      "authors": [
+        "Tiancheng Hu",
+        "Zijing Xu",
+        "Yilong Luo",
+        "Jin Qin",
+        "Shijiao Yu",
+        "Junhao Hu",
+        "Yuzheng Wang",
+        "Xiangyun Deng",
+        "Yang Liu",
+        "Zhongzhe Hu",
+        "Tao Xie"
+      ],
+      "published": "2026-12-09T15:04:18Z",
+      "updated": "2026-12-09T15:04:18Z",
+      "abstract": "Serverless LLM serving has become a popular, cost-efficient cloud paradigm in recent years. However, growing model sizes make cold starts increasingly slow due to a prolonged weight-loading phase capped by physical I/O bandwidths. We observe that LLM weights achieve substantial size reduction under modern lossless compression, while high-throughput GPU decompression turns fewer transferred bytes directly into faster weight loading. Based on this insight, we present Poppins, the first serverless LLM serving system built around lossless compression. To adapt lossless compression to multiple loading tiers, Poppins introduces a page-aligned split-plane checkpoint format and multi-tier loading pipeline that keep checkpoints compressed across storage, host memory, and RDMA paths and reconstruct native weights in HBM, accelerating cold starts by 1.59x on average over serverless baselines (up to 42.7x over vLLM). At the cluster scale, Poppins further co-designs a fast model switcher for rapid model switching with a comprehensive model loading scheduler that selects the optimal target GPUs and loading path for instance deployment. Under production traces, Poppins improves SLO attainment by up to 5.05x and cluster throughput by up to 3.79x over state-of-the-art serverless LLM systems.",
+      "arxiv_categories": [
+        "cs.DC"
+      ],
+      "url": "https://arxiv.org/abs/2612.15109",
+      "pdf_url": "https://arxiv.org/pdf/2612.15109",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.15018",
+      "versioned_id": "2612.15018v1",
+      "title": "Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design",
+      "authors": [
+        "Yizhen Luo",
+        "Jiashuo Wang",
+        "Suyuan Zhao",
+        "Zaiqing Nie"
+      ],
+      "published": "2026-12-09T14:03:10Z",
+      "updated": "2026-12-09T14:03:10Z",
+      "abstract": "Denoising generative models have been proven effective in structure-based drug design (SBDD), yet aligning them with molecular properties via gradient guidance or direct preference optimization often suffers from biased value estimation, inefficient data utilization, and off-policy issues. In this paper, we introduce RL4SBDD, a reinforcement learning framework that provides theoretical unification of existing alignment methods and formalization of their limitations. To address these limitations, we propose RL4SBDD-M, comprising (1) a reward-conditioned policy to avoid value estimations and fully leverage training data, (2) iterative self-distillation to mitigate the off-policy problem, and (3) a sampling strategy with mixed guidance and noise reduction to improve generation quality and efficiency. Optimizing for both binding affinity and synthesizability, RL4SBDD-M achieves a state-of-the-art success rate of 58.1\\% on the CrossDocked2020 benchmark. With oracle-guided evaluation, this rises to 93.0\\% within 50 generations, demonstrating promising potential for real-world therapeutic discovery. Code is available at https://github.com/PharMolix/RL4SBDD.",
+      "arxiv_categories": [
+        "cs.LG",
+        "q-bio.BM"
+      ],
+      "url": "https://arxiv.org/abs/2612.15018",
+      "pdf_url": "https://arxiv.org/pdf/2612.15018",
+      "code_urls": [
+        "https://github.com/PharMolix/RL4SBDD"
+      ],
+      "comment": "31 pages, 16 figures",
+      "journal_ref": "",
+      "topics": [
+        "distillation"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.15005",
+      "versioned_id": "2612.15005v1",
+      "title": "LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models",
+      "authors": [
+        "Zhaoxu Ding",
+        "Yuan Hua",
+        "Zhijie Jian",
+        "Ziyi Cheng",
+        "Jilin Zhang",
+        "Hong Chen"
+      ],
+      "published": "2026-12-09T13:55:25Z",
+      "updated": "2026-12-09T13:55:25Z",
+      "abstract": "Looped language models increase their effective computational depth by repeatedly applying a shared Transformer block. Increasing recurrent depth requires multiple passes through the same linear projections for each token, which increases decoding latency. By selecting a subset of input channels for each projection, activation sparsity offers a promising way to improve inference efficiency in looped language models. However, existing training-free methods select channels independently at each step and do not fully exploit the projection weights shared across adjacent steps. To address this limitation, we propose LoopDAS, a training-free, delta-guided activation sparsity method for looped language models. LoopDAS achieves cross-step reuse through two mechanisms: Delta-Guided Cross-Loop Updates (DCU) and Cross-Loop Difference Calibration and Rotation (CDCR). DCU selects channels to update based on the difference between the current projection input and the cached effective input, which enables efficient sparse computation. CDCR fits orthogonal rotations using cross-step activation differences from dense calibration trajectories and projection weight statistics. This allows the same number of channel updates to approximate the full projection increment more accurately. On Ouro-1.4B, Ouro-2.6B, and Huginn, LoopDAS achieves lower perplexity than existing sparse baselines on both WikiText-2 and C4 at 40%, 50%, and 60% activation sparsity. At 60% sparsity, Huginn achieves 62.77% average accuracy across eight zero-shot tasks, close to the dense model's 62.80% and 1.32 percentage points above the strongest sparse baseline. On an NVIDIA A100 GPU, custom kernels deliver 1.228x to 1.457x decoding speedups over dense execution on Huginn.",
+      "arxiv_categories": [
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.15005",
+      "pdf_url": "https://arxiv.org/pdf/2612.15005",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "pruning",
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14972",
+      "versioned_id": "2612.14972v1",
+      "title": "CoPE: Correcting Propagated and Coupled Compression Errors for Post-Training LLM Pruning",
+      "authors": [
+        "Heming Lu",
+        "Chao Zhang",
+        "Hang Zou",
+        "Li Wang",
+        "Samson Lasaulce",
+        "Lingyan Zhang",
+        "Kehua Guo",
+        "Merouane Abdelkader Debbah"
+      ],
+      "published": "2026-12-09T13:31:20Z",
+      "updated": "2026-12-09T13:31:20Z",
+      "abstract": "Post-training pruning reduces the inference cost of large language models without retraining. Most existing methods prune each linear layer in isolation,overlooking errors propagated from previously pruned layers and errors introduced when projections involved in the same attention operation are pruned independently.We present CoPE, which formulates post-training pruning as a sequence of dependent sparse projections. Each projection is defined by a corrected target and two curvature matrices constructed from the model pruned so far, allowing propagated and coupled errors to be expressed within the same sparse reconstruction objective. For propagated errors, CoPE estimates the inherited output residual from paired dense and progressively pruned streams and uses it to shift the projection target before mask selection. For coupled errors, CoPE first prunes one projection. It then uses the pruned projection to set the target and curvature for pruning its partner against the dense output of the complete attention operation.Across OPT and LLaMA models, integrating CoPE into Wanda, SparseGPT, and OBR improves performance under both unstructured and semi-structured sparsity, reducing perplexity by up to 46% while retaining practical post-training efficiency. These results extend layer-wise pruning beyond isolated weight reconstruction by correcting errors across sequential pruning steps and interdependent attention operations.",
+      "arxiv_categories": [
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.14972",
+      "pdf_url": "https://arxiv.org/pdf/2612.14972",
+      "code_urls": [],
+      "comment": "17 pages",
+      "journal_ref": "",
+      "topics": [
+        "pruning",
+        "efficient-training"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14925",
+      "versioned_id": "2612.14925v1",
+      "title": "DIFFSCHED: Closed-Loop Semantic Computation Scheduling for Efficient Compositional Text-to-Image Generation",
+      "authors": [
+        "Hongze Liu",
+        "Zhiyuan Zhang",
+        "Yan Wu",
+        "Mengru Wang",
+        "Jiong Lou",
+        "Chentao Wu",
+        "Jie Li"
+      ],
+      "published": "2026-12-09T13:00:38Z",
+      "updated": "2026-12-09T13:00:38Z",
+      "abstract": "Text-to-image diffusion models still struggle with prompts that combine multiple objects, attributes, counts, and relations. Regional control can improve compositional accuracy, but fixed schedules may waste computation on resolved requirements while providing insufficient intervention for difficult ones. We propose , a closed-loop scheduling framework that adapts regional computation and semantic review during generation. Before sampling, role-specialized agents decompose the prompt into objects, relations, spatial regions, and an initial generation plan. During sampling, a lightweight trigger tracks the magnitude and recent trend of disagreement between regional and global denoising predictions. At eligible checkpoints, a low trigger score stops the current regional interventions without invoking semantic review; otherwise, a Review Agent diagnoses unresolved requirements and the Scheduler updates the next intervention interval. The residual guides execution rather than certifying semantic correctness, while high-risk requirements retain mandatory checks. On GenEval~2 and T2I-CompBench++, achieves a better quality--computation trade-off than fixed scheduling heuristics, using approximately 42--56% fewer denoiser evaluations while improving compositional scores. These results show that selectively allocating regional computation and semantic feedback can improve compositional generation without uniformly increasing inference cost.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.14925",
+      "pdf_url": "https://arxiv.org/pdf/2612.14925",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14893",
+      "versioned_id": "2612.14893v1",
+      "title": "Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving",
+      "authors": [
+        "Tiancheng Zhang",
+        "Yunfeng Zhao",
+        "Cheng Zhang",
+        "Xiaofei Wang"
+      ],
+      "published": "2026-12-09T12:35:25Z",
+      "updated": "2026-12-09T12:35:25Z",
+      "abstract": "Distributed large language model (LLM) serving increasingly adopts prefill--decode (PD) disaggregation, where prefill and decode phases are provisioned on separate instances. However, efficient routing remains challenging: prefill routing must balance KV-cache reuse and load distribution, while decode routing must handle unpredictable generation demands under limited memory capacity. We present Prism, a unified routing framework for PD-disaggregated LLM serving that derives two complementary routing signals from a single lightweight prefill-only forward pass. The pass extracts semantic representations for prefill routing and predicts output lengths for decode scheduling. Prism introduces a semantic-aware prefill router that maintains compact instance representations to jointly optimize cache affinity and load balance. It further develops a length-aware decode router that leverages predicted generation demands for memory-aware request placement across heterogeneous decoder instances, mitigating decode congestion. We evaluate Prism with two LLMs, two workloads, and three routing baselines. Compared with prefix-aware baselines, Prism significantly reduces routing overhead while maintaining effective KV-cache reuse. Under high-load serving scenarios, Prism reduces E2E P99 latency by up to 95.7% compared with existing routing approaches.",
+      "arxiv_categories": [
+        "cs.DC"
+      ],
+      "url": "https://arxiv.org/abs/2612.14893",
+      "pdf_url": "https://arxiv.org/pdf/2612.14893",
+      "code_urls": [],
+      "comment": "11 pages, 11 figures",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14885",
+      "versioned_id": "2612.14885v1",
+      "title": "Ferry: Coordinated Expert Movement in Lossless Batched MoE Offloading",
+      "authors": [
+        "Lingtao Tang",
+        "Tiancheng Fei",
+        "Gaoqiang Ji",
+        "Di Wang",
+        "Yulong Zhao",
+        "Lufei Zhang",
+        "Shengyun Liu",
+        "Zuoning Chen"
+      ],
+      "published": "2026-12-09T12:26:03Z",
+      "updated": "2026-12-09T12:26:03Z",
+      "abstract": "Batching amortizes weight transfers when offloading dense LLMs, yet it can backfire for mixture-of-experts (MoE) models. Because requests in a batch can activate different experts, a larger batch may require more experts than the GPU cache can hold and more PCIe transfers than computation can hide. Addressing these bottlenecks in isolation falls short: better caching leaves fewer reliable prefetch candidates, while shorter transfers allow more prefetches to fit within the compute-transfer overlap window. We present Ferry, a lossless MoE offloading system that coordinates expert movement to minimize exposed transfer time. Built on an expert activation predictor and a shared GPU frame pool, Ferry integrates three components: (1) a lookahead cache that combines decayed access history with next-step forecasts to retain experts with high near-term demand; (2) a window-aware prefetcher that measures the overlap window online and adjusts prefetch depth to maximize expected latency savings; and (3) an expert transport pipeline that overlaps transfers of losslessly compressed weights with GPU decompression. Across Switch-large-128, Qwen3-30B-A3B, and Mixtral-8x7B on RTX 4090D and A40 at batch sizes 1-32, Ferry achieves 1.18-2.95x the decode throughput of the fastest baseline among vLLM, llama.cpp, DeepSpeed, MoE-Infinity, and Diff-MoE, and reduces time to first token by 34.0% on average relative to the lowest-latency baseline.",
+      "arxiv_categories": [
+        "cs.DC",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.14885",
+      "pdf_url": "https://arxiv.org/pdf/2612.14885",
+      "code_urls": [],
+      "comment": "19 pages, 18 figures, 8 tables",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14823",
+      "versioned_id": "2612.14823v1",
+      "title": "Pylon: Exploiting Video Codec Structure for Efficient Agentic Video Analytics",
+      "authors": [
+        "Wenyan Chen",
+        "Yulin Zou",
+        "Francisco Romero",
+        "Dmitrii Ustiugov"
+      ],
+      "published": "2026-12-09T11:44:00Z",
+      "updated": "2026-12-09T11:44:00Z",
+      "abstract": "Agentic video analytics systems answer queries over long videos via iterative evidence retrieval and vision-language model (VLM) inference. Serving concurrent queries over shared video corpora incurs substantial compute and GPU memory costs for visual encoding and LLM prefilling. Yet our characterization reveals that much of this work is redundant: even distinct queries frequently converge on overlapping video intervals across timescales from seconds to minutes. However, existing evidence organization can yield different visual inputs even for overlapping events, limiting computation sharing, while caching intermediate states competes with active queries for GPU memory. Our key insight is that video codecs already expose frame organization and prediction dependencies to guide execution: keyframes (anchors) delimit query-independent frame ranges, while motion vectors and residuals (deltas) encode how dependent frames derive from their references. We present Pylon, an agentic video analytics system that extends the codec anchor-delta abstraction for visual computation sharing and on-demand state recovery. Pylon builds semantic events over keyframe-aligned execution units, preserving activity-level context while aligning semantic retrieval with physical execution. Through this mapping, Pylon identifies shared units across concurrent queries and encodes them once while keeping independent LLM contexts. Under limited GPU memory, Pylon retains keyframe states as reusable anchors and uses codec deltas to recover dependent-frame visual and key-value states on demand via motion transport and learned correction. Across two VLM families and three long-video benchmarks, Pylon achieves 29% higher goodput, a 1.9x end-to-end query speedup, and a 1-percentage-point accuracy gain on average over the best baseline for each metric.",
+      "arxiv_categories": [
+        "eess.IV",
+        "cs.CV",
+        "cs.DC",
+        "cs.MM"
+      ],
+      "url": "https://arxiv.org/abs/2612.14823",
+      "pdf_url": "https://arxiv.org/pdf/2612.14823",
+      "code_urls": [],
+      "comment": "17 pages, 20 figures, 2 tables",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14821",
+      "versioned_id": "2612.14821v1",
+      "title": "LoRA Scope: Semantic Change Probing for LoRA Search and Evaluation",
+      "authors": [
+        "Yuanhe Guo",
+        "Yunkai Ji",
+        "Ninghao Lu",
+        "Liuyang Bai",
+        "Haoming Liu",
+        "Hongyi Wen"
+      ],
+      "published": "2026-12-09T11:38:47Z",
+      "updated": "2026-12-09T11:38:47Z",
+      "abstract": "The rapid growth of LoRA adapters for text-to-image diffusion models has made them difficult to understand, evaluate, and search beyond thumbnails and accompanying documentation. We introduce LoRA Scope, a framework that represents each LoRA by what it changes: the CLIP-space difference between matched base and LoRA-adapted generations. It connects three complementary components via diagnostic prompts and generated images. LoUPE (LoRA Understanding through Prompt Exploration) constructs adapter-specific diagnostic prompts using LLM-guided exploration and VLM-guided refinement; the LoUPE Score measures the stability, precision, and strength of the induced changes and correlates with human judgments; and LoCAL (LoRA CLIP Aligner) aligns LoRA weight representations with CLIP embeddings of these prompts and LoRA-generated images through learned query adapters, enabling both text- and image-to-LoRA retrieval without query-time diffusion generation. On a large corpus of real-world LoRAs, LoRA Scope provides interpretable adapter characterization, human-aligned quality assessment, and scalable, metadata-free retrieval directly from LoRA weights.",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.IR"
+      ],
+      "url": "https://arxiv.org/abs/2612.14821",
+      "pdf_url": "https://arxiv.org/pdf/2612.14821",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "efficient-training"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14743",
+      "versioned_id": "2612.14743v1",
+      "title": "Clasp: Communication-Layer Address-Stable Pooling for Colocated RL Post-Training",
+      "authors": [
+        "Ziqian Liu",
+        "Xuan Zhang",
+        "Zhaoyi Li",
+        "Qihang Liu",
+        "Junhao Yang",
+        "Jingyuan Wang",
+        "Haoran Zhao",
+        "Jinzhu Wang",
+        "Hao Lu",
+        "Mingzhuo Chen",
+        "Xin Zhang",
+        "Yinben Xia",
+        "Xiang Li",
+        "Quan Wen",
+        "Zekun He",
+        "Yachen Wang",
+        "Xianneng Zou",
+        "Yibo Huang",
+        "Xin Tan",
+        "Yiming Qiu"
+      ],
+      "published": "2026-12-09T10:33:58Z",
+      "updated": "2026-12-09T10:33:58Z",
+      "abstract": "In colocated reinforcement learning (RL) post-training of large language models, rollout and training phases take turns using the same GPUs. Each phase can leave gigabytes of per-GPU communication buffers resident while idle, limiting end-to-end RL throughput. We present Clasp, a communication memory virtualization framework for high-coverage, low-overhead communication buffer offloading that stays transparent to existing RL frameworks. Clasp releases idle buffers' physical memory during phase transitions while preserving the addresses and remote access keys needed to resume communication. It further reduces offload and restore times by managing buffers in bulk. Across diverse workloads and settings, Clasp reclaims over 95% of idle communication buffers and delivers up to $2.49\\times$ the end-to-end RL throughput of representative baselines.",
+      "arxiv_categories": [
+        "cs.DC"
+      ],
+      "url": "https://arxiv.org/abs/2612.14743",
+      "pdf_url": "https://arxiv.org/pdf/2612.14743",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14611",
+      "versioned_id": "2612.14611v1",
+      "title": "GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense",
+      "authors": [
+        "Xi Wang",
+        "Songlei Jian",
+        "Yiming Zhang",
+        "Xiaopeng Li",
+        "Bin Ji",
+        "Ma Jun",
+        "Baosheng Wang",
+        "Jie Yu"
+      ],
+      "published": "2026-12-09T09:08:48Z",
+      "updated": "2026-12-09T09:08:48Z",
+      "abstract": "Despite advances in safety alignment, Vision-Language Models (VLMs) frequently fail to generalize across structurally diverse and evasive attack scenarios. While recent defenses use independently derived safety-reference signals to guide inference-time decisions, they remain vulnerable to diverse jailbreaks. We first conduct an empirical study and discover that complex multimodal attack-context variations significantly weaken the safety-reference signals used for defense decisions, motivating safety interventions derived directly from the joint image--text context rather than from an isolated reference signal. To address this limitation, we propose GeoHyper, the first multimodal jailbreak defense framework that learns to generate an adaptive LoRA update for each request from its full image--text context. GeoHyper learns this mapping through representation-level refusal redirection and benign preservation, while constraining the generated updates to a safety-oriented subspace. Extensive experiments across five VLMs and diverse multimodal jailbreak attacks demonstrate that GeoHyper achieves superior jailbreak resistance over existing defenses, effectively mitigating the safety-utility trade-off and preserving the models' general capabilities.",
+      "arxiv_categories": [
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.14611",
+      "pdf_url": "https://arxiv.org/pdf/2612.14611",
+      "code_urls": [
+        "https://github.com/xiZAIzai/GeoHyper"
+      ],
+      "comment": "Accepted at AAAI 2027. Code is available at https://github.com/xiZAIzai/GeoHyper",
+      "journal_ref": "",
+      "topics": [
+        "efficient-training"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14568",
+      "versioned_id": "2612.14568v1",
+      "title": "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos",
+      "authors": [
+        "Jingrui Ye",
+        "Ziqi Zhang",
+        "Linjie Guan",
+        "Zhongang Qi",
+        "Lixin Gao",
+        "Kanzhi Wu",
+        "Wei Li",
+        "Yuhuan Xie",
+        "Yuzhi Huang",
+        "Chao Wang",
+        "Ronggang Wang",
+        "Yujiu Yang"
+      ],
+      "published": "2026-12-09T08:36:22Z",
+      "updated": "2026-12-09T08:36:22Z",
+      "abstract": "Monocular 4D scene reconstruction is a challenging yet important task for immersive 3D applications. Existing optimization-based methods require multi-view inputs and costly per-scene optimization, while camera-controlled video generation lacks explicit 3D representations and demands repeated inference for new camera trajectories; recent feedforward 3D reconstruction models perform well on static scenes but suffer from severe geometric and inter-frame inconsistencies on dynamic scenes. To address these challenges, we introduce Mono4D, a framework built upon geometry-aligned temporal Gaussian consolidation that lifts single-image feedforward 3DGS models to monocular dynamic videos without extra 4D training or per-scene optimization, enabling efficient nearby novel view rendering. Given a monocular video, Mono4D first estimates camera poses and obtains frame-wise 3DGS predictions from the feedforward backbone, then aligns per-frame Gaussian primitives into a shared world coordinate via geometry alignment and cross-frame correspondence. Background Gaussians across frames are aggregated into a globally coherent representation via spatial fusion, while foregrounds are modeled as temporally indexed Gaussian sequences. A boundary-aware Gaussian assignment strategy reduces edge artifacts near fine structures. We further propose motion-aware spatiotemporal Gaussian encoding leveraging spatial sparsity and temporal redundancy via Gaussian pruning, cluster-level motion encoding and residual coding for compact 4D scene representation. Experiments on novel view synthesis benchmarks show that Mono4D outperforms existing approaches for monocular 4D reconstruction in visual fidelity and inference efficiency.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.14568",
+      "pdf_url": "https://arxiv.org/pdf/2612.14568",
+      "code_urls": [],
+      "comment": "21 pages, including the supplementary material. Project page: https://muses0229.github.io/mono4d",
+      "journal_ref": "",
+      "topics": [
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14543",
+      "versioned_id": "2612.14543v1",
+      "title": "Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU",
+      "authors": [
+        "Chenxuan Yao",
+        "Longfei Luo",
+        "Erci Xu",
+        "Yuchong Hu",
+        "Yixiao Gao",
+        "Jun Liu",
+        "Gong Zhang",
+        "Shai Aviram Bergman",
+        "Ji Zhang"
+      ],
+      "published": "2026-12-09T08:16:04Z",
+      "updated": "2026-12-09T08:16:04Z",
+      "abstract": "Long-context LLM serving requires substantial KV-cache capacity, making SSDs an attractive storage tier beyond HBM and DRAM. Sparse attention reduces decode-time KV-read bandwidth demand by accessing only a small subset of historical KV entries at each step, making SSD offloading feasible while storing the full attention KV cache. However, existing work falls short at datacenter scale because of insufficient SSD IOPS, high tail latency, and limited scale-out efficiency. In this paper, we present ASU (AI Storage Unit) and its companion runtime, co-designed for datacenter-scale sparse KV serving. On the hardware side, we build a storage unit that combines a high-throughput controller with a flash backend that uses intra-device replication and contention-aware routing to sustain multi-million-IOPS KV accesses while mitigating tail latency. On the software side, ASU Runtime includes a connector that directly submits batched KV requests to the device and a scheduler that uses dual micro-batch pipelining to overlap KV retrieval with decode-time computation. We build ASU as a custom storage device and integrate its runtime with vLLM. Microbenchmarks show that ASU sustains up to 8~MIOPS while keeping P99.99 read latency below 289~$μ$s. On end-to-end evaluation, ASU achieves up to $6.25\\times$ higher throughput than HBM-only serving under long-context workloads",
+      "arxiv_categories": [
+        "cs.AR"
+      ],
+      "url": "https://arxiv.org/abs/2612.14543",
+      "pdf_url": "https://arxiv.org/pdf/2612.14543",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14528",
+      "versioned_id": "2612.14528v1",
+      "title": "Mask-Free Defect Image Generation with Defect Prior Distillation",
+      "authors": [
+        "Tianyu Hao",
+        "Fengjun Guo",
+        "Li Niu"
+      ],
+      "published": "2026-12-09T08:03:45Z",
+      "updated": "2026-12-09T08:03:45Z",
+      "abstract": "Few-shot defect image generation methods can augment scarce defect images to facilitate downstream industrial inspection. These methods can be categorized as mask-guided or mask-free, depending on whether defect masks are required during inference. Mask-guided methods are sensitive to errors in defect masks, whereas mask-free methods may overfit to observed defect images and thus yield limited diversity. We propose ContextDefect, which formulates defect generation as a mask-free in-context defect editing task. ContextDefect leverages a normal image and a reference defect image as contextual information to infer both what defect to synthesize and where to place it, without requiring a defect mask. We introduce Product-Defect Conditioned LoRA-MoE (PD-MoE), tailored to different combinations of products and defects. To avoid overfitting to scarce defect images, we construct a large-scale synthetic dataset ArtiDefect to train a teacher model. We then transfer defect prior from the teacher model to a student model for real defect domain through early-stage defect prior distillation using unpaired training data. Extensive experiments on MVTec AD and VisA demonstrate the effectiveness of ArtiDefect dataset and our ContextDefect for defect generation and downstream industrial inspection.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.14528",
+      "pdf_url": "https://arxiv.org/pdf/2612.14528",
+      "code_urls": [],
+      "comment": "37 pages, including supplementary material",
+      "journal_ref": "",
+      "topics": [
+        "distillation",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14481",
+      "versioned_id": "2612.14481v1",
+      "title": "Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion",
+      "authors": [
+        "Lu Wang",
+        "Zhenyu Zhou",
+        "Can Wang",
+        "Chun Chen",
+        "Zeyu Zheng",
+        "Defang Chen"
+      ],
+      "published": "2026-12-09T07:19:21Z",
+      "updated": "2026-12-09T07:19:21Z",
+      "abstract": "Few-step text-to-image generation can be achieved by distilling a pretrained diffusion model with Distribution Matching Distillation (DMD), or by training a generator directly on data with drifting models. These methods impose distinct training requirements: DMD incurs substantial overhead from training an auxiliary diffusion model, whereas drifting models require large sets of generated samples for each condition to estimate the drifting field. Both limitations arise from estimating the evolving conditional generator distribution. To address this issue, we propose Conditional Attraction and Marginal Repulsion (CAMR), a framework that preserves conditional attraction while defining repulsion against the marginal reference. CAMR combines a teacher-derived field formed from the conditional-unconditional score difference with a sample-derived field that repels from the evolving generator marginal, approximated using a queue shared across conditions. This formulation removes the need for auxiliary score estimation and large sample sets for each condition. Experiments on three Stable Diffusion 3 backbones demonstrate that CAMR achieves superior generation quality while reducing training time by approximately 80% compared to DMD2. Project page: https://zju-pi.github.io/diff-distiller/camr/.",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.14481",
+      "pdf_url": "https://arxiv.org/pdf/2612.14481",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "distillation",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14469",
+      "versioned_id": "2612.14469v1",
+      "title": "NaviCraft: Scaling Generalizable 3D Scene Editing in Native 3D Latent Space",
+      "authors": [
+        "Yecong Wan",
+        "Fan Li",
+        "Mingwen Shao",
+        "Wangmeng Zuo"
+      ],
+      "published": "2026-12-09T07:10:01Z",
+      "updated": "2026-12-09T07:10:01Z",
+      "abstract": "In this work, we propose \\textbf{NaviCraft}, a generalizable 3D scene editing framework that performs direct scene manipulation in the native 3D latent space. In contrast to existing approaches that typically rely on images or videos as intermediate representations, making it inherently difficult to preserve consistency across viewpoints, NaviCraft operates directly on the underlying 3D representation, enabling more coherent editing with improved instruction fidelity and geometric consistency. In particular, we introduce NaviVAE, a dedicated variational autoencoder that consolidates arbitrary unposed views into a compact native 3D latent representation, further enriched by semantic feature distillation to facilitate subsequent generative modeling. Building upon this representation, NaviCraft adapts a pre-trained diffusion transformer through dedicated mapping modules and flow matching to directly perform text-guided 3D scene editing in the native 3D latent space. We further devise a progressive four-stage training strategy that successively aligns textual semantics with native 3D representations, enables text-guided native 3D manipulation, and refines editing capabilities through reinforcement learning. To facilitate this paradigm, we construct NaviEdit-1M, a large-scale dataset comprising 1M high-quality cross-view-consistent editing samples, along with NaviEdit-Bench for benchmarking scalable 3D editing models. Extensive experiments substantiate the superiority of NaviCraft, demonstrating its effectiveness in achieving precise edits, strong cross-view consistency, and generalization across diverse scenes.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.14469",
+      "pdf_url": "https://arxiv.org/pdf/2612.14469",
+      "code_urls": [],
+      "comment": "Project Page: https://yecongwan.github.io/NaviCraft/",
+      "journal_ref": "",
+      "topics": [
+        "distillation",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14464",
+      "versioned_id": "2612.14464v1",
+      "title": "REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models",
+      "authors": [
+        "Minyoung Lee",
+        "Ki-Seok Chung"
+      ],
+      "published": "2026-12-09T07:02:47Z",
+      "updated": "2026-12-09T07:02:47Z",
+      "abstract": "High-resolution vision-language models process numerous visual tokens, making inference computationally expensive. Visual token pruning reduces this cost, but many methods focus on single-turn inference. In multi-turn interactions, users may ask different questions about the same image. Reusing a cache pruned for the first question may prevent access to information needed later, while recomputing the visual context incurs repeated computation. We propose REFILL, a training-free method that separates first-answer computation from reusable visual key-value (KV) cache preparation. REFILL applies resolution-corrected pixel pruning before visual encoding and selects question-relevant tokens at an intermediate language-model layer for the first answer. Afterward, it completes the retained pool's upper-layer KV cache from stored hidden states, allowing subsequent questions to select different subsets. Across six benchmarks on InternVL3, InternVL3.5, and Qwen2.5-VL, REFILL speeds up the first answer by 1.39-1.43x on InternVL and 1.16-1.17x on Qwen2.5-VL in GPU time, excluding CPU preprocessing, while keeping six-task mean accuracy within 1.2 points of inference without visual-token pruning on first and later turns. In document dialogs with accumulated history, completion significantly improves later-turn accuracy over reusing the visual cache pruned for the first question in five of six model-task pairs, by 3.4-22.1 points. Completion adds computation, but its latency can be hidden when sufficient idle time and spare GPU capacity are available between turns.",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.14464",
+      "pdf_url": "https://arxiv.org/pdf/2612.14464",
+      "code_urls": [
+        "https://github.com/lmo970901/REFILL"
+      ],
+      "comment": "Submitted to Neurocomputing. Code: https://github.com/lmo970901/REFILL",
+      "journal_ref": "",
+      "topics": [
+        "pruning",
+        "attention-kv-cache"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14422",
+      "versioned_id": "2612.14422v1",
+      "title": "Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration",
+      "authors": [
+        "Chenxuan Yao",
+        "Hua Cheng",
+        "Mingqi Li",
+        "Feifan Liu",
+        "Lin Wang",
+        "Yuchong Hu",
+        "Chuang Gan",
+        "Dan Feng",
+        "Shai Aviram Bergman",
+        "Ji Zhang"
+      ],
+      "published": "2026-12-09T06:25:59Z",
+      "updated": "2026-12-09T06:25:59Z",
+      "abstract": "LLM decoding at million-token scale faces complementary hardware limitations: GPUs provide sufficient compute but lack KV cache capacity, while computational storage devices (CSDs) can hold much larger KV caches but suffer from limited compute for attention. We observe that long-context LLMs often adopt sparse attention, whose two operators exhibit complementary resource demands: Lightning Indexer (IDX) is compute-intensive with a compact cache, and Sparse Flash Attention (SFA) is storage-intensive with bounded computation. This match between operator demands and device capabilities motivate us to propose Rhapsody, a GPU-CSD orchestration system that executes IDX on GPUs and SFA on CSDs for efficient LLM decoding at scale. Rhapsody further integrates KV caching, KV placement, and pipelining to improve throughput. At million-token context and near-trillion-parameter model scales, Rhapsody achieves 5.8$\\times$ and 23$\\times$ the decoding throughput of the GPU-only and CSD-only baselines, respectively.",
+      "arxiv_categories": [
+        "cs.DC"
+      ],
+      "url": "https://arxiv.org/abs/2612.14422",
+      "pdf_url": "https://arxiv.org/pdf/2612.14422",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "attention-kv-cache"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14413",
+      "versioned_id": "2612.14413v1",
+      "title": "TimelyRT: Compiling LLM Serving Engines with Explicit Time",
+      "authors": [
+        "Zhuohang Bian",
+        "Xuxiao Yang",
+        "Zhuoran Li",
+        "Ruiyang Ma",
+        "Teng Ma",
+        "Zhe Zhou",
+        "Youwei Zhuo"
+      ],
+      "published": "2026-12-09T06:12:11Z",
+      "updated": "2026-12-09T06:12:11Z",
+      "abstract": "Large language model (LLM) serving performance depends jointly on model architecture, inference method, and hardware. General-purpose frameworks split a host scheduler from a model runner behind a fixed boundary, adding cross-layer porting effort, hybrid-state waste, and GPU resource conflicts. Stateless graph compilers and kernel languages optimize only within single steps or individual kernels, leaving state lifecycles and cross-stream timing in handwritten host code. We present TimelyRT, a compiler for programming bespoke LLM serving engines from modular model, method, and hardware specifications. Above individual operators, the Timely language pairs single-request math and per-axis state formats with explicit logical time ($t$), checked statically for well-formedness across readiness, slice safety, and deadlock freedom. Over a unified intermediate representation (TimelyRT IR), TimelyRT removes the scheduler-runner split by co-generating a single-table host runtime and fused kernels. From $t$ and hardware rules, the compiler derives buffer lifetimes and stream events while co-optimizing memory, compute partitions, and batch schedules. Across dense, mixture-of-experts (MoE), and hybrid models, TimelyRT compiles engines from 113-150 lines of Timely in 13-23 s (23-55x less porting code), achieving up to 1.85x higher throughput and 7.6x lower p95 latency than vLLM and SGLang.",
+      "arxiv_categories": [
+        "cs.DC"
+      ],
+      "url": "https://arxiv.org/abs/2612.14413",
+      "pdf_url": "https://arxiv.org/pdf/2612.14413",
+      "code_urls": [],
+      "comment": "15 pages, 14 figures, 4 tables",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14381",
+      "versioned_id": "2612.14381v1",
+      "title": "CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving",
+      "authors": [
+        "Yanhang Shi",
+        "Jian Li",
+        "Yong Liu"
+      ],
+      "published": "2026-12-09T05:41:59Z",
+      "updated": "2026-12-09T05:41:59Z",
+      "abstract": "Batch agent workloads run concurrent multi-step sessions on a shared serving engine, overlapping tool execution with model inference. The growing prefix caches limit concurrency under a fixed GPU memory budget: admitting too many sessions can trigger repeated cache eviction followed by context recomputation, leading to throughput collapse. Context compaction reduces per-session memory footprints to enable higher concurrency, but the modified contexts may no longer match cached prefixes, triggering KV state recomputation. We present CARTA, which leverages anticipated context reductions to guide session admission and cache eviction decisions ahead of actual context compaction. The harness generates a compaction plan for each idle session by selectively masking older tool results, weighing the cumulative token savings across future requests against the expected cost of recovering the masked results. Admission control dynamically adjusts the concurrency cap based on the projected post-compaction memory footprints of idle sessions. The eviction policy selects idle sessions by weighing the immediate memory reclaimed through eviction and the sustained memory savings from compaction against the expected re-prefill cost. The engine applies a compaction plan at prefix lookup only if it preserves all reusable cached tokens. We implement CARTA on vLLM. In memory-constrained SWE-bench replays, CARTA improves mean request throughput by 14-32% over Concur, an adaptive admission controller for agent serving. In a separate model-in-the-loop study of 106 continuations from 49 SWE-bench Verified tasks, CARTA reduces cumulative context tokens by 36% while incurring only a marginal decrease in the continuation resolution rate (71.7% versus 72.6% without compaction).",
+      "arxiv_categories": [
+        "cs.DC",
+        "cs.LG",
+        "cs.OS"
+      ],
+      "url": "https://arxiv.org/abs/2612.14381",
+      "pdf_url": "https://arxiv.org/pdf/2612.14381",
+      "code_urls": [],
+      "comment": "27 pages, 20 figures",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14373",
+      "versioned_id": "2612.14373v1",
+      "title": "StreamST: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models",
+      "authors": [
+        "Peilin Sun",
+        "Guo-Hua Wang",
+        "Xiaohao Chen",
+        "Qing-Guo Chen",
+        "Zhao Xu",
+        "Weihua Luo"
+      ],
+      "published": "2026-12-09T05:37:24Z",
+      "updated": "2026-12-09T05:37:24Z",
+      "abstract": "Space-time video super-resolution (STVSR) aims to increase both the spatial resolution and frame rate of videos. Existing diffusion-based methods achieve strong restoration quality, but their high inference cost limits real-time processing of continuous video streams. To address this limitation, we propose StreamST, to the best of our knowledge, the first diffusion-based framework for real-time streaming STVSR. StreamST aggregates temporal context through block-causal modeling, restores the input frames at high resolution in a single step, and uses them to guide intermediate frame generation. To exploit spatial priors from image super-resolution models, we introduce rolling reference memory (RRM) and image prior distillation (IPD). RRM enhances selected input frames with an image super-resolution model and keeps the latest reference available to subsequent chunks even after it leaves the history window. IPD transfers spatial priors from an image super-resolution teacher to the video model, improving detail restoration and perceptual quality. Experiments on both synthetic and real-world benchmarks show that StreamST achieves competitive perceptual quality while delivering 1080p video at 48 FPS in real time, $40.3\\times$ faster than existing diffusion-based STVSR methods such as OSDEnhancer.",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.14373",
+      "pdf_url": "https://arxiv.org/pdf/2612.14373",
+      "code_urls": [],
+      "comment": "14 pages, including appendices",
+      "journal_ref": "",
+      "topics": [
+        "distillation"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14344",
+      "versioned_id": "2612.14344v1",
+      "title": "Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse",
+      "authors": [
+        "Karthik Namboori",
+        "Agrim Bari",
+        "Dhruv Deshmukh",
+        "Anjaly Parayil",
+        "Ankur Mallick",
+        "Sam Jacobs",
+        "Spyros Mastorakis",
+        "Renee St. Amant",
+        "Victor Rühle",
+        "Saravan Rajmohan"
+      ],
+      "published": "2026-12-09T05:05:39Z",
+      "updated": "2026-12-09T05:05:39Z",
+      "abstract": "Agents built on large language models (LLMs) complete tasks through sequences of LLM requests interleaved with tool calls, which we call programs. Since users wait for entire programs, service providers seek to keep program completion times low while offering differentiated service through service classes, such as Premium and Standard, with different latency objectives. However, at high concurrency, growing program contexts compete for GPU memory, and independent routing, scheduling, and caching decisions can repeatedly delay some programs, even when overall key-value (KV) cache reuse is high. We present Tandem, an agent-serving system that coordinates these decisions to reduce maximum program completion time while supporting differentiated service. Its router and instance schedulers share an ordering rule based on uncached prompt length divided by service-class weight. This rule lets the router anticipate scheduling decisions when placing programs while giving Premium requests precedence without strict priority. To limit memory contention and preserve reusable KV across instances, Tandem controls program admission and uses program state to manage a shared write-back CPU KV pool. Across two coding-agent traces and two LLMs, at high load, Tandem reduces maximum program completion time and the age of the oldest unfinished program by factors of 1.8-4.9 and 1.7-7.7, respectively, while completing 3-65% more programs than the best baseline for each metric.",
+      "arxiv_categories": [
+        "cs.DC",
+        "cs.OS"
+      ],
+      "url": "https://arxiv.org/abs/2612.14344",
+      "pdf_url": "https://arxiv.org/pdf/2612.14344",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "attention-kv-cache",
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14279",
+      "versioned_id": "2612.14279v1",
+      "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference",
+      "authors": [
+        "Quan Li",
+        "Qimei Cui",
+        "Xinchen Lyu",
+        "Guoshun Nan",
+        "Xiaofeng Tao",
+        "Xinchen Zhang"
+      ],
+      "published": "2026-12-09T04:04:22Z",
+      "updated": "2026-12-09T04:04:22Z",
+      "abstract": "Long-context large language models (LLMs) are increasingly used to interact with large document collections, including reports, research papers, and retrieved documents. Yet before generating the first token, a decoder-only LLM must process the full prompt during prefill, making long inputs slow and costly. Existing input-side selectors often score long-context chunks independently despite sparse and dispersed evidence, while key--value (KV) cache pruning operates on target-model states that become available only after the corresponding tokens have been processed. We introduce AtFree, an attention-free input-side selector: it removes low-utility context before prefill without using target-model attention signals, hidden states, or KV-cache contents. The unmodified LLM then processes the retained context with native attention. AtFree first forms a high-recall chunk pool and then composes complementary spans under the remaining budget using a state-dependent ranker trained on evidence-derived oracle preferences. Its offline-trained rankers can be deployed efficiently on CPU servers and reused across model families. Under the shared quality-constrained sweep and a fixed target-model context limit, AtFree is empirically feasible under a 95\\% score-retention criterion relative to Full Prompt in all 17 backbone--dataset pairs and records the largest observed end-to-end time-to-first-token (TTFT) speedup in 15. A disjoint Qwen3-8B calibration/evaluation split reproduces the same task-level pattern, and controlled ablations favor the complete composition policy over Stage 1-only and maximal marginal relevance (MMR)-based selection. Cross-task results suggest that achievable compression depends on evidence locality as well as context length, motivating policies that adapt to each input's evidence structure.",
+      "arxiv_categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.14279",
+      "pdf_url": "https://arxiv.org/pdf/2612.14279",
+      "code_urls": [
+        "https://github.com/GGnhbd/AtFree"
+      ],
+      "comment": "24 pages. Accepted at AAAI 2027. Extended version with additional technical details and experiments. Code: https://github.com/GGnhbd/AtFree",
+      "journal_ref": "",
+      "topics": [
+        "attention-kv-cache"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14244",
+      "versioned_id": "2612.14244v1",
+      "title": "Diffusion Test-Time Scaling via Memory-Induced Sampling and Detail-Sensitive Reward",
+      "authors": [
+        "Yining Huang",
+        "Jinglin Liang",
+        "Chao Yin",
+        "Shuangping Huang"
+      ],
+      "published": "2026-12-09T03:24:09Z",
+      "updated": "2026-12-09T03:24:09Z",
+      "abstract": "Recently, test-time scaling (TTS) has emerged as a promising paradigm for enhancing pretrained diffusion models at inference time. However, diffusion TTS methods face two key limitations. First, existing methods often rely on standard Gaussian sampling, which uses the same prompt-agnostic proposal for all inputs. Since high-reward noises are sparse and prompt-dependent, such a proposal inefficiently covers promising regions under a limited inference budget. Second, the reward feedback used by existing methods is often dominated by global visual factors, reducing its sensitivity to fine-grained image details. To address these limitations, we propose Memory-Induced Scaling with Detail-Sensitive Feedback (MIDS), a diffusion TTS framework with two core innovations: Retrieval-Augmented Noise Proposal (RANP) and Detail-Sensitive Reward Evaluation (DSRE). RANP builds a prompt-conditioned Gaussian mixture model (GMM) from retrieved historical noises to improve the efficiency of high-reward noise search, while DSRE emphasizes detail-sensitive regions for more reliable candidate evaluation. Experiments on GenEval and T2I-CompBench with FLUX-1.dev and Stable Diffusion v3 show that MIDS consistently outperforms strong diffusion TTS baselines under matched inference budgets, improving GenEval over vanilla sampling by 17.2%/22.0% and over the strongest TTS baseline by 6.0%/5.5% on FLUX/SDv3 respectively.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.14244",
+      "pdf_url": "https://arxiv.org/pdf/2612.14244",
+      "code_urls": [],
+      "comment": "Accepted by AAAI 2027",
+      "journal_ref": "",
+      "topics": [
+        "decoding-reasoning"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14239",
+      "versioned_id": "2612.14239v1",
+      "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+      "authors": [
+        "Khalid Shaikh"
+      ],
+      "published": "2026-12-09T03:20:37Z",
+      "updated": "2026-12-09T03:20:37Z",
+      "abstract": "Small language models rarely run production decisions because they trail large models without fine-tuning. Yet parameter count mainly limits knowledge and single-pass depth limits multi-step reasoning. For classification, tagging and reranking, a 0.8B model's pretrained features already suffice and need only supervision. We present Knack (Qwen3.5-0.8B), which learns online while serving inputs with no human labels. System 1 fetches 50 candidates from a frozen layer-7 bank, aligns them via a contextualizer, and ranks all 50 in one pass, while an asynchronous teacher labels a shift-aware subset of inputs for forward-KL student training and listwise fetch head refitting. Across 19 language benchmarks, Knack averages .675, topping its 27B teacher (.664) and GLM-5.3-Flash (.664) at 196 docs/s per GPU ($69\\times$ faster). The first 200 queries close .63 of the teacher gap, beating OCaTS and Cache & Distil by +.099 to +.131. Unchanged on 14 reranking benchmarks (4B cross-encoder teacher), Knack averages .572 on BM25 (.616 hybrid) versus .589 (.650) for Qwen3-Reranker-8B at $9.1\\times$ the throughput. Code will be open source.",
+      "arxiv_categories": [
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.14239",
+      "pdf_url": "https://arxiv.org/pdf/2612.14239",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14237",
+      "versioned_id": "2612.14237v1",
+      "title": "Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models",
+      "authors": [
+        "Xiaojian Zhang",
+        "Shaoxu Song",
+        "Jianmin Wang"
+      ],
+      "published": "2026-12-09T03:20:20Z",
+      "updated": "2026-12-09T03:20:20Z",
+      "abstract": "Time-series foundation models provide accurate zero-shot forecasts, but streaming inference is expensive because each arrival slides the input by one patch while conventional inference re-encodes the entire window. Append-only language-model KV caching is inapplicable because a slide also evicts the oldest patch and leaves the surviving states stale. We introduce a rolling KV cache that treats cross-window reuse as bounded staleness. Per-layer KV states reside in a ring buffer; each fast update evicts one slot, retains the survivors, and encodes only the new patch, while a full refresh every $R$ requests resets the error. We identify two error sources, the changed context of surviving patches and stale KV states read by the new patch, and derive a conditional finite-reuse bound that maps a cache-error budget to a reuse age. On TimesFM-3.0, rolling reuse matches full-recompute accuracy with $5.2\\times$--$6.6\\times$ lower latency; spending a fixed latency budget on four times more history reduces forecast error by $17\\%$. Across nine checkpoints and seven datasets, fixed-period operating points yield $1.4\\times$--$5.2\\times$ speedups with median error changes below $6\\%$, and below $1\\%$ for four checkpoints. Per-series context and refresh selection reaches $1.3\\times$--$7.4\\times$ speedup within a $2\\%$ error budget, demonstrating that refresh policies must be calibrated per workload.",
+      "arxiv_categories": [
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.14237",
+      "pdf_url": "https://arxiv.org/pdf/2612.14237",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "attention-kv-cache"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14231",
+      "versioned_id": "2612.14231v1",
+      "title": "QUASAR: Query-Adaptive Sparse Attention with Recovery for Video Generation",
+      "authors": [
+        "Jingru Li",
+        "Gaojun Li",
+        "Zhi Chen"
+      ],
+      "published": "2026-12-09T03:09:38Z",
+      "updated": "2026-12-09T03:09:38Z",
+      "abstract": "Long spatiotemporal attention in video Diffusion Transformers becomes an inference bottleneck as sequences grow. Existing sparse attention methods can be tightly coupled to sparse-operator implementations, while accuracy compensation may be insufficient or overly complex, limiting the speed-accuracy trade-off of sparse attention. We propose QUASAR, which uses a block-relevance score to select KV blocks for exact computation and restores the contributions of the remaining blocks. Selection has two variants: Full-Domain scores all legal KV blocks, while Candidate-Constrained applies the same score within a candidate set provided by an external sparse-attention method. Recovery estimates the contributions of unselected blocks within the selection domain by default from block summaries of their key/value statistics and combines them with exact attention under the same normalization, with Recovery states at different query granularities. We prove a candidate coverage theorem, an exact selected-set change bound, and a hierarchical recovery bound that separates value dispersion, mass mismatch, and branch normalization. In Wan2.1, QUASAR with per-query Recovery at 85% sparsity achieves VBench AVG5 of 0.8301 (Dense: 0.8347) with 1.54x end-to-end speedup. At 720p, QUASAR reaches up to 2.41x end-to-end speedup with more than 93% sparsity while retaining AVG5 0.8215, within 0.0053 of dense attention. Results across sparse-attention backends, video models, KV-block geometries, and hardware demonstrate portability of QUASAR.",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.14231",
+      "pdf_url": "https://arxiv.org/pdf/2612.14231",
+      "code_urls": [],
+      "comment": "11 pages, 6 figures, revision v1",
+      "journal_ref": "",
+      "topics": [
+        "pruning",
+        "attention-kv-cache",
+        "visual-generation"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14213",
+      "versioned_id": "2612.14213v1",
+      "title": "TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference",
+      "authors": [
+        "Yong Wu",
+        "GuoZhi Zhao",
+        "TengTeng Zhang"
+      ],
+      "published": "2026-12-09T02:49:56Z",
+      "updated": "2026-12-09T02:49:56Z",
+      "abstract": "The autoregressive decoding process of large language models leads to high costs and slow inference speeds. Speculative sampling is a common way to speed up these models, but many current methods require training a separate draft model and using extra GPU memory. These requirements make it hard to quickly deploy models in many specific industries. In this paper, we propose TESS (Template-Enhanced Speculative Sampling), an approach that speeds up inference without any extra training or memory overhead. We observed that in many fields, such as finance and medicine, a large portion of the output is fixed and follows a specific template. TESS uses these fixed sections as draft tokens and verifies them in a single forward pass with the target model. Additionally, its matching-based design naturally provides users with the flexibility to define custom suggested tokens, extending acceleration to partially predictable outputs. We implemented TESS within the vLLM engine to provide a simple solution that works alongside existing tools. Experiments on Llama-3.1, DeepSeek R1, and Qwen3 show that TESS achieves a speedup of 1.1x to 4.6x. The acceleration improves as the template contains more fixed content. On general benchmarks like SOB, TESS provides a basic speed increase of about 50\\%. In cases with a low ratio of fixed content, TESS is not as fast as EAGLE-3, but it still maintains a close level of performance. However, as the number of fixed fields increases, TESS significantly outperforms EAGLE-3. This makes our approach a low-cost and useful tool for improving model speed in production environments.",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.14213",
+      "pdf_url": "https://arxiv.org/pdf/2612.14213",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "decoding-reasoning"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14209",
+      "versioned_id": "2612.14209v1",
+      "title": "Budget-Conditioned Operator Scheduling for Language Model Program Search",
+      "authors": [
+        "Cai Li",
+        "wangbobo",
+        "tianhaide",
+        "zhouziqi",
+        "fansichi"
+      ],
+      "published": "2026-12-09T02:46:57Z",
+      "updated": "2026-12-09T02:46:57Z",
+      "abstract": "A test-time program search policy must choose an operator while preserving enough budget to use any feedback it obtains. We present Budget-Conditioned Operator Scheduling (BCOS), a receding-horizon policy that fits paired operator transitions on development problems and applies the same terminal public-score objective at each node of a token- and request-constrained tree. Repair and mutation required larger prompt reservations than fresh sampling in a controlled development probe. A preliminary experiment confirmed that these reservations can terminate search even when candidate slots remain. We compare the planner with a one-step policy sharing its transition model and with LinUCB from identical valid, unlocked prefixes. In the original DeepSeek pooled comparison (75 complete paired problems), three-step BCOS passed 28, matched one-step passed 31, and LinUCB passed 29. The difference against matched one-step was -4.0 percentage points (95% CI [-13.3, +4.0]). Replacing 42 transport-affected blocks with their 75-second repeats changed that difference to -10.7 points in a fault-selected sensitivity analysis. In a separate Qwen4-35B-A3B pilot, two tight-budget draws from the same prefixes gave a task-clustered difference of -3.3 percentage points against the matched one-step policy (95% CI [-9.9, +3.3]). Neither generator study establishes a reliable hidden-test gain from three-step planning. A historical audit covered 76 public-score locks, of which 51 passed the official tests. Stopping at lock would save 43.4% of accounted tokens. An independent suffix oracle recovered four of the 25 locked failures, raising passes from 51 to 55 of 76.",
+      "arxiv_categories": [
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.14209",
+      "pdf_url": "https://arxiv.org/pdf/2612.14209",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "distillation"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14148",
+      "versioned_id": "2612.14148v1",
+      "title": "Recovering Degradations with Generative Models: A Consistency-Aware Distillation Network for Infrared and Visible Image Fusion",
+      "authors": [
+        "Hongwei Yu",
+        "Daoqing Zha",
+        "Jiawei Li",
+        "Yudong Zhang",
+        "Xiaowen Zhang",
+        "Yancheng Bai",
+        "Lei Sun"
+      ],
+      "published": "2026-12-09T01:17:49Z",
+      "updated": "2026-12-09T01:17:49Z",
+      "abstract": "Infrared and visible image fusion (IVIF) is capable of providing high-quality fusion results for real-world complex environments. Current approaches further develop dedicated strategies for more challenging degradation scenarios. However, they typically introduce priors of particular degradation to guide restoration, thereby limiting the ability to produce robust fusion results under different degradations. Generative models can alleviate this dependence by learning scene distributions, but unconstrained generation may introduce content inconsistent with source images. To handle these issues, we propose a consistency-aware distillation network with generative models for the degraded IVIF task, termed CADFusion. The central insight of our approach lies in exploiting generative capabilities to learn latent distributions for achieving fusion images. We establish this generation-fusion paradigm by formulating a distillation pipeline. Multimodal generative models provide image-conditioned guidance during distillation, which helps reduce content drift while enriching the details of fused images. Furthermore, the efficient-aggregation block (EAB) can capture salient fusion tokens with low cost. Extensive experiments under various degradations on two datasets demonstrate that our method produces visually appealing fused images and exhibits favorable performance on down-stream tasks.",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.14148",
+      "pdf_url": "https://arxiv.org/pdf/2612.14148",
+      "code_urls": [],
+      "comment": "the Forty-First AAAI Conference on Artificial Intelligence (AAAI-27)",
+      "journal_ref": "",
+      "topics": [
+        "distillation"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14117",
+      "versioned_id": "2612.14117v1",
+      "title": "NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge",
+      "authors": [
+        "Beining Wu",
+        "Jun Huang",
+        "Liang Dong"
+      ],
+      "published": "2026-12-09T00:23:44Z",
+      "updated": "2026-12-09T00:23:44Z",
+      "abstract": "Small reasoning models bring test-time scaling to the edge, where accuracy improves with longer reasoning while data remains on device. Yet on a weak embedded accelerator, every reasoning token costs time, while a far more capable frontier model is one call away over a variable-bandwidth link. Existing systems address only part of this problem. Efficient-reasoning methods stop a single model without considering the network, while routers commit each query before its difficulty is revealed. We propose NETSTOP, a network-aware optimal-stopping framework that decides after every reasoning token whether to continue locally, answer, or escalate the partial reasoning trace to a frontier model. NETSTOP measures reasoning progress through information velocity, defined as the rate at which step entropy decreases per token, using logits already produced during decoding. It then applies a bandwidth-adaptive two-threshold rule and a priced coordinator for shared-link contention. On a Jetson testbed, NETSTOP achieves the highest utility across all tested bandwidths, remains within five accuracy points of the frontier model while escalating only 58% of queries, and reduces service-level agreement violations under contention from 88% to 20%. We found that bandwidth not only filters the stopping decision after the fact, but also determines the stopping point itself.",
+      "arxiv_categories": [
+        "cs.NI",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.14117",
+      "pdf_url": "https://arxiv.org/pdf/2612.14117",
+      "code_urls": [],
+      "comment": "Accepted to IEEE INFOCOM 2027. 12 pages, 8 figures, 7 tables",
+      "journal_ref": "",
+      "topics": [
+        "decoding-reasoning"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14092",
+      "versioned_id": "2612.14092v1",
+      "title": "Instruction Distillation for Startup Pitch Ranking: LLMs as a Scalable First-Pass Filter",
+      "authors": [
+        "Mikhail L. Arbuzov",
+        "Lee Mosbacker"
+      ],
+      "published": "2026-12-08T23:34:42Z",
+      "updated": "2026-12-08T23:34:42Z",
+      "abstract": "Expert committees are the bottleneck of early-stage venture screening, and a large language model (LLM) can relieve them as a first-pass filter only if it judges pitches as the committee does. Nobody can tell it how. Even where a rubric is written down, experts judge by criteria and scales of their own, which they hold implicitly. We show that an LLM can distill these implicit criteria and scales from the committee's raw reviews, and that a small sample is enough. The LLM reads the reviews beside the pitches they judge and writes down the criteria the reviews share and what each score means, with no expert asked to state either; we call this instruction distillation. At one venture fund, an LLM distilled the reviews of just thirty-five one-minute pitches into four criteria on a single page. Two LLMs instructed with that page ranked the same pitches in line with the committee: their agreement at the top of the list scored 0.92 out of 1, where a random order scores 0.63. The fund then put the page into production, where an LLM reading pitches ahead of the experts held back nearly half of the 110 it read. A filter this simple costs a few cents per pitch, and with it the same experts can screen almost twice as many startups.",
+      "arxiv_categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "url": "https://arxiv.org/abs/2612.14092",
+      "pdf_url": "https://arxiv.org/pdf/2612.14092",
+      "code_urls": [],
+      "comment": "10 pages, 4 figures, 1 table",
+      "journal_ref": "",
+      "topics": [
+        "distillation"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.14014",
+      "versioned_id": "2612.14014v1",
+      "title": "BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
+      "authors": [
+        "Yu Mao"
+      ],
+      "published": "2026-12-08T21:51:35Z",
+      "updated": "2026-12-08T21:51:35Z",
+      "abstract": "Standard LLM inference drifts when batch size, KV-cache layout, kernel selection, or hardware changes because IEEE-754 floating-point addition is non-associative. Even batch-invariant floating-point kernels pin reduction schedules within one GPU family rather than guaranteeing identical outputs across different GPUs and CPUs. We present BitExact LLM, an execution and verification engine that makes cross-hardware reproducibility an explicit contract. BitExact decomposes unmodified BFloat16 (BF16) weights bit-for-bit into three signed 8-bit integer limbs plus a sparse residual, executes linear projections and transformer nonlinearities using overflow-checked fixed-point and integer arithmetic, and samples tokens via a deterministic integer Gumbel-max rule. Generations emit compact (~2.5-3.7 KB) float-free bitexact.receipt.v1 attestations (optional Ed25519 signature over an RFC 6962 SHA-256 Merkle root of per-token int64 logit digests), paired with bitexact.trace.v1 layer commitments ($O(\\log L)$ interactive bisection depth; $O(1)$ single-layer dispute replay given a committed int64 witness) and a SHA-256 hash-chained SQLite WORM ledger. Across seven public BF16 checkpoints (Llama-3.2-1B, Llama-3.1-8B, Qwen2.5-1.5B/7B-Instruct, Qwen3-1.7B/4B-Instruct-2507/8B), BitExact reconstructs BF16 weights bit-for-bit, achieves 0-bit logit and token divergence across H100 Triton, H100 cuBLAS, and x86_64 CPU verification, and stays $137\\times$ to $5,015\\times$ closer in mean logit error to FP32 than standard BF16 (100.0% top-1 agreement). We also report eager decode throughput (2.57-7.14 tok/s on H100), historical vLLM plugin measurements, and formal Amdahl lower bounds on limb reduction.",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.CR",
+        "cs.DC"
+      ],
+      "url": "https://arxiv.org/abs/2612.14014",
+      "pdf_url": "https://arxiv.org/pdf/2612.14014",
+      "code_urls": [
+        "https://github.com/mynotwo/bitexact-llm"
+      ],
+      "comment": "9 pages, 2 figures, 2 tables. Code: https://github.com/mynotwo/bitexact-llm",
+      "journal_ref": "",
+      "topics": [
+        "attention-kv-cache",
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.13943",
+      "versioned_id": "2612.13943v1",
+      "title": "Understanding the Effectiveness and Limitations of Resource-Aware Routing in LLM Serving",
+      "authors": [
+        "Srinivasan Subramanian"
+      ],
+      "published": "2026-12-08T20:22:28Z",
+      "updated": "2026-12-08T20:22:28Z",
+      "abstract": "The effectiveness of a routing decision in distributed LLM serving depends on the availability of cached context and the inference load at each serving instance. However, external resource pressure can affect inference performance independently of these routing metrics. We develop PressureCache, an experimental framework that integrates external resource pressure with KV-cache locality and inference load. Through four controlled studies comprising 320 runs and 169,908 requests, we characterize routing effectiveness across contention detection, routing response, and latency improvement. We examine these dimensions alongside execution variability using policy-equivalent configurations under homogeneous resource conditions. External CPU pressure changes between 16.7% and 30.0% of routing decisions during contention, but only one of the four primary comparisons satisfies the predefined latency improvement criteria. Independent executions of equivalent routing policies exhibit relative within-seed P95 latency standard deviations of 3.6% for Qwen2.5-7B and 12.5% for Mistral-7B. Our analysis characterizes the relationship between resource measurements, routing behavior, and serving performance, and examines the statistical resolution required to establish dependable latency improvements. These results indicate that evaluating resource-aware routing requires accounting for execution variability in addition to measuring contention, routing response, and latency differences.",
+      "arxiv_categories": [
+        "cs.DC",
+        "cs.OS",
+        "cs.PF"
+      ],
+      "url": "https://arxiv.org/abs/2612.13943",
+      "pdf_url": "https://arxiv.org/pdf/2612.13943",
+      "code_urls": [],
+      "comment": "15 pages, 4 figures",
+      "journal_ref": "",
+      "topics": [
+        "attention-kv-cache",
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "2612.13901",
+      "versioned_id": "2612.13901v1",
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "authors": [
+        "Songyuan Li",
+        "Ahmed M. Abdelmoniem"
+      ],
+      "published": "2026-12-08T19:25:51Z",
+      "updated": "2026-12-08T19:25:51Z",
+      "abstract": "Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM inference at the collaborative edge-cloud continuum. A lightweight edge-based draft LLM generates candidate tokens, which a powerful cloud-based target LLM batch-verifies to preserve cloud LLM-level output quality. However, naively deploying speculative decoding at edge-cloud falls short in: (1) suboptimal edge draft LLM configurations can waste local computations and slow candidate token generation, impairing end-to-end speculative decoding throughput; (2) it is non-trivial to sustain high-performance speculative decoding in dynamic edge-cloud environments. Therefore, we propose ELIAS (Efficient LLM Inference via Adaptive Speculative Decoding) in collaborative edge-cloud. ELIAS learns the user-query pattern and the speculative decoding behavior on heterogeneous edge devices, based on which edge draft LLM deployment decisions are made by solving a per-edge optimization problem. Furthermore, ELIAS includes a distributed, workload-aware mechanism to tune the edge speculative decoding length at runtime with theoretically-provable close-to-optimal performance guarantees. Experimental results demonstrate that ELIAS improves speculative edge-cloud decoding throughput, reaching 1.48x speedup in different situations over key baselines.",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.DC",
+        "cs.NI",
+        "cs.PF"
+      ],
+      "url": "https://arxiv.org/abs/2612.13901",
+      "pdf_url": "https://arxiv.org/pdf/2612.13901",
+      "code_urls": [],
+      "comment": "Accepted for publication in the 46th IEEE International Conference on Computer Communications (IEEE INFOCOM 2027). Index Terms: Large language models, Speculative decoding, Edge-cloud collaboration, Adaptive optimization",
+      "journal_ref": "",
+      "topics": [
+        "decoding-reasoning"
+      ],
+      "first_seen": "2026-12-10"
+    },
     {
       "id": "2612.13607",
       "versioned_id": "2612.13607v1",
@@ -387,6 +1611,40 @@
       "first_seen": "2026-12-09"
     },
     {
+      "id": "2612.13790",
+      "versioned_id": "2612.13790v1",
+      "title": "BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores",
+      "authors": [
+        "Liang Qiao",
+        "Yue Dai",
+        "Jiali Zeng",
+        "Sen Zhang",
+        "Yi Zhang",
+        "Jun Shi",
+        "Hong An",
+        "Fandong Meng"
+      ],
+      "published": "2026-12-08T11:47:30Z",
+      "updated": "2026-12-08T11:47:30Z",
+      "abstract": "Low-bit Key-Value (KV) caches alleviate storage pressure in long-context LLM serving. NVFP4 pairs 4-bit payloads with hierarchical scales, but costly dequantization on Hopper can offset its bandwidth savings. We present BiTonic, an FP8 execution pipeline for efficient NVFP4 KV cache decoding on Hopper. It co-designs fixed-scale numerical preparation, online paged packing, and register-direct K reconstruction. Smoothing addresses reconstruction-range constraints, while layout-matched updates produce operands for cooperative DQ and attention computation without repacking existing cache entries. On NVIDIA H100 across 2K--128K contexts, BiTonic achieves geometric mean decoding speedups of 2.60$\\times$, 2.01$\\times$, 2.29$\\times$, and 2.54$\\times$ over BF16, FP8, INT4, and NVFP4 KV baselines, respectively, while retaining average accuracy close to BF16 KV on the evaluated tasks. Integrated into vLLM, it delivers 1.83--2.07$\\times$ peak end-to-end output-token throughput relative to BF16 KV.",
+      "arxiv_categories": [
+        "cs.AR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.13790",
+      "pdf_url": "https://arxiv.org/pdf/2612.13790",
+      "code_urls": [],
+      "comment": "",
+      "journal_ref": "",
+      "topics": [
+        "quantization",
+        "attention-kv-cache",
+        "llm-systems"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "2612.12969",
       "versioned_id": "2612.12969v1",
       "title": "SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking",
@@ -532,7 +1790,7 @@
     },
     {
       "id": "2612.12697",
-      "versioned_id": "2612.12697v1",
+      "versioned_id": "2612.12697v2",
       "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
       "authors": [
         "Dingcheng Zhen",
@@ -542,7 +1800,7 @@
         "Xinsheng Wang"
       ],
       "published": "2026-12-08T08:06:52Z",
-      "updated": "2026-12-08T08:06:52Z",
+      "updated": "2026-12-09T03:01:31Z",
       "abstract": "We present Loxi-Edit, a 1.3B four-step autoregressive diffusion model that replaces a performer in live video with the character in a single reference image while preserving the motion and scene. A key challenge is to faithfully follow the motion of each incoming frame while maintaining consistent character appearance across time, achieving real-time throughput under strict latency constraints. With Dual-Stream Asymmetric Attention, each frame query reads only the time-aligned latent from the driving stream. It also attends to the reference image, the first target frame as an attention sink, and a short window of target frames. The four denoising steps run in two pipeline stages on separate GPUs. With Stage-Local Forcing, both steps of each stage reuse the cleanest target history already in its local cache. The first step thus reads history one denoising step cleaner than its query without an extra forward pass or a cross-GPU cache transfer. Within Stage-Local Forcing, we introduce Cross-Timestep Fine-Tuning to learn this cross-timestep dependency before distillation, by jointly training on two copies of the same target sequence noised at the two timesteps of each stage. We synthesize paired training videos by animating two characters in the same scene using a shared source performance. On four RTX PRO 6000 GPUs, Loxi-Edit sustains 41 FPS at 480 x 832, with a mean steady-state latency of 397 ms per frame on a 24 fps input stream. It achieves the highest MLLM-Scores on the short- and long-video benchmarks: 4.397 and 4.372, respectively. In a blind study on 30 selected clips, its first-choice share among the three streaming methods is 64.4%",
       "arxiv_categories": [
         "cs.CV"
@@ -729,13 +1987,13 @@
     },
     {
       "id": "2612.12500",
-      "versioned_id": "2612.12500v1",
+      "versioned_id": "2612.12500v2",
       "title": "Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution",
       "authors": [
         "Rahul Chandelkar"
       ],
       "published": "2026-12-08T05:30:20Z",
-      "updated": "2026-12-08T05:30:20Z",
+      "updated": "2026-12-09T13:42:54Z",
       "abstract": "LLM decompiler refiners rewrite noisy static-decompiler pseudocode into cleaner C, yet models trained with supervised cross-entropy or sparse unit tests often fail agreement on verifier-tested behaviour, hallucinate symbols, and silently erase memory-safety vulnerabilities (Crash Absence). We introduce Rosetta, a 3.4B-active rank-32 LoRA family on Inkling-2-Mini (Rosetta, zero-thinking Rosetta-Fast, and an optional blind repair loop Rosetta-Repair on the same weights) trained over free Ghidra 12.2 inputs via four-stage reinforcement learning (GSPO, privileged-teacher Decomp-SDPO, and KL-anchored GSPO) on 5,908 tasks with no duplicate or near-duplicate rows detected by our audit. Every rollout is graded inside a bubblewrap sandbox by a four-gate verifier combining differential fuzzing, AddressSanitizer/UBSan, explicit Crash Parity, behaviour-gated readability, and AST anti-invention checks. On HumanEval-Decompile Track B, Rosetta's output passes the re-execution tests on 85.37% of stripped binaries, compared with 76.83% for the same backbone before post-training, using the same prompt and inference effort setting, while generating 62% fewer tokens. At higher effort, it achieves 86.59% re-execution on Track B and 81.09% exact agreement on differential fuzz tests across eight benchmarks (N = 1,481). On 454 out-of-distribution builds spanning 169 functions, it reaches 91.41%, a 3 74-point gain over the base model (paired, function-clustered 95% CI: 0.66-6.77 points), and yields 78/108 live ASan-verified PoCs under an independent Qwen3.8-27B security auditor (3.39x Raw Ghidra). With up to two rounds of repair using feedback from the binary, the same model reaches 90.48% across all eight benchmarks and 95.59% on the out-of-distribution builds without access to ground-truth signatures.",
       "arxiv_categories": [
         "cs.AI",
@@ -745,11 +2003,8 @@
       ],
       "url": "https://arxiv.org/abs/2612.12500",
       "pdf_url": "https://arxiv.org/pdf/2612.12500",
-      "code_urls": [
-        "https://github.com/HACKE-RC/rosetta",
-        "https://huggingface.co/rexion-ai/rosetta"
-      ],
-      "comment": "17 pages, 12 figures, 7 tables. Project page: https://rosetta.rcx86.me/ ; Code: https://github.com/HACKE-RC/rosetta ; Weights & Datasets: https://huggingface.co/rexion-ai/rosetta",
+      "code_urls": [],
+      "comment": "17 pages, 12 figures, 8 tables. v2: added uncapped open-weight thinking baselines on OOD-454 (DeepSeek-V4.1-Flash, DeepSeek-V4-Pro, GLM-5.4) and zero-shot raw assembly (asm -> C) transfer probe. Project page and code: https://rosetta.rcx86.me/",
       "journal_ref": "",
       "topics": [
         "efficient-training"
@@ -1028,7 +2283,7 @@
     },
     {
       "id": "2612.12225",
-      "versioned_id": "2612.12225v1",
+      "versioned_id": "2612.12225v2",
       "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
       "authors": [
         "Haoxiang Rao",
@@ -1046,7 +2301,7 @@
         "Daniel K. Du"
       ],
       "published": "2026-12-08T00:03:16Z",
-      "updated": "2026-12-08T00:03:16Z",
+      "updated": "2026-12-09T14:01:47Z",
       "abstract": "Despite recent progress in on-device image generation, supporting diverse generation and editing tasks while maintaining high visual quality remains challenging. We introduce DreamLite2, a compact Diffusion Transformer (DiT) that unifies text-to-image generation with instruction-guided single- and multi-image editing on mobile devices. DreamLite2 features a 0.39B-parameter hybrid DiT backbone that combines linear and full attention to balance computational efficiency and visual modeling capacity. A lightweight module further downsamples VAE latents to reduce per-step computation, yielding an overall spatial downsampling factor of $32\\times$ relative to the input image. For training, we first adopt progressive omni pretraining followed by supervised fine-tuning to establish complementary generation and editing capabilities. Task-specific post-training then refines a generation expert through on-policy distillation (OPD) from a strong server-side teacher and an editing expert through reinforcement learning. Their complementary capabilities are consolidated into a unified compact model through task-routed multi-teacher OPD. Finally, a two-stage step-distillation pipeline enables four-step, $1024 \\times 1024$ image generation and editing in under 3 seconds on an iPhone 17 Pro. Experiments show that DreamLite2 outperforms existing on-device models, delivering high-quality, versatile image generation and editing under mobile resource constraints.",
       "arxiv_categories": [
         "cs.CV"
@@ -1054,7 +2309,7 @@
       "url": "https://arxiv.org/abs/2612.12225",
       "pdf_url": "https://arxiv.org/pdf/2612.12225",
       "code_urls": [],
-      "comment": "",
+      "comment": "Project page: https://echrao.github.io/DreamLite2/",
       "journal_ref": "",
       "topics": [
         "distillation",
@@ -1529,7 +2784,7 @@
     },
     {
       "id": "2612.11580",
-      "versioned_id": "2612.11580v1",
+      "versioned_id": "2612.11580v2",
       "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
       "authors": [
         "Shigui Li",
@@ -1541,8 +2796,8 @@
         "Delu Zeng"
       ],
       "published": "2026-12-07T17:55:53Z",
-      "updated": "2026-12-07T17:55:53Z",
-      "abstract": "Flow Matching (FM) provides an efficient formulation for continuous-time generative modeling through deterministic transport. However, coarse ordinary differential equation (ODE) inference can suppress variation in the generated distribution when sampling is reduced to only a few steps. Stochastic differential equation (SDE) sampling offers a source of random fluctuations, but simply adding isotropic noise to a coarse update cannot generally restore the lost covariance. To improve few-step generation, we propose Self-Aligned Drift (SADrift), an inference-time framework that combines a velocity-history drift correction with local stochastic refinement. Specifically, SADrift forms the drift from the difference between the current velocity and a moving average of past predictions, and integrates it with Gaussian fluctuations through an exact local Ornstein--Uhlenbeck transition whose noise scale is calibrated from the model's response to previous sampling perturbations. For linear FM, we quantify the covariance omitted by a population Euler step and relate it to velocity changes along the flow. By accounting for stochastic history and calibration bias, we derive conditions for reducing the leading local covariance error. The refinement requires no retraining, external guidance models, or additional neural function evaluations (NFE). On ImageNet-256 with pretrained SiT-XL/2, SADrift reduces Euler FID from 8.35 to 3.82 at 10 NFE and achieves FID 2.00 with Heun2 at 20 steps. It also improves VBench temporal consistency scores on few-step video generation with a distilled Wan2.1 pipeline.",
+      "updated": "2026-12-09T08:14:06Z",
+      "abstract": "Flow Matching (FM) provides an efficient formulation for continuous-time generative modeling through deterministic transport. However, coarse ordinary differential equation (ODE) inference can suppress variation in the generated distribution when sampling is reduced to only a few steps. Stochastic differential equation (SDE) sampling offers a source of random fluctuations, but simply adding isotropic noise to a coarse update cannot generally restore the lost covariance. To improve few-step generation, we propose Self-Aligned Drift (SADrift), an inference-time framework that combines a velocity-history drift correction with local stochastic refinement. Specifically, SADrift forms the drift from the difference between the current velocity and a moving average of past predictions. It then integrates this drift with Gaussian fluctuations through an exact local Ornstein--Uhlenbeck transition, calibrating the noise scale from the model's response to previous sampling perturbations. For linear FM, we quantify the covariance omitted by a population Euler step and relate it to velocity changes along the flow. By accounting for stochastic history and calibration bias, we derive conditions for reducing the leading local covariance error. The refinement requires no retraining, external guidance models, or additional neural function evaluations (NFE). On ImageNet-256 with SiT-XL/2, SADrift cuts 10-NFE Euler FID from 8.35 to 3.82 and reaches 2.00 with 20-step Heun2 (vs.\\ 2.06 at 250 steps). It also improves VBench temporal consistency scores on few-step video generation with a distilled Wan2.1 pipeline.",
       "arxiv_categories": [
         "cs.LG",
         "cs.CV",
@@ -1671,7 +2926,7 @@
     },
     {
       "id": "2612.11333",
-      "versioned_id": "2612.11333v1",
+      "versioned_id": "2612.11333v2",
       "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
       "authors": [
         "Hongbo Liu",
@@ -1688,7 +2943,7 @@
         "Shengjie Zhao"
       ],
       "published": "2026-12-07T15:45:40Z",
-      "updated": "2026-12-07T15:45:40Z",
+      "updated": "2026-12-09T07:13:48Z",
       "abstract": "Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving rapidly with their iterative advancements. However, their performance in streaming video interaction has noticeably stagnated. We attribute this discrepancy to two major gaps. First, the temporal scope required by a streaming query frequently misaligns with the global context assumed in offline settings; we define this as Intent Mismatch. Second, offline-trained models inherently lack the ability to remain silent when appropriate; we define this as Proactive Mismatch. To bridge both gaps, we first introduce StreamAgent, a training-free agentic framework that guides offline MLLMs to focus on current frames before retrieving earlier evidence on demand, and to actively control when to respond. While StreamAgent brings broad gains without training, its multi-step pipeline requires extra computation and remains susceptible to errors in intermediate frame selection and response filtering. To address this, we propose StreamAPD, a single-stage, self-supervised agentic policy distillation paradigm. By using StreamAgent built on the same base model as a teacher, StreamAPD internalizes this multi-step behavior directly into the model weights for end-to-end inference. Experiments across nine streaming benchmarks and three MLLM backbones show that StreamAPD matches or surpasses StreamAgent and existing online MLLMs while preserving the models' offline video understanding capabilities, achieving broad and substantial gains across streaming perception, memory, and proactive interaction (e.g., up to +13.13 points in Overall score and +28.40 points on StreamingBench Proactive).",
       "arxiv_categories": [
         "cs.CV"
@@ -2297,14 +3552,14 @@
     },
     {
       "id": "2612.10488",
-      "versioned_id": "2612.10488v1",
+      "versioned_id": "2612.10488v2",
       "title": "Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers",
       "authors": [
         "Jiawei Xin",
         "Minjie Chen"
       ],
       "published": "2026-12-07T07:21:24Z",
-      "updated": "2026-12-07T07:21:24Z",
+      "updated": "2026-12-09T05:19:16Z",
       "abstract": "Domain-specific distillation often regenerates a teacher's answers with a stronger model, reporting the resulting score gains as capability gains. We show that this interpretation can be misleading. Using a full-data 2x2x2 provenance ablation (SFT background x chain-of-thought source x final-answer source; 8 cells, 7,999 training rows each) on Qwen3.5-9B, with 64,000 generations scored by four LLM judges, two of which produced the training corpora (249,200 valid judgments), we find that the gain is driven primarily by output format rather than reasoning capability. Regenerated answers contain markdown in 97.0% of training rows versus 0.0% for original answers; students inherit this deterministically (95.9-98.1% vs. 0.0% in thinking mode). A classifier recovers the answer source with AUC 1.000 after removing length and 0.999 on a length-matched subsample, so the fingerprint is format, not verbosity. Crucially, the effect is invariant to question type: it is as large on factoid questions requiring no reasoning as on reasoning questions, and it vanishes entirely without thinking. A direct intervention confirms the mechanism: stripping markdown markers while preserving every character of prose collapses one judge's measured effect from +0.192 to +0.005, while two other judges are essentially unaffected. By scoring dimension, the gain is largest on completeness and professionalism and smallest on faithfulness, where the corpus producer reports five times the others' effect; claim-level verification confirms a modest factual-grounding gain independent of formatting. We conclude with a reporting protocol: stratify by question type and decoding mode, report answer length and formatting, and avoid relying on a single judge from the model family that produced the distillation data.",
       "arxiv_categories": [
         "cs.CL",
@@ -2313,8 +3568,10 @@
       ],
       "url": "https://arxiv.org/abs/2612.10488",
       "pdf_url": "https://arxiv.org/pdf/2612.10488",
-      "code_urls": [],
-      "comment": "16 pages, 4 figures, 12 tables. Code, LoRA adapters and judge records will be released on Zenodo (DOI forthcoming)",
+      "code_urls": [
+        "https://github.com/SanQing-justsoso/style-not-capability"
+      ],
+      "comment": "16 pages, 4 figures, 12 tables. Code and data: https://github.com/SanQing-justsoso/style-not-capability",
       "journal_ref": "",
       "topics": [
         "distillation"
@@ -2412,7 +3669,7 @@
     },
     {
       "id": "2612.10402",
-      "versioned_id": "2612.10402v1",
+      "versioned_id": "2612.10402v2",
       "title": "PaCoLA: Guiding Low-Rank Adaptation with Paired-Prototype Completion for Visual Recognition with Missing Modalities",
       "authors": [
         "Yuqi Ji",
@@ -2426,7 +3683,7 @@
         "Sicheng Zhao"
       ],
       "published": "2026-12-07T06:03:27Z",
-      "updated": "2026-12-07T06:03:27Z",
+      "updated": "2026-12-09T12:54:53Z",
       "abstract": "Pretrained vision-language models (VLMs) align images and text within a shared feature space to exploit complementary cues, yet their downstream recognition performance degrades under missing-modality conditions in real-world scenarios. Although existing methods encode cross-modal knowledge into shared reconstruction or adaptation parameters, they rarely retain paired correspondences from complete-modality samples for sample-adaptive recovery. To address this limitation, we propose PaCoLA, a low-rank adaptation framework that leverages paired prototypes for missing-modality recognition. The Complete-to-Missing Prototype Bank (C2MPB) first clusters complete-modality samples into paired visual-textual prototypes to preserve diverse local correspondences. The missing-modality samples then retrieve relevant prototype pairs and aggregate their counterpart prototypes for sample-adaptive modality completion. To preserve recognition consistency after modality completion, Counterfactual Modality Calibration (CMC) constructs artificial missing cases and calibrates their completed predictions through original-prediction consistency and ground-truth supervision. Shared-Specific Branch Decoupling (SSBD) further leverages retrieval similarities to promote semantic compactness in modality-shared responses while decoupling them from modality-specific ones, clarifying branch roles and enabling more effective use of the low-rank adaptation space. Extensive experiments on three representative datasets under diverse missing-modality settings demonstrate the effectiveness of PaCoLA. The code is available at https://github.com/Jandsome/PaCoLA.",
       "arxiv_categories": [
         "cs.CV"
@@ -3327,7 +4584,7 @@
     },
     {
       "id": "2612.08889",
-      "versioned_id": "2612.08889v2",
+      "versioned_id": "2612.08889v3",
       "title": "Register Tokens as Content-Independent References for Visual Token Compression in Multimodal LLMs",
       "authors": [
         "Nihao Niu",
@@ -3337,8 +4594,8 @@
         "Ke Xu"
       ],
       "published": "2026-12-05T13:31:02Z",
-      "updated": "2026-12-08T02:57:12Z",
-      "abstract": "Multimodal large language models encode images into hundreds to thousands of visual tokens, and inference cost forces aggressive compression. Importance scorers, heuristic or learnable, rely on statistics among the visual tokens themselves, so a token is kept when it resembles the majority. We term this limitation scoring-stage context blindness and propose Register-Guided Context Scoring, which evaluates every token against an external reference frame. A small set of content-independent register tokens joins the scorer's attention, and each token reads its relevance against every register. Per-token adaptive gating turns the signals into a bounded multiplicative modulation that refines the base ranking. In a controlled anchor study, content-derived summaries such as average or attention pooling duplicate what the scorer already aggregates and, at tight budgets, do not exceed a control that keeps the gating but receives no anchor signal. Over three training seeds, the gating carries the tight-budget gain; what the registers contribute is independence from image content rather than learned content, and their embeddings remain at random initialization throughout training. On Qwen2.5-VL-7B our scorer reaches 81.4% average retention at a 5% budget and 90.6% at 10% with up to 2.23 times prefill speedup, surpassing all compared training-free and learnable methods. The gains concentrate under such aggressive compression; at a 20% budget our scorer is on par with the strongest alternative. Score concentration yields a zero-cost adaptive budget, and the gains transfer across architectures to LLaVA-OneVision-1.5-8B, with an extension to video understanding on MVBench.",
+      "updated": "2026-12-09T12:36:34Z",
+      "abstract": "Multimodal large language models encode images into hundreds to thousands of visual tokens, and inference cost forces aggressive compression. Importance scorers, heuristic or learnable, rely on statistics among the visual tokens themselves, so a token is kept when it resembles the majority. We term this limitation scoring-stage context blindness and propose Register-Guided Context Scoring, which evaluates every token against an external reference frame. A small set of content-independent register tokens joins the scorer's attention, and each token reads its relevance against every register. Per-token adaptive gating turns the signals into a bounded multiplicative modulation that refines the base ranking. In a controlled anchor study, content-derived summaries such as average or attention pooling duplicate what the scorer already aggregates and, at tight budgets, do not exceed a control that keeps the gating but receives no anchor signal. Over three training seeds, the gating carries the tight-budget gain; what the registers contribute is independence from image content rather than learned content, and their embeddings remain close to their random initialization. On Qwen2.5-VL-7B our scorer reaches 81.4% average retention at a 5% budget and 90.6% at 10% with up to 2.23 times prefill speedup, surpassing all compared training-free and learnable methods. The gains concentrate under such aggressive compression; at a 20% budget our scorer is on par with the strongest alternative. Score concentration yields a zero-cost adaptive budget, and the gains transfer across architectures to LLaVA-OneVision-1.5-8B, with an extension to video understanding on MVBench.",
       "arxiv_categories": [
         "cs.CV",
         "cs.LG"
@@ -3539,25 +4796,25 @@
     },
     {
       "id": "2612.08581",
-      "versioned_id": "2612.08581v1",
+      "versioned_id": "2612.08581v2",
       "title": "EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation",
       "authors": [
         "Dake Zhong",
         "Choo Sin Wai",
         "Jingye Zhang",
-        "Zhifang Liu",
-        "Siyao Xiao",
         "Zirong Ding",
-        "Yuhong Zhang",
-        "Kangjie Chen",
-        "Dongbin Zhang",
         "Guorui Song",
         "Guocun Wang",
-        "Peng Jiao",
+        "Luyuan Zhang",
+        "Kangjie Chen",
+        "Minghao Yang",
+        "Siyao Xiao",
+        "Yuhong Zhang",
+        "Zhifang Liu",
         "Haoqian Wang"
       ],
       "published": "2026-12-05T05:13:52Z",
-      "updated": "2026-12-05T05:13:52Z",
+      "updated": "2026-12-09T06:54:35Z",
       "abstract": "World Action Models (WAMs) built on pretrained video generation models inherit strong physical priors, and usually outperform Vision-Language-Action (VLA) models on hard bimanual manipulation tasks. However, the full-depth video backbone occupies a large amount of memory, and even after a single forward, most of the remaining latency comes from the iterative denoising of the action decoder, which makes deployment on low-cost edge devices almost impossible. To address these problems, EdgeWAM revisits the necessary video backbone depth for action generation tasks and keeps only the shallow backbone blocks. Then EdgeWAM reads every retained block with grouped dynamic layer mixing, which shares the projection, attention and normalization of adjacent blocks, so that the action-relevant representations of all remaining layers are effec?tively extracted for action decoding. Spatial perception is strengthened by a training-only supervision on a pseudoRGB pointmap of the current frame, adding neither parameters nor inference cost. A kinematics-aware one-step decoder then replaces the ActionDiT and generates the whole action chunk in a single forward pass, with a forward kinematics pose loss that alleviates the isotropy of the joint-space supervision. EdgeWAM reaches 80.4% average success on RoboTwin 2.0 C2C, 98.9% on LIBERO and 73.6% on LIBERO-Plus. Notably, EdgeWAM performs real-world bimanual manipulation on a Jetson Orin NX at 122.0 ms per chunk with 6.0 GB of memory, 8.6x faster than π0.5.",
       "arxiv_categories": [
         "cs.RO",
@@ -3576,7 +4833,7 @@
     },
     {
       "id": "2612.08478",
-      "versioned_id": "2612.08478v1",
+      "versioned_id": "2612.08478v2",
       "title": "SimpleFold2: Efficient Biomolecular Co-folding with Transformers",
       "authors": [
         "Yuyang Wang",
@@ -3585,7 +4842,7 @@
         "Miguel Angel Bautista"
       ],
       "published": "2026-12-05T01:55:44Z",
-      "updated": "2026-12-05T01:55:44Z",
+      "updated": "2026-12-08T19:25:52Z",
       "abstract": "Biomolecular co-folding models jointly predict the 3D atomic structure of systems where a protein interacts with other proteins, ligands, and nucleic acids. Most modern co-folding models build on the AlphaFold architecture, which designed bespoke components like pair representations, triangle updates, and deep MSA encodings. In this work, we ask if co-folding models require these domain specific components or can instead be designed as general purpose generative models. We introduce SimpleFold2, a flow matching model for co-folding built exclusively using general purpose transformer blocks. Similar to text-to-image generation, we use pre-trained protein language models (pLMs) to embed sequence information, and its structure generator does not incorporate triangle updates, template stacks, recycling, or equivariant modules. Because every layer in its generator is ordinary attention or an MLP, it inherits the compute efficiency of modern transformer architectures. We scale SimpleFold2 to 3B parameters and demonstrate strong performance on protein-ligand co-folding and competitive performance on monomers. We then show how the efficiency of SimpleFold2 leads to strong test-time scaling behavior. Overall, SimpleFold2's architecture is highly efficient on modern hardware: SimpleFold2 requires 0.3x the memory of AlphaFold-style models, runs 10x faster for 1700-residue complexes, and can predict the structure of a 4960-token complex on a single NVIDIA H100 GPU in 42s per sample using 46GB of memory including its pLMs, a task well beyond most comparable methods.",
       "arxiv_categories": [
         "cs.LG"
@@ -4965,7 +6222,7 @@
     },
     {
       "id": "2612.05921",
-      "versioned_id": "2612.05921v1",
+      "versioned_id": "2612.05921v2",
       "title": "XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving",
       "authors": [
         "Donghua Jiang",
@@ -4976,7 +6233,7 @@
         "Jianchen Zhu"
       ],
       "published": "2026-12-03T15:31:39Z",
-      "updated": "2026-12-03T15:31:39Z",
+      "updated": "2026-12-09T07:09:14Z",
       "abstract": "Native sparse attention reduces per-step computation and KV reads, yet still retains the full KV history, exhausting GPU HBM before long-context decoding saturates compute. Existing offloaders adopt a host-backed multi-tier KV cache (GPU-as-Cache) in which GPU-cached entries duplicate host DRAM copies. As modern GPU HBM approaches host DRAM capacity, this paradigm cannot convert growing HBM into runtime KV capacity, lacks HBM hardware scalability, and lets offloading overhead erode or degrade throughput. We present XPool, a zero-redundancy, near-zero-overhead multi-tier KV pool (GPU-as-Capacity) for prefill-decode (PD) disaggregated sparse-attention serving. By storing each main KV entry in one tier at steady state, XPool expands distinct main KV capacity from C to C + G with linear HBM scalability. To keep the resulting bidirectional writeback-recall chain off the critical path, XPool pairs an in-graph Token-Level KV Manager (prefill-heat placement, bucket-based eviction, MoE-window exchange on index-sharing layers, and local resolution-attention fusion on index-computing layers) with a PCIe Manager (pause-gated, chunked, dual-stream ingestion isolating urgent writebacks while RDMA continues). On an eight-GPU server node with HY4 and DeepSeek-V3.2, XPool delivers up to 3.44x active decode batch size and 62.6% higher throughput over same-engine GPU-only serving, up to 1.46x concurrency and 2.51x throughput over SGLang + HiSparse, and 14% higher throughput from PCIe Manager.",
       "arxiv_categories": [
         "cs.DC"
@@ -4984,7 +6241,7 @@
       "url": "https://arxiv.org/abs/2612.05921",
       "pdf_url": "https://arxiv.org/pdf/2612.05921",
       "code_urls": [],
-      "comment": "15 pages, 12 figures",
+      "comment": "15 pages, 12 figures; corrected typos in author names",
       "journal_ref": "",
       "topics": [
         "attention-kv-cache",
@@ -5608,7 +6865,7 @@
     },
     {
       "id": "2612.05200",
-      "versioned_id": "2612.05200v1",
+      "versioned_id": "2612.05200v2",
       "title": "SLED-LoRA: Streaming LoRA Expert Discovery for Metadata-Free Continual Adaptation of Large Language Models",
       "authors": [
         "Shuquan Man",
@@ -5618,7 +6875,7 @@
         "Huiping Zhuang"
       ],
       "published": "2026-12-03T08:09:44Z",
-      "updated": "2026-12-03T08:09:44Z",
+      "updated": "2026-12-09T04:09:43Z",
       "abstract": "Large language models deployed in changing environments must continually adapt to data from evolving domains and semantic regions. Multi-LoRA systems provide a modular solution by assigning different data regions to specialized adapters. Existing approaches typically assume predefined task partitions, expert libraries, or supervised routing signals, which are unavailable when continual streams lack task and class metadata. Conventional continual-learning protocols often impose explicit task boundaries and abrupt task switches, making them poorly suited to mixed metadata-free streams. To enable controlled evaluation, we introduce Block-Transition Dirichlet Without-Replacement (BTD-WR), which reorganizes examples from static benchmarks into phase-ordered streams whose semantic composition evolves through gradual block transitions, stochastic within-phase mixtures, and without-replacement sampling. We propose SLED-LoRA, a streaming LoRA expert framework centered on Residual-MDL Expert Discovery (R-MED). R-MED reuses experts whose coverage regions contain incoming representations and opens a new expert only when a residual group satisfies the minimum-size and MDL-based opening criteria. Each sample has one primary expert that updates expert geometry; ambiguous boundary samples also train neighboring adapters without updating their centers or radii. The same geometry is reused for non-parametric routing. Experiments show that SLED-LoRA achieves the highest metadata-free accuracy under gradual mixed streams across three backbones and all four Qwen3 scales, and outperforms the strongest baselines in both class-incremental and joint settings without using class metadata. Code is available at https://github.com/ManFenn/SLED-LoRA.",
       "arxiv_categories": [
         "cs.AI"

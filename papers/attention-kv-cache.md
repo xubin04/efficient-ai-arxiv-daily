@@ -4,13 +4,24 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-418 papers · newest submission first
+429 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-09 | **Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training**<br><sub>Zhuoru Ma, Jiahao Zhang, Chuijing Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15211) · [PDF](https://arxiv.org/pdf/2612.15211) |
+| 2026-12-09 | **UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**<br><sub>Jiazhi Mi, Zicong Hong, Jian Lin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15197) · [PDF](https://arxiv.org/pdf/2612.15197) |
+| 2026-12-09 | **REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models**<br><sub>Minyoung Lee, Ki-Seok Chung</sub> | [arXiv](https://arxiv.org/abs/2612.14464) · [PDF](https://arxiv.org/pdf/2612.14464) · [Code](https://github.com/lmo970901/REFILL) |
+| 2026-12-09 | **Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration**<br><sub>Chenxuan Yao, Hua Cheng, Mingqi Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14422) · [PDF](https://arxiv.org/pdf/2612.14422) |
+| 2026-12-09 | **Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse**<br><sub>Karthik Namboori, Agrim Bari, Dhruv Deshmukh et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14344) · [PDF](https://arxiv.org/pdf/2612.14344) |
+| 2026-12-09 | **AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference**<br><sub>Quan Li, Qimei Cui, Xinchen Lyu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14279) · [PDF](https://arxiv.org/pdf/2612.14279) · [Code](https://github.com/GGnhbd/AtFree) |
+| 2026-12-09 | **Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models**<br><sub>Xiaojian Zhang, Shaoxu Song, Jianmin Wang</sub> | [arXiv](https://arxiv.org/abs/2612.14237) · [PDF](https://arxiv.org/pdf/2612.14237) |
+| 2026-12-09 | **QUASAR: Query-Adaptive Sparse Attention with Recovery for Video Generation**<br><sub>Jingru Li, Gaojun Li, Zhi Chen</sub> | [arXiv](https://arxiv.org/abs/2612.14231) · [PDF](https://arxiv.org/pdf/2612.14231) |
+| 2026-12-08 | **BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts**<br><sub>Yu Mao</sub> | [arXiv](https://arxiv.org/abs/2612.14014) · [PDF](https://arxiv.org/pdf/2612.14014) · [Code](https://github.com/mynotwo/bitexact-llm) |
+| 2026-12-08 | **Understanding the Effectiveness and Limitations of Resource-Aware Routing in LLM Serving**<br><sub>Srinivasan Subramanian</sub> | [arXiv](https://arxiv.org/abs/2612.13943) · [PDF](https://arxiv.org/pdf/2612.13943) |
 | 2026-12-08 | **TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale**<br><sub>Dongha Yoon, Junesoo Kang, Younghoon Min et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13607) · [PDF](https://arxiv.org/pdf/2612.13607) |
 | 2026-12-08 | **Improving Hybrid Attention for Efficient Autoregressive Video Generation**<br><sub>Liuzhou Zhang, Disen Lan, Harold Haodong Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13428) · [PDF](https://arxiv.org/pdf/2612.13428) |
 | 2026-12-08 | **Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3**<br><sub>Zhonghao Dai, Yunfeng Wu, Songhua Liu</sub> | [arXiv](https://arxiv.org/abs/2612.13358) · [PDF](https://arxiv.org/pdf/2612.13358) |
+| 2026-12-08 | **BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores**<br><sub>Liang Qiao, Yue Dai, Jiali Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13790) · [PDF](https://arxiv.org/pdf/2612.13790) |
 | 2026-12-08 | **A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs**<br><sub>Guowei Zhu</sub> | [arXiv](https://arxiv.org/abs/2612.12722) · [PDF](https://arxiv.org/pdf/2612.12722) |
 | 2026-12-08 | **Recoverable Context Compression for Long-Horizon LLM Agents**<br><sub>Sungyeon Kim, Kevin Cheang, Murali Krishna Ramanathan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12493) · [PDF](https://arxiv.org/pdf/2612.12493) |
 | 2026-12-08 | **StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation**<br><sub>Qirui Chen, Lunjie Zhu, Yumeng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12344) · [PDF](https://arxiv.org/pdf/2612.12344) |

@@ -4,11 +4,13 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-387 papers · newest submission first
+389 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-09 | **FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs**<br><sub>Swastik Bhattacharya, Dipali Jain, Amisha Srivastava et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15379) · [PDF](https://arxiv.org/pdf/2612.15379) |
 | 2026-12-08 | **Trajectory-Aware Precision Scheduling for FP4 Attention in Video Diffusion Transformers**<br><sub>Jingru Li, Zhi Chen</sub> | [arXiv](https://arxiv.org/abs/2612.13017) · [PDF](https://arxiv.org/pdf/2612.13017) |
+| 2026-12-08 | **BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores**<br><sub>Liang Qiao, Yue Dai, Jiali Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13790) · [PDF](https://arxiv.org/pdf/2612.13790) |
 | 2026-12-08 | **Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving**<br><sub>Jeffrey T. H. Wong, Cheng Zhang, Wayne Luk et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12957) · [PDF](https://arxiv.org/pdf/2612.12957) |
 | 2026-12-08 | **Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents**<br><sub>Hemanth HM</sub> | [arXiv](https://arxiv.org/abs/2612.12523) · [PDF](https://arxiv.org/pdf/2612.12523) |
 | 2026-12-08 | **GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents**<br><sub>Pengfeng Song, Yanan Gao</sub> | [arXiv](https://arxiv.org/abs/2612.12439) · [PDF](https://arxiv.org/pdf/2612.12439) · [Code](https://github.com/sungkites/GuardMem) |

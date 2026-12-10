@@ -4,14 +4,30 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-436 papers · newest submission first
+452 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-09 | **MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design**<br><sub>Yongjun He, Boran Han, Annan Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15467) · [PDF](https://arxiv.org/pdf/2612.15467) |
+| 2026-12-09 | **UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**<br><sub>Jiazhi Mi, Zicong Hong, Jian Lin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15197) · [PDF](https://arxiv.org/pdf/2612.15197) |
+| 2026-12-09 | **Poppins: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compressio**<br><sub>Tiancheng Hu, Zijing Xu, Yilong Luo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15109) · [PDF](https://arxiv.org/pdf/2612.15109) |
+| 2026-12-09 | **LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models**<br><sub>Zhaoxu Ding, Yuan Hua, Zhijie Jian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15005) · [PDF](https://arxiv.org/pdf/2612.15005) |
+| 2026-12-09 | **Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving**<br><sub>Tiancheng Zhang, Yunfeng Zhao, Cheng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14893) · [PDF](https://arxiv.org/pdf/2612.14893) |
+| 2026-12-09 | **Ferry: Coordinated Expert Movement in Lossless Batched MoE Offloading**<br><sub>Lingtao Tang, Tiancheng Fei, Gaoqiang Ji et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14885) · [PDF](https://arxiv.org/pdf/2612.14885) |
+| 2026-12-09 | **Pylon: Exploiting Video Codec Structure for Efficient Agentic Video Analytics**<br><sub>Wenyan Chen, Yulin Zou, Francisco Romero et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14823) · [PDF](https://arxiv.org/pdf/2612.14823) |
+| 2026-12-09 | **Clasp: Communication-Layer Address-Stable Pooling for Colocated RL Post-Training**<br><sub>Ziqian Liu, Xuan Zhang, Zhaoyi Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14743) · [PDF](https://arxiv.org/pdf/2612.14743) |
+| 2026-12-09 | **Jumpin&#x27; Jack Flash: Enabling Long-context Decoding at Scale with ASU**<br><sub>Chenxuan Yao, Longfei Luo, Erci Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14543) · [PDF](https://arxiv.org/pdf/2612.14543) |
+| 2026-12-09 | **TimelyRT: Compiling LLM Serving Engines with Explicit Time**<br><sub>Zhuohang Bian, Xuxiao Yang, Zhuoran Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14413) · [PDF](https://arxiv.org/pdf/2612.14413) |
+| 2026-12-09 | **CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving**<br><sub>Yanhang Shi, Jian Li, Yong Liu</sub> | [arXiv](https://arxiv.org/abs/2612.14381) · [PDF](https://arxiv.org/pdf/2612.14381) |
+| 2026-12-09 | **Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse**<br><sub>Karthik Namboori, Agrim Bari, Dhruv Deshmukh et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14344) · [PDF](https://arxiv.org/pdf/2612.14344) |
+| 2026-12-09 | **Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks**<br><sub>Khalid Shaikh</sub> | [arXiv](https://arxiv.org/abs/2612.14239) · [PDF](https://arxiv.org/pdf/2612.14239) |
+| 2026-12-08 | **BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts**<br><sub>Yu Mao</sub> | [arXiv](https://arxiv.org/abs/2612.14014) · [PDF](https://arxiv.org/pdf/2612.14014) · [Code](https://github.com/mynotwo/bitexact-llm) |
+| 2026-12-08 | **Understanding the Effectiveness and Limitations of Resource-Aware Routing in LLM Serving**<br><sub>Srinivasan Subramanian</sub> | [arXiv](https://arxiv.org/abs/2612.13943) · [PDF](https://arxiv.org/pdf/2612.13943) |
 | 2026-12-08 | **TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale**<br><sub>Dongha Yoon, Junesoo Kang, Younghoon Min et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13607) · [PDF](https://arxiv.org/pdf/2612.13607) |
 | 2026-12-08 | **Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings**<br><sub>David Tarjan</sub> | [arXiv](https://arxiv.org/abs/2612.13575) · [PDF](https://arxiv.org/pdf/2612.13575) |
 | 2026-12-08 | **dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving**<br><sub>Mona Moghadampanah, Adib Rezaei Shahmirzadi, Farhana Amin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13541) · [PDF](https://arxiv.org/pdf/2612.13541) |
 | 2026-12-08 | **OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams**<br><sub>Jianxin Zhao, Mohammad Khoshkdahan, Jiawen Meng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13518) · [PDF](https://arxiv.org/pdf/2612.13518) |
+| 2026-12-08 | **BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores**<br><sub>Liang Qiao, Yue Dai, Jiali Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13790) · [PDF](https://arxiv.org/pdf/2612.13790) |
 | 2026-12-08 | **Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving**<br><sub>Jeffrey T. H. Wong, Cheng Zhang, Wayne Luk et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12957) · [PDF](https://arxiv.org/pdf/2612.12957) |
 | 2026-12-07 | **Rearchitecting the KV Cache for On-CPU LLM Serving**<br><sub>Gyuyeong Kim, Soobin Cho</sub> | [arXiv](https://arxiv.org/abs/2612.12029) · [PDF](https://arxiv.org/pdf/2612.12029) · [Code](https://github.com/GyuyeongKim/TileKV-public) |
 | 2026-12-07 | **FlashMEM: Bridging Agent Memory and Efficient LLM Inference**<br><sub>Huanming Shen, Mengyao Xu, Jiahao Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11982) · [PDF](https://arxiv.org/pdf/2612.11982) · [Code](https://github.com/kvcache-ai/FlashMEM) |

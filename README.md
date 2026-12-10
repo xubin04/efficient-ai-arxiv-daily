@@ -8,7 +8,7 @@
 
 **[Browse & search papers ↗](https://xubin04.github.io/efficient-ai-arxiv-daily/)** · [Atom feed](https://xubin04.github.io/efficient-ai-arxiv-daily/feed.xml) · [Search configuration](config.json) · [All paper metadata](data/papers.json)
 
-Last successful scan: **2026-12-09 20:51 CST** · **2528 unique papers** · Newest submission: **2026-12-08**
+Last successful scan: **2026-12-10 23:25 CST** · **2570 unique papers** · Newest submission: **2026-12-09**
 
 > Dates below are original arXiv submission dates. The scan time is shown separately. A paper can belong to multiple topics; topic counts overlap.
 
@@ -16,54 +16,56 @@ Last successful scan: **2026-12-09 20:51 CST** · **2528 unique papers** · Newe
 
 | Topic | Scope | Papers |
 |:---|:---|---:|
-| [Quantization & Low Precision](#quantization) | 量化、低比特推理与低精度训练 | 387 |
-| [Pruning & Sparsity](#pruning) | 模型剪枝、结构化稀疏与 Token 压缩 | 372 |
-| [Distillation & Few-Step Generation](#distillation) | 知识蒸馏、分布匹配与少步/单步生成 | 758 |
-| [Efficient Training & Fine-Tuning](#efficient-training) | LoRA/PEFT、显存优化与高效训练 | 268 |
-| [Efficient Attention & KV Cache](#attention-kv-cache) | 高效 Attention、长上下文与 KV Cache 压缩 | 418 |
-| [Speculative Decoding & Efficient Reasoning](#decoding-reasoning) | 推测解码、并行解码与推理预算优化 | 235 |
-| [LLM Serving & Systems](#llm-systems) | LLM 推理服务、调度、卸载与分布式系统 | 436 |
+| [Quantization & Low Precision](#quantization) | 量化、低比特推理与低精度训练 | 389 |
+| [Pruning & Sparsity](#pruning) | 模型剪枝、结构化稀疏与 Token 压缩 | 377 |
+| [Distillation & Few-Step Generation](#distillation) | 知识蒸馏、分布匹配与少步/单步生成 | 768 |
+| [Efficient Training & Fine-Tuning](#efficient-training) | LoRA/PEFT、显存优化与高效训练 | 271 |
+| [Efficient Attention & KV Cache](#attention-kv-cache) | 高效 Attention、长上下文与 KV Cache 压缩 | 429 |
+| [Speculative Decoding & Efficient Reasoning](#decoding-reasoning) | 推测解码、并行解码与推理预算优化 | 239 |
+| [LLM Serving & Systems](#llm-systems) | LLM 推理服务、调度、卸载与分布式系统 | 452 |
 | [Diffusion Caching & Acceleration](#diffusion-acceleration) | 扩散模型/DiT 的特征缓存、复用与采样加速 | 213 |
-| [Efficient Image & Video Generation](#visual-generation) | 图像/视频生成的计算、显存与延迟优化 | 394 |
+| [Efficient Image & Video Generation](#visual-generation) | 图像/视频生成的计算、显存与延迟优化 | 401 |
 
-## Newly indexed · 2026-12-09
+## Newly indexed · 2026-12-10
 
 These papers were first added to this repository today. The initial import includes older papers within the backfill window.
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
-| 2026-12-08 | **TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale**<br><sub>Dongha Yoon, Junesoo Kang, Younghoon Min et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13607) · [PDF](https://arxiv.org/pdf/2612.13607) |
-| 2026-12-08 | **Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings**<br><sub>David Tarjan</sub> | [arXiv](https://arxiv.org/abs/2612.13575) · [PDF](https://arxiv.org/pdf/2612.13575) |
-| 2026-12-08 | **WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization**<br><sub>Ravi Kiran Chikkala, Jemsungba Walling, Lennart Keller et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13565) · [PDF](https://arxiv.org/pdf/2612.13565) · [Code](https://github.com/formallinguist/Icon_2026) |
-| 2026-12-08 | **Recovery, Transfer and Forgetting with On-Policy Distillation**<br><sub>Ashutosh Adhikari, Florian Strub, Tom Hosking</sub> | [arXiv](https://arxiv.org/abs/2612.13544) · [PDF](https://arxiv.org/pdf/2612.13544) |
-| 2026-12-08 | **dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving**<br><sub>Mona Moghadampanah, Adib Rezaei Shahmirzadi, Farhana Amin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13541) · [PDF](https://arxiv.org/pdf/2612.13541) |
-| 2026-12-08 | **OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams**<br><sub>Jianxin Zhao, Mohammad Khoshkdahan, Jiawen Meng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13518) · [PDF](https://arxiv.org/pdf/2612.13518) |
-| 2026-12-08 | **Improving Hybrid Attention for Efficient Autoregressive Video Generation**<br><sub>Liuzhou Zhang, Disen Lan, Harold Haodong Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13428) · [PDF](https://arxiv.org/pdf/2612.13428) |
-| 2026-12-08 | **Scaling Looped Language Models: Regularization and Efficiency in Depth**<br><sub>Boyi Zeng, Jianyu Wei, Bo Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13385) · [PDF](https://arxiv.org/pdf/2612.13385) |
-| 2026-12-08 | **Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3**<br><sub>Zhonghao Dai, Yunfeng Wu, Songhua Liu</sub> | [arXiv](https://arxiv.org/abs/2612.13358) · [PDF](https://arxiv.org/pdf/2612.13358) |
-| 2026-12-08 | **Mathematics as a Search Space: Discovering Algorithms for Visual Token Reduction**<br><sub>Jun Ling, Xuzheng Yang, Meiling Tao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13312) · [PDF](https://arxiv.org/pdf/2612.13312) · [Code](https://github.com/newLLing/AI-Math-AI) |
-| 2026-12-08 | **Trajectory-Aware Precision Scheduling for FP4 Attention in Video Diffusion Transformers**<br><sub>Jingru Li, Zhi Chen</sub> | [arXiv](https://arxiv.org/abs/2612.13017) · [PDF](https://arxiv.org/pdf/2612.13017) |
-| 2026-12-08 | **HS-CVR: Test-Time Scaling with World Models for Spatial Reasoning**<br><sub>Jiaqi Wei, Long Qian, Bingke Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13006) · [PDF](https://arxiv.org/pdf/2612.13006) |
-| 2026-12-08 | **SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking**<br><sub>Yichen Sun, Qirui Liu, Yan Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12969) · [PDF](https://arxiv.org/pdf/2612.12969) |
-| 2026-12-08 | **Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving**<br><sub>Jeffrey T. H. Wong, Cheng Zhang, Wayne Luk et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12957) · [PDF](https://arxiv.org/pdf/2612.12957) |
-| 2026-12-08 | **Poisson-Kernel Attention Initialization for Sparse MoE Pretraining**<br><sub>Jiang Wu, Yutong Song, Hongbo Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12933) · [PDF](https://arxiv.org/pdf/2612.12933) |
-| 2026-12-08 | **Unifying Trajectory and Distribution Supervision for Efficient Two-Step Diffusion Generation**<br><sub>Zhijun Song, Yinbo Liu, Peng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12794) · [PDF](https://arxiv.org/pdf/2612.12794) · [Code](https://github.com/PixCtrol/StepBridge) |
-| 2026-12-08 | **A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs**<br><sub>Guowei Zhu</sub> | [arXiv](https://arxiv.org/abs/2612.12722) · [PDF](https://arxiv.org/pdf/2612.12722) |
-| 2026-12-08 | **Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams**<br><sub>Dingcheng Zhen, Qian Qiao, Bo Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12697) · [PDF](https://arxiv.org/pdf/2612.12697) |
-| 2026-12-08 | **Adaptive SLM-Based Guardrails via Hybrid Loss LoRA Fine-tuning for Adversarial Robustness**<br><sub>Tran Sinh Phuong Pham</sub> | [arXiv](https://arxiv.org/abs/2612.12682) · [PDF](https://arxiv.org/pdf/2612.12682) |
-| 2026-12-08 | **RADI: Reasoning Anchor Guided Implicit Chain-of-Thought Distillation for Conversational Stance Detection**<br><sub>Kunjie Qian, Hui Ma, Xiaodong Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12649) · [PDF](https://arxiv.org/pdf/2612.12649) · [Code](https://github.com/HFUT-ACCLab/RADI-CSD) |
+| 2026-12-09 | **Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**<br><sub>Xvyuan Liu, Honglin Zhang, Zhiheng Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15470) · [PDF](https://arxiv.org/pdf/2612.15470) |
+| 2026-12-09 | **MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design**<br><sub>Yongjun He, Boran Han, Annan Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15467) · [PDF](https://arxiv.org/pdf/2612.15467) |
+| 2026-12-09 | **FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs**<br><sub>Swastik Bhattacharya, Dipali Jain, Amisha Srivastava et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15379) · [PDF](https://arxiv.org/pdf/2612.15379) |
+| 2026-12-09 | **Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity**<br><sub>Hanyun Cui, Fansen Meng, Yuan Meng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15336) · [PDF](https://arxiv.org/pdf/2612.15336) · [Code](https://github.com/ZzzzzzHhhhhhh/Rethinking-VLM-Calibration) |
+| 2026-12-09 | **Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training**<br><sub>Zhuoru Ma, Jiahao Zhang, Chuijing Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15211) · [PDF](https://arxiv.org/pdf/2612.15211) |
+| 2026-12-09 | **UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**<br><sub>Jiazhi Mi, Zicong Hong, Jian Lin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15197) · [PDF](https://arxiv.org/pdf/2612.15197) |
+| 2026-12-09 | **Poppins: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compressio**<br><sub>Tiancheng Hu, Zijing Xu, Yilong Luo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15109) · [PDF](https://arxiv.org/pdf/2612.15109) |
+| 2026-12-09 | **Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design**<br><sub>Yizhen Luo, Jiashuo Wang, Suyuan Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15018) · [PDF](https://arxiv.org/pdf/2612.15018) · [Code](https://github.com/PharMolix/RL4SBDD) |
+| 2026-12-09 | **LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models**<br><sub>Zhaoxu Ding, Yuan Hua, Zhijie Jian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15005) · [PDF](https://arxiv.org/pdf/2612.15005) |
+| 2026-12-09 | **CoPE: Correcting Propagated and Coupled Compression Errors for Post-Training LLM Pruning**<br><sub>Heming Lu, Chao Zhang, Hang Zou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14972) · [PDF](https://arxiv.org/pdf/2612.14972) |
+| 2026-12-09 | **DIFFSCHED: Closed-Loop Semantic Computation Scheduling for Efficient Compositional Text-to-Image Generation**<br><sub>Hongze Liu, Zhiyuan Zhang, Yan Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14925) · [PDF](https://arxiv.org/pdf/2612.14925) |
+| 2026-12-09 | **Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving**<br><sub>Tiancheng Zhang, Yunfeng Zhao, Cheng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14893) · [PDF](https://arxiv.org/pdf/2612.14893) |
+| 2026-12-09 | **Ferry: Coordinated Expert Movement in Lossless Batched MoE Offloading**<br><sub>Lingtao Tang, Tiancheng Fei, Gaoqiang Ji et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14885) · [PDF](https://arxiv.org/pdf/2612.14885) |
+| 2026-12-09 | **Pylon: Exploiting Video Codec Structure for Efficient Agentic Video Analytics**<br><sub>Wenyan Chen, Yulin Zou, Francisco Romero et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14823) · [PDF](https://arxiv.org/pdf/2612.14823) |
+| 2026-12-09 | **LoRA Scope: Semantic Change Probing for LoRA Search and Evaluation**<br><sub>Yuanhe Guo, Yunkai Ji, Ninghao Lu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14821) · [PDF](https://arxiv.org/pdf/2612.14821) |
+| 2026-12-09 | **Clasp: Communication-Layer Address-Stable Pooling for Colocated RL Post-Training**<br><sub>Ziqian Liu, Xuan Zhang, Zhaoyi Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14743) · [PDF](https://arxiv.org/pdf/2612.14743) |
+| 2026-12-09 | **GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense**<br><sub>Xi Wang, Songlei Jian, Yiming Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14611) · [PDF](https://arxiv.org/pdf/2612.14611) · [Code](https://github.com/xiZAIzai/GeoHyper) |
+| 2026-12-09 | **Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos**<br><sub>Jingrui Ye, Ziqi Zhang, Linjie Guan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14568) · [PDF](https://arxiv.org/pdf/2612.14568) |
+| 2026-12-09 | **Jumpin&#x27; Jack Flash: Enabling Long-context Decoding at Scale with ASU**<br><sub>Chenxuan Yao, Longfei Luo, Erci Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14543) · [PDF](https://arxiv.org/pdf/2612.14543) |
+| 2026-12-09 | **Mask-Free Defect Image Generation with Defect Prior Distillation**<br><sub>Tianyu Hao, Fengjun Guo, Li Niu</sub> | [arXiv](https://arxiv.org/abs/2612.14528) · [PDF](https://arxiv.org/pdf/2612.14528) |
 
-[View all 46 newly indexed papers](https://xubin04.github.io/efficient-ai-arxiv-daily/?new=1).
+[View all 42 newly indexed papers](https://xubin04.github.io/efficient-ai-arxiv-daily/?new=1).
 
 <a id="quantization"></a>
 
 ## Quantization & Low Precision
 
-量化、低比特推理与低精度训练 · **387 papers** · [Full archive](papers/quantization.md)
+量化、低比特推理与低精度训练 · **389 papers** · [Full archive](papers/quantization.md)
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-09 | **FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs**<br><sub>Swastik Bhattacharya, Dipali Jain, Amisha Srivastava et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15379) · [PDF](https://arxiv.org/pdf/2612.15379) |
 | 2026-12-08 | **Trajectory-Aware Precision Scheduling for FP4 Attention in Video Diffusion Transformers**<br><sub>Jingru Li, Zhi Chen</sub> | [arXiv](https://arxiv.org/abs/2612.13017) · [PDF](https://arxiv.org/pdf/2612.13017) |
+| 2026-12-08 | **BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores**<br><sub>Liang Qiao, Yue Dai, Jiali Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13790) · [PDF](https://arxiv.org/pdf/2612.13790) |
 | 2026-12-08 | **Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving**<br><sub>Jeffrey T. H. Wong, Cheng Zhang, Wayne Luk et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12957) · [PDF](https://arxiv.org/pdf/2612.12957) |
 | 2026-12-08 | **Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents**<br><sub>Hemanth HM</sub> | [arXiv](https://arxiv.org/abs/2612.12523) · [PDF](https://arxiv.org/pdf/2612.12523) |
 | 2026-12-08 | **GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents**<br><sub>Pengfeng Song, Yanan Gao</sub> | [arXiv](https://arxiv.org/abs/2612.12439) · [PDF](https://arxiv.org/pdf/2612.12439) · [Code](https://github.com/sungkites/GuardMem) |
@@ -73,17 +75,20 @@ These papers were first added to this repository today. The initial import inclu
 | 2026-12-07 | **Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill**<br><sub>Siran Liu, Changxu Shao, Jie Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11674) · [PDF](https://arxiv.org/pdf/2612.11674) |
 | 2026-12-07 | **AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure**<br><sub>Guang, Yuan, Qisheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10291) · [PDF](https://arxiv.org/pdf/2612.10291) |
 | 2026-12-07 | **Compressed Yet More Agreeable? Evaluating and Understanding Impact of Quantization on Sycophancy in Large Language Models**<br><sub>Xiangpeng Deng, Jie Fu, Wendy Hui Wang</sub> | [arXiv](https://arxiv.org/abs/2612.10185) · [PDF](https://arxiv.org/pdf/2612.10185) |
-| 2026-12-06 | **GALA: Global Amortized Latent Attention for KV Cache Compression**<br><sub>Guang Yang, Fengchen Liu</sub> | [arXiv](https://arxiv.org/abs/2612.10105) · [PDF](https://arxiv.org/pdf/2612.10105) |
-| 2026-12-05 | **LLMGD: Compressing LLMs with Layerwise Geodesic Distances**<br><sub>Soumen Sikder Shuvo, Jinwen Wu, Zhuo Feng</sub> | [arXiv](https://arxiv.org/abs/2612.09079) · [PDF](https://arxiv.org/pdf/2612.09079) |
 
 <a id="pruning"></a>
 
 ## Pruning & Sparsity
 
-模型剪枝、结构化稀疏与 Token 压缩 · **372 papers** · [Full archive](papers/pruning.md)
+模型剪枝、结构化稀疏与 Token 压缩 · **377 papers** · [Full archive](papers/pruning.md)
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-09 | **Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity**<br><sub>Hanyun Cui, Fansen Meng, Yuan Meng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15336) · [PDF](https://arxiv.org/pdf/2612.15336) · [Code](https://github.com/ZzzzzzHhhhhhh/Rethinking-VLM-Calibration) |
+| 2026-12-09 | **LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models**<br><sub>Zhaoxu Ding, Yuan Hua, Zhijie Jian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15005) · [PDF](https://arxiv.org/pdf/2612.15005) |
+| 2026-12-09 | **CoPE: Correcting Propagated and Coupled Compression Errors for Post-Training LLM Pruning**<br><sub>Heming Lu, Chao Zhang, Hang Zou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14972) · [PDF](https://arxiv.org/pdf/2612.14972) |
+| 2026-12-09 | **REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models**<br><sub>Minyoung Lee, Ki-Seok Chung</sub> | [arXiv](https://arxiv.org/abs/2612.14464) · [PDF](https://arxiv.org/pdf/2612.14464) · [Code](https://github.com/lmo970901/REFILL) |
+| 2026-12-09 | **QUASAR: Query-Adaptive Sparse Attention with Recovery for Video Generation**<br><sub>Jingru Li, Gaojun Li, Zhi Chen</sub> | [arXiv](https://arxiv.org/abs/2612.14231) · [PDF](https://arxiv.org/pdf/2612.14231) |
 | 2026-12-08 | **Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3**<br><sub>Zhonghao Dai, Yunfeng Wu, Songhua Liu</sub> | [arXiv](https://arxiv.org/abs/2612.13358) · [PDF](https://arxiv.org/pdf/2612.13358) |
 | 2026-12-08 | **Mathematics as a Search Space: Discovering Algorithms for Visual Token Reduction**<br><sub>Jun Ling, Xuzheng Yang, Meiling Tao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13312) · [PDF](https://arxiv.org/pdf/2612.13312) · [Code](https://github.com/newLLing/AI-Math-AI) |
 | 2026-12-08 | **Poisson-Kernel Attention Initialization for Sparse MoE Pretraining**<br><sub>Jiang Wu, Yutong Song, Hongbo Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12933) · [PDF](https://arxiv.org/pdf/2612.12933) |
@@ -91,83 +96,82 @@ These papers were first added to this repository today. The initial import inclu
 | 2026-12-08 | **Query-Aware Layer Pruning for On-Device Video VLMs**<br><sub>Anzhi Lv, Rongpeng Zhu, Weijie Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12571) · [PDF](https://arxiv.org/pdf/2612.12571) |
 | 2026-12-08 | **Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents**<br><sub>Hemanth HM</sub> | [arXiv](https://arxiv.org/abs/2612.12523) · [PDF](https://arxiv.org/pdf/2612.12523) |
 | 2026-12-08 | **StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation**<br><sub>Qirui Chen, Lunjie Zhu, Yumeng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12344) · [PDF](https://arxiv.org/pdf/2612.12344) |
-| 2026-12-08 | **Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning**<br><sub>Jonathan Pilault, Atah Nuh Mih, Filip Grigorov et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12340) · [PDF](https://arxiv.org/pdf/2612.12340) · [Code](https://github.com/PrizmalAi/RASP) |
-| 2026-12-07 | **Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation**<br><sub>Zixiang Zhao, Yanfei Gong, Hyojun Go et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11706) · [PDF](https://arxiv.org/pdf/2612.11706) |
-| 2026-12-07 | **PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition**<br><sub>Shuai Lyu, Guoxin Zhang, Ruiling Gao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10826) · [PDF](https://arxiv.org/pdf/2612.10826) |
-| 2026-12-07 | **TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs**<br><sub>Bochong Zhang, Peng-Tao Jiang, Chengcheng Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10823) · [PDF](https://arxiv.org/pdf/2612.10823) |
-| 2026-12-07 | **StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration**<br><sub>Runguo Li, Zhixuan Liang, Xuhan Sheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10628) · [PDF](https://arxiv.org/pdf/2612.10628) |
 
 <a id="distillation"></a>
 
 ## Distillation & Few-Step Generation
 
-知识蒸馏、分布匹配与少步/单步生成 · **758 papers** · [Full archive](papers/distillation.md)
+知识蒸馏、分布匹配与少步/单步生成 · **768 papers** · [Full archive](papers/distillation.md)
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-09 | **Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**<br><sub>Xvyuan Liu, Honglin Zhang, Zhiheng Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15470) · [PDF](https://arxiv.org/pdf/2612.15470) |
+| 2026-12-09 | **Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training**<br><sub>Zhuoru Ma, Jiahao Zhang, Chuijing Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15211) · [PDF](https://arxiv.org/pdf/2612.15211) |
+| 2026-12-09 | **Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design**<br><sub>Yizhen Luo, Jiashuo Wang, Suyuan Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15018) · [PDF](https://arxiv.org/pdf/2612.15018) · [Code](https://github.com/PharMolix/RL4SBDD) |
+| 2026-12-09 | **Mask-Free Defect Image Generation with Defect Prior Distillation**<br><sub>Tianyu Hao, Fengjun Guo, Li Niu</sub> | [arXiv](https://arxiv.org/abs/2612.14528) · [PDF](https://arxiv.org/pdf/2612.14528) |
+| 2026-12-09 | **Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion**<br><sub>Lu Wang, Zhenyu Zhou, Can Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14481) · [PDF](https://arxiv.org/pdf/2612.14481) |
+| 2026-12-09 | **NaviCraft: Scaling Generalizable 3D Scene Editing in Native 3D Latent Space**<br><sub>Yecong Wan, Fan Li, Mingwen Shao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14469) · [PDF](https://arxiv.org/pdf/2612.14469) |
+| 2026-12-09 | **StreamST: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models**<br><sub>Peilin Sun, Guo-Hua Wang, Xiaohao Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14373) · [PDF](https://arxiv.org/pdf/2612.14373) |
+| 2026-12-09 | **Budget-Conditioned Operator Scheduling for Language Model Program Search**<br><sub>Cai Li, wangbobo, tianhaide et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14209) · [PDF](https://arxiv.org/pdf/2612.14209) |
+| 2026-12-09 | **Recovering Degradations with Generative Models: A Consistency-Aware Distillation Network for Infrared and Visible Image Fusion**<br><sub>Hongwei Yu, Daoqing Zha, Jiawei Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14148) · [PDF](https://arxiv.org/pdf/2612.14148) |
+| 2026-12-08 | **Instruction Distillation for Startup Pitch Ranking: LLMs as a Scalable First-Pass Filter**<br><sub>Mikhail L. Arbuzov, Lee Mosbacker</sub> | [arXiv](https://arxiv.org/abs/2612.14092) · [PDF](https://arxiv.org/pdf/2612.14092) |
 | 2026-12-08 | **Recovery, Transfer and Forgetting with On-Policy Distillation**<br><sub>Ashutosh Adhikari, Florian Strub, Tom Hosking</sub> | [arXiv](https://arxiv.org/abs/2612.13544) · [PDF](https://arxiv.org/pdf/2612.13544) |
 | 2026-12-08 | **Improving Hybrid Attention for Efficient Autoregressive Video Generation**<br><sub>Liuzhou Zhang, Disen Lan, Harold Haodong Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13428) · [PDF](https://arxiv.org/pdf/2612.13428) |
-| 2026-12-08 | **SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking**<br><sub>Yichen Sun, Qirui Liu, Yan Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12969) · [PDF](https://arxiv.org/pdf/2612.12969) |
-| 2026-12-08 | **Unifying Trajectory and Distribution Supervision for Efficient Two-Step Diffusion Generation**<br><sub>Zhijun Song, Yinbo Liu, Peng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12794) · [PDF](https://arxiv.org/pdf/2612.12794) · [Code](https://github.com/PixCtrol/StepBridge) |
-| 2026-12-08 | **Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams**<br><sub>Dingcheng Zhen, Qian Qiao, Bo Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12697) · [PDF](https://arxiv.org/pdf/2612.12697) |
-| 2026-12-08 | **RADI: Reasoning Anchor Guided Implicit Chain-of-Thought Distillation for Conversational Stance Detection**<br><sub>Kunjie Qian, Hui Ma, Xiaodong Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12649) · [PDF](https://arxiv.org/pdf/2612.12649) · [Code](https://github.com/HFUT-ACCLab/RADI-CSD) |
-| 2026-12-08 | **WaDi: Weight Direction-aware Distillation for Few-step Visual Generation**<br><sub>Lei Wang, Dong Xiang, Senmao Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12549) · [PDF](https://arxiv.org/pdf/2612.12549) · [Code](https://github.com/gudaochangsheng/WaDi) |
-| 2026-12-08 | **Reconstruct and Verify: One-Step Diffusion for High-Fidelity Makeup Transfer**<br><sub>Bo Wei, Xianhui Lin, Yi Dong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12476) · [PDF](https://arxiv.org/pdf/2612.12476) |
-| 2026-12-08 | **LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models**<br><sub>Yucheng Zhang, Yuhang Zhou, Bo Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12385) · [PDF](https://arxiv.org/pdf/2612.12385) |
-| 2026-12-08 | **DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer**<br><sub>Haoxiang Rao, Kailai Feng, Yuxiang Wei et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12225) · [PDF](https://arxiv.org/pdf/2612.12225) |
-| 2026-12-07 | **BasisFlow: Accelerating Flow Matching Model via Global Temporal-Basis Distillation**<br><sub>Yunxiang Liu, Shuai Fu, Zicheng Duan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12152) · [PDF](https://arxiv.org/pdf/2612.12152) · [Code](https://github.com/iClaude1998/Basis-Flow) |
-| 2026-12-07 | **EdenLive: Real-Time Generative Rendering from Any Visual Reference**<br><sub>Zehuan Huang, Tian-Xing Xu, Chunli Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11880) · [PDF](https://arxiv.org/pdf/2612.11880) |
 
 <a id="efficient-training"></a>
 
 ## Efficient Training & Fine-Tuning
 
-LoRA/PEFT、显存优化与高效训练 · **268 papers** · [Full archive](papers/efficient-training.md)
+LoRA/PEFT、显存优化与高效训练 · **271 papers** · [Full archive](papers/efficient-training.md)
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-09 | **CoPE: Correcting Propagated and Coupled Compression Errors for Post-Training LLM Pruning**<br><sub>Heming Lu, Chao Zhang, Hang Zou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14972) · [PDF](https://arxiv.org/pdf/2612.14972) |
+| 2026-12-09 | **LoRA Scope: Semantic Change Probing for LoRA Search and Evaluation**<br><sub>Yuanhe Guo, Yunkai Ji, Ninghao Lu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14821) · [PDF](https://arxiv.org/pdf/2612.14821) |
+| 2026-12-09 | **GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense**<br><sub>Xi Wang, Songlei Jian, Yiming Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14611) · [PDF](https://arxiv.org/pdf/2612.14611) · [Code](https://github.com/xiZAIzai/GeoHyper) |
 | 2026-12-08 | **WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization**<br><sub>Ravi Kiran Chikkala, Jemsungba Walling, Lennart Keller et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13565) · [PDF](https://arxiv.org/pdf/2612.13565) · [Code](https://github.com/formallinguist/Icon_2026) |
 | 2026-12-08 | **Scaling Looped Language Models: Regularization and Efficiency in Depth**<br><sub>Boyi Zeng, Jianyu Wei, Bo Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13385) · [PDF](https://arxiv.org/pdf/2612.13385) |
 | 2026-12-08 | **Adaptive SLM-Based Guardrails via Hybrid Loss LoRA Fine-tuning for Adversarial Robustness**<br><sub>Tran Sinh Phuong Pham</sub> | [arXiv](https://arxiv.org/abs/2612.12682) · [PDF](https://arxiv.org/pdf/2612.12682) |
 | 2026-12-08 | **WaDi: Weight Direction-aware Distillation for Few-step Visual Generation**<br><sub>Lei Wang, Dong Xiang, Senmao Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12549) · [PDF](https://arxiv.org/pdf/2612.12549) · [Code](https://github.com/gudaochangsheng/WaDi) |
-| 2026-12-08 | **Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution**<br><sub>Rahul Chandelkar</sub> | [arXiv](https://arxiv.org/abs/2612.12500) · [PDF](https://arxiv.org/pdf/2612.12500) · [Code](https://github.com/HACKE-RC/rosetta) |
+| 2026-12-08 | **Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution**<br><sub>Rahul Chandelkar</sub> | [arXiv](https://arxiv.org/abs/2612.12500) · [PDF](https://arxiv.org/pdf/2612.12500) |
 | 2026-12-08 | **Variance-Restored Associative Right-Whitening for Continual Low-Rank Adaptation of Large Language Models**<br><sub>YongShun Wang, Yong Ma</sub> | [arXiv](https://arxiv.org/abs/2612.12461) · [PDF](https://arxiv.org/pdf/2612.12461) · [Code](https://github.com/legend91019/VR_WhitenLoRA) |
 | 2026-12-08 | **RiboLoop: A parameter-efficient and interpretable RNA foundation Model**<br><sub>Jiahao Zhang, Shiyu Jiang, Xinyue Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12434) · [PDF](https://arxiv.org/pdf/2612.12434) |
 | 2026-12-08 | **ARMem: Autoregressive Latent Memory for Streaming Video Generation**<br><sub>Ruoyu Wang, Qingdong He, Xu Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12341) · [PDF](https://arxiv.org/pdf/2612.12341) · [Code](https://github.com/wangruoyu02/ARMem) |
 | 2026-12-07 | **DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs**<br><sub>Hannah Sansford, Peter A. Devine, Nick Ryan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12067) · [PDF](https://arxiv.org/pdf/2612.12067) |
-| 2026-12-07 | **Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers**<br><sub>Aryan Das, Rini Smita Thakur, Vinod K. Kurmi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11251) · [PDF](https://arxiv.org/pdf/2612.11251) |
-| 2026-12-07 | **LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction**<br><sub>Xiaofeng Mao, Peijia Lin, Shaohao Rui et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11071) · [PDF](https://arxiv.org/pdf/2612.11071) |
-| 2026-12-07 | **Quantum Spectral Adapter: Parameter-Efficient Fine-Tuning of Large Language Models via Spectral-Block Parameterized Quantum Circuits**<br><sub>Zhaoqun Sun, Ningyi Xie, Jinshan Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10917) · [PDF](https://arxiv.org/pdf/2612.10917) |
 
 <a id="attention-kv-cache"></a>
 
 ## Efficient Attention & KV Cache
 
-高效 Attention、长上下文与 KV Cache 压缩 · **418 papers** · [Full archive](papers/attention-kv-cache.md)
+高效 Attention、长上下文与 KV Cache 压缩 · **429 papers** · [Full archive](papers/attention-kv-cache.md)
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-09 | **Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training**<br><sub>Zhuoru Ma, Jiahao Zhang, Chuijing Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15211) · [PDF](https://arxiv.org/pdf/2612.15211) |
+| 2026-12-09 | **UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**<br><sub>Jiazhi Mi, Zicong Hong, Jian Lin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15197) · [PDF](https://arxiv.org/pdf/2612.15197) |
+| 2026-12-09 | **REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models**<br><sub>Minyoung Lee, Ki-Seok Chung</sub> | [arXiv](https://arxiv.org/abs/2612.14464) · [PDF](https://arxiv.org/pdf/2612.14464) · [Code](https://github.com/lmo970901/REFILL) |
+| 2026-12-09 | **Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration**<br><sub>Chenxuan Yao, Hua Cheng, Mingqi Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14422) · [PDF](https://arxiv.org/pdf/2612.14422) |
+| 2026-12-09 | **Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse**<br><sub>Karthik Namboori, Agrim Bari, Dhruv Deshmukh et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14344) · [PDF](https://arxiv.org/pdf/2612.14344) |
+| 2026-12-09 | **AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference**<br><sub>Quan Li, Qimei Cui, Xinchen Lyu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14279) · [PDF](https://arxiv.org/pdf/2612.14279) · [Code](https://github.com/GGnhbd/AtFree) |
+| 2026-12-09 | **Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models**<br><sub>Xiaojian Zhang, Shaoxu Song, Jianmin Wang</sub> | [arXiv](https://arxiv.org/abs/2612.14237) · [PDF](https://arxiv.org/pdf/2612.14237) |
+| 2026-12-09 | **QUASAR: Query-Adaptive Sparse Attention with Recovery for Video Generation**<br><sub>Jingru Li, Gaojun Li, Zhi Chen</sub> | [arXiv](https://arxiv.org/abs/2612.14231) · [PDF](https://arxiv.org/pdf/2612.14231) |
+| 2026-12-08 | **BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts**<br><sub>Yu Mao</sub> | [arXiv](https://arxiv.org/abs/2612.14014) · [PDF](https://arxiv.org/pdf/2612.14014) · [Code](https://github.com/mynotwo/bitexact-llm) |
+| 2026-12-08 | **Understanding the Effectiveness and Limitations of Resource-Aware Routing in LLM Serving**<br><sub>Srinivasan Subramanian</sub> | [arXiv](https://arxiv.org/abs/2612.13943) · [PDF](https://arxiv.org/pdf/2612.13943) |
 | 2026-12-08 | **TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale**<br><sub>Dongha Yoon, Junesoo Kang, Younghoon Min et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13607) · [PDF](https://arxiv.org/pdf/2612.13607) |
 | 2026-12-08 | **Improving Hybrid Attention for Efficient Autoregressive Video Generation**<br><sub>Liuzhou Zhang, Disen Lan, Harold Haodong Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13428) · [PDF](https://arxiv.org/pdf/2612.13428) |
-| 2026-12-08 | **Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3**<br><sub>Zhonghao Dai, Yunfeng Wu, Songhua Liu</sub> | [arXiv](https://arxiv.org/abs/2612.13358) · [PDF](https://arxiv.org/pdf/2612.13358) |
-| 2026-12-08 | **A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs**<br><sub>Guowei Zhu</sub> | [arXiv](https://arxiv.org/abs/2612.12722) · [PDF](https://arxiv.org/pdf/2612.12722) |
-| 2026-12-08 | **Recoverable Context Compression for Long-Horizon LLM Agents**<br><sub>Sungyeon Kim, Kevin Cheang, Murali Krishna Ramanathan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12493) · [PDF](https://arxiv.org/pdf/2612.12493) |
-| 2026-12-08 | **StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation**<br><sub>Qirui Chen, Lunjie Zhu, Yumeng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12344) · [PDF](https://arxiv.org/pdf/2612.12344) |
-| 2026-12-07 | **Rearchitecting the KV Cache for On-CPU LLM Serving**<br><sub>Gyuyeong Kim, Soobin Cho</sub> | [arXiv](https://arxiv.org/abs/2612.12029) · [PDF](https://arxiv.org/pdf/2612.12029) · [Code](https://github.com/GyuyeongKim/TileKV-public) |
-| 2026-12-07 | **LAMP: Efficient Online Video Understanding via Read-While-Write KV Cache**<br><sub>Rui Yang, Wentao Zheng, Yiran Qiao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12010) · [PDF](https://arxiv.org/pdf/2612.12010) |
-| 2026-12-07 | **Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill**<br><sub>Siran Liu, Changxu Shao, Jie Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11674) · [PDF](https://arxiv.org/pdf/2612.11674) |
-| 2026-12-07 | **Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers**<br><sub>Aryan Das, Rini Smita Thakur, Vinod K. Kurmi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11251) · [PDF](https://arxiv.org/pdf/2612.11251) |
-| 2026-12-07 | **SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload**<br><sub>Jie Dai, Meng Hao, Weizhe Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11196) · [PDF](https://arxiv.org/pdf/2612.11196) |
-| 2026-12-07 | **StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration**<br><sub>Runguo Li, Zhixuan Liang, Xuhan Sheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10628) · [PDF](https://arxiv.org/pdf/2612.10628) |
 
 <a id="decoding-reasoning"></a>
 
 ## Speculative Decoding & Efficient Reasoning
 
-推测解码、并行解码与推理预算优化 · **235 papers** · [Full archive](papers/decoding-reasoning.md)
+推测解码、并行解码与推理预算优化 · **239 papers** · [Full archive](papers/decoding-reasoning.md)
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-09 | **Diffusion Test-Time Scaling via Memory-Induced Sampling and Detail-Sensitive Reward**<br><sub>Yining Huang, Jinglin Liang, Chao Yin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14244) · [PDF](https://arxiv.org/pdf/2612.14244) |
+| 2026-12-09 | **TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference**<br><sub>Yong Wu, GuoZhi Zhao, TengTeng Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.14213) · [PDF](https://arxiv.org/pdf/2612.14213) |
+| 2026-12-09 | **NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge**<br><sub>Beining Wu, Jun Huang, Liang Dong</sub> | [arXiv](https://arxiv.org/abs/2612.14117) · [PDF](https://arxiv.org/pdf/2612.14117) |
+| 2026-12-08 | **ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum**<br><sub>Songyuan Li, Ahmed M. Abdelmoniem</sub> | [arXiv](https://arxiv.org/abs/2612.13901) · [PDF](https://arxiv.org/pdf/2612.13901) |
 | 2026-12-08 | **HS-CVR: Test-Time Scaling with World Models for Spatial Reasoning**<br><sub>Jiaqi Wei, Long Qian, Bingke Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13006) · [PDF](https://arxiv.org/pdf/2612.13006) |
 | 2026-12-07 | **LoopMax: Aggressive Speculative Decoding for Looped Transformers**<br><sub>Haiquan Lu, Zigeng Chen, Xinchao Wang</sub> | [arXiv](https://arxiv.org/abs/2612.11533) · [PDF](https://arxiv.org/pdf/2612.11533) |
 | 2026-12-07 | **cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding**<br><sub>Qi He, Yiyang Fang, Minghao Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11346) · [PDF](https://arxiv.org/pdf/2612.11346) · [Code](https://github.com/H0key-22/cd1) |
@@ -176,31 +180,27 @@ LoRA/PEFT、显存优化与高效训练 · **268 papers** · [Full archive](pape
 | 2026-12-06 | **Fine-Tuned or Just Prompted? Pitfalls in Evaluating Reasoning Compression for Small Language Models**<br><sub>Jiayi Chen, Guiling Wang</sub> | [arXiv](https://arxiv.org/abs/2612.09347) · [PDF](https://arxiv.org/pdf/2612.09347) |
 | 2026-12-05 | **SimpleFold2: Efficient Biomolecular Co-folding with Transformers**<br><sub>Yuyang Wang, Rohit Dilip, Joshua M. Susskind et al.</sub> | [arXiv](https://arxiv.org/abs/2612.08478) · [PDF](https://arxiv.org/pdf/2612.08478) |
 | 2026-12-04 | **Training-Free Correlation-Aware Parallel Decoding for Diffusion Language Models**<br><sub>Vadim Alperovich, Bulat Sharipov, Ilya Makarov et al.</sub> | [arXiv](https://arxiv.org/abs/2612.08309) · [PDF](https://arxiv.org/pdf/2612.08309) |
-| 2026-12-04 | **SPIRIT: Speed-Driven Online Adaptation for Self-Speculative Decoding**<br><sub>Chenghao Liu, Chengbo Zhan, Hui Lu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.08211) · [PDF](https://arxiv.org/pdf/2612.08211) |
-| 2026-12-04 | **Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails**<br><sub>Tim Frey, Christian Schmitt</sub> | [arXiv](https://arxiv.org/abs/2612.11826) · [PDF](https://arxiv.org/pdf/2612.11826) |
-| 2026-12-03 | **Coordination or Conditioning? What Parallel Decoding Loses in Diffusion Language Models**<br><sub>Jipeng Li, Yanning Shen</sub> | [arXiv](https://arxiv.org/abs/2612.06600) · [PDF](https://arxiv.org/pdf/2612.06600) |
-| 2026-12-03 | **Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets**<br><sub>Xinxin Zhang, Pu Zhao, Cheng Ji et al.</sub> | [arXiv](https://arxiv.org/abs/2612.05672) · [PDF](https://arxiv.org/pdf/2612.05672) |
 
 <a id="llm-systems"></a>
 
 ## LLM Serving & Systems
 
-LLM 推理服务、调度、卸载与分布式系统 · **436 papers** · [Full archive](papers/llm-systems.md)
+LLM 推理服务、调度、卸载与分布式系统 · **452 papers** · [Full archive](papers/llm-systems.md)
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
-| 2026-12-08 | **TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale**<br><sub>Dongha Yoon, Junesoo Kang, Younghoon Min et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13607) · [PDF](https://arxiv.org/pdf/2612.13607) |
-| 2026-12-08 | **Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings**<br><sub>David Tarjan</sub> | [arXiv](https://arxiv.org/abs/2612.13575) · [PDF](https://arxiv.org/pdf/2612.13575) |
-| 2026-12-08 | **dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving**<br><sub>Mona Moghadampanah, Adib Rezaei Shahmirzadi, Farhana Amin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13541) · [PDF](https://arxiv.org/pdf/2612.13541) |
-| 2026-12-08 | **OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams**<br><sub>Jianxin Zhao, Mohammad Khoshkdahan, Jiawen Meng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13518) · [PDF](https://arxiv.org/pdf/2612.13518) |
-| 2026-12-08 | **Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving**<br><sub>Jeffrey T. H. Wong, Cheng Zhang, Wayne Luk et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12957) · [PDF](https://arxiv.org/pdf/2612.12957) |
-| 2026-12-07 | **Rearchitecting the KV Cache for On-CPU LLM Serving**<br><sub>Gyuyeong Kim, Soobin Cho</sub> | [arXiv](https://arxiv.org/abs/2612.12029) · [PDF](https://arxiv.org/pdf/2612.12029) · [Code](https://github.com/GyuyeongKim/TileKV-public) |
-| 2026-12-07 | **FlashMEM: Bridging Agent Memory and Efficient LLM Inference**<br><sub>Huanming Shen, Mengyao Xu, Jiahao Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11982) · [PDF](https://arxiv.org/pdf/2612.11982) · [Code](https://github.com/kvcache-ai/FlashMEM) |
-| 2026-12-07 | **Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill**<br><sub>Siran Liu, Changxu Shao, Jie Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11674) · [PDF](https://arxiv.org/pdf/2612.11674) |
-| 2026-12-07 | **Estimating the Energy of LLM Inference Services on Unmeasured GPUs**<br><sub>Mauricio Fadel Argerich, Jonathan Fürst, Marta Patiño-Martínez</sub> | [arXiv](https://arxiv.org/abs/2612.11374) · [PDF](https://arxiv.org/pdf/2612.11374) |
-| 2026-12-07 | **SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload**<br><sub>Jie Dai, Meng Hao, Weizhe Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11196) · [PDF](https://arxiv.org/pdf/2612.11196) |
-| 2026-12-07 | **Sillage: Fast Serving of Block-Diffusion Mixture-of-Experts Language Models**<br><sub>Sungyoon Kim, Ki-Hwan Kim, Youngjun Kim et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10463) · [PDF](https://arxiv.org/pdf/2612.10463) |
-| 2026-12-07 | **AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure**<br><sub>Guang, Yuan, Qisheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10291) · [PDF](https://arxiv.org/pdf/2612.10291) |
+| 2026-12-09 | **MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design**<br><sub>Yongjun He, Boran Han, Annan Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15467) · [PDF](https://arxiv.org/pdf/2612.15467) |
+| 2026-12-09 | **UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**<br><sub>Jiazhi Mi, Zicong Hong, Jian Lin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15197) · [PDF](https://arxiv.org/pdf/2612.15197) |
+| 2026-12-09 | **Poppins: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compressio**<br><sub>Tiancheng Hu, Zijing Xu, Yilong Luo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15109) · [PDF](https://arxiv.org/pdf/2612.15109) |
+| 2026-12-09 | **LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models**<br><sub>Zhaoxu Ding, Yuan Hua, Zhijie Jian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15005) · [PDF](https://arxiv.org/pdf/2612.15005) |
+| 2026-12-09 | **Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving**<br><sub>Tiancheng Zhang, Yunfeng Zhao, Cheng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14893) · [PDF](https://arxiv.org/pdf/2612.14893) |
+| 2026-12-09 | **Ferry: Coordinated Expert Movement in Lossless Batched MoE Offloading**<br><sub>Lingtao Tang, Tiancheng Fei, Gaoqiang Ji et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14885) · [PDF](https://arxiv.org/pdf/2612.14885) |
+| 2026-12-09 | **Pylon: Exploiting Video Codec Structure for Efficient Agentic Video Analytics**<br><sub>Wenyan Chen, Yulin Zou, Francisco Romero et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14823) · [PDF](https://arxiv.org/pdf/2612.14823) |
+| 2026-12-09 | **Clasp: Communication-Layer Address-Stable Pooling for Colocated RL Post-Training**<br><sub>Ziqian Liu, Xuan Zhang, Zhaoyi Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14743) · [PDF](https://arxiv.org/pdf/2612.14743) |
+| 2026-12-09 | **Jumpin&#x27; Jack Flash: Enabling Long-context Decoding at Scale with ASU**<br><sub>Chenxuan Yao, Longfei Luo, Erci Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14543) · [PDF](https://arxiv.org/pdf/2612.14543) |
+| 2026-12-09 | **TimelyRT: Compiling LLM Serving Engines with Explicit Time**<br><sub>Zhuohang Bian, Xuxiao Yang, Zhuoran Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14413) · [PDF](https://arxiv.org/pdf/2612.14413) |
+| 2026-12-09 | **CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving**<br><sub>Yanhang Shi, Jian Li, Yong Liu</sub> | [arXiv](https://arxiv.org/abs/2612.14381) · [PDF](https://arxiv.org/pdf/2612.14381) |
+| 2026-12-09 | **Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse**<br><sub>Karthik Namboori, Agrim Bari, Dhruv Deshmukh et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14344) · [PDF](https://arxiv.org/pdf/2612.14344) |
 
 <a id="diffusion-acceleration"></a>
 
@@ -227,22 +227,22 @@ LLM 推理服务、调度、卸载与分布式系统 · **436 papers** · [Full 
 
 ## Efficient Image & Video Generation
 
-图像/视频生成的计算、显存与延迟优化 · **394 papers** · [Full archive](papers/visual-generation.md)
+图像/视频生成的计算、显存与延迟优化 · **401 papers** · [Full archive](papers/visual-generation.md)
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-09 | **Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training**<br><sub>Zhuoru Ma, Jiahao Zhang, Chuijing Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15211) · [PDF](https://arxiv.org/pdf/2612.15211) |
+| 2026-12-09 | **DIFFSCHED: Closed-Loop Semantic Computation Scheduling for Efficient Compositional Text-to-Image Generation**<br><sub>Hongze Liu, Zhiyuan Zhang, Yan Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14925) · [PDF](https://arxiv.org/pdf/2612.14925) |
+| 2026-12-09 | **Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos**<br><sub>Jingrui Ye, Ziqi Zhang, Linjie Guan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14568) · [PDF](https://arxiv.org/pdf/2612.14568) |
+| 2026-12-09 | **Mask-Free Defect Image Generation with Defect Prior Distillation**<br><sub>Tianyu Hao, Fengjun Guo, Li Niu</sub> | [arXiv](https://arxiv.org/abs/2612.14528) · [PDF](https://arxiv.org/pdf/2612.14528) |
+| 2026-12-09 | **Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion**<br><sub>Lu Wang, Zhenyu Zhou, Can Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14481) · [PDF](https://arxiv.org/pdf/2612.14481) |
+| 2026-12-09 | **NaviCraft: Scaling Generalizable 3D Scene Editing in Native 3D Latent Space**<br><sub>Yecong Wan, Fan Li, Mingwen Shao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14469) · [PDF](https://arxiv.org/pdf/2612.14469) |
+| 2026-12-09 | **QUASAR: Query-Adaptive Sparse Attention with Recovery for Video Generation**<br><sub>Jingru Li, Gaojun Li, Zhi Chen</sub> | [arXiv](https://arxiv.org/abs/2612.14231) · [PDF](https://arxiv.org/pdf/2612.14231) |
 | 2026-12-08 | **Improving Hybrid Attention for Efficient Autoregressive Video Generation**<br><sub>Liuzhou Zhang, Disen Lan, Harold Haodong Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13428) · [PDF](https://arxiv.org/pdf/2612.13428) |
 | 2026-12-08 | **Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3**<br><sub>Zhonghao Dai, Yunfeng Wu, Songhua Liu</sub> | [arXiv](https://arxiv.org/abs/2612.13358) · [PDF](https://arxiv.org/pdf/2612.13358) |
 | 2026-12-08 | **Unifying Trajectory and Distribution Supervision for Efficient Two-Step Diffusion Generation**<br><sub>Zhijun Song, Yinbo Liu, Peng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12794) · [PDF](https://arxiv.org/pdf/2612.12794) · [Code](https://github.com/PixCtrol/StepBridge) |
 | 2026-12-08 | **WaDi: Weight Direction-aware Distillation for Few-step Visual Generation**<br><sub>Lei Wang, Dong Xiang, Senmao Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12549) · [PDF](https://arxiv.org/pdf/2612.12549) · [Code](https://github.com/gudaochangsheng/WaDi) |
 | 2026-12-08 | **StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation**<br><sub>Qirui Chen, Lunjie Zhu, Yumeng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12344) · [PDF](https://arxiv.org/pdf/2612.12344) |
-| 2026-12-08 | **ARMem: Autoregressive Latent Memory for Streaming Video Generation**<br><sub>Ruoyu Wang, Qingdong He, Xu Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12341) · [PDF](https://arxiv.org/pdf/2612.12341) · [Code](https://github.com/wangruoyu02/ARMem) |
-| 2026-12-08 | **DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer**<br><sub>Haoxiang Rao, Kailai Feng, Yuxiang Wei et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12225) · [PDF](https://arxiv.org/pdf/2612.12225) |
-| 2026-12-07 | **Plan2Stream: Real-Time Long Audio-Video Generation with Continuous Planning**<br><sub>Lin Zhao, Xinru Jiang, Zhengang Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12018) · [PDF](https://arxiv.org/pdf/2612.12018) |
-| 2026-12-07 | **EdenLive: Real-Time Generative Rendering from Any Visual Reference**<br><sub>Zehuan Huang, Tian-Xing Xu, Chunli Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11880) · [PDF](https://arxiv.org/pdf/2612.11880) |
-| 2026-12-07 | **Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation**<br><sub>Zixiang Zhao, Yanfei Gong, Hyojun Go et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11706) · [PDF](https://arxiv.org/pdf/2612.11706) |
-| 2026-12-07 | **Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps**<br><sub>Chih-Hao Lin, Jin Huang, Haoxiang Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11698) · [PDF](https://arxiv.org/pdf/2612.11698) |
-| 2026-12-07 | **UniWAVE: Unifying World as Video for Embodied Intelligence**<br><sub>Yikun Miao, Hongrui Yin, Zhiming Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.11656) · [PDF](https://arxiv.org/pdf/2612.11656) |
 
 ## How it works
 

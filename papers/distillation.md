@@ -4,10 +4,20 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-758 papers · newest submission first
+768 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-09 | **Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**<br><sub>Xvyuan Liu, Honglin Zhang, Zhiheng Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15470) · [PDF](https://arxiv.org/pdf/2612.15470) |
+| 2026-12-09 | **Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training**<br><sub>Zhuoru Ma, Jiahao Zhang, Chuijing Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15211) · [PDF](https://arxiv.org/pdf/2612.15211) |
+| 2026-12-09 | **Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design**<br><sub>Yizhen Luo, Jiashuo Wang, Suyuan Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15018) · [PDF](https://arxiv.org/pdf/2612.15018) · [Code](https://github.com/PharMolix/RL4SBDD) |
+| 2026-12-09 | **Mask-Free Defect Image Generation with Defect Prior Distillation**<br><sub>Tianyu Hao, Fengjun Guo, Li Niu</sub> | [arXiv](https://arxiv.org/abs/2612.14528) · [PDF](https://arxiv.org/pdf/2612.14528) |
+| 2026-12-09 | **Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion**<br><sub>Lu Wang, Zhenyu Zhou, Can Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14481) · [PDF](https://arxiv.org/pdf/2612.14481) |
+| 2026-12-09 | **NaviCraft: Scaling Generalizable 3D Scene Editing in Native 3D Latent Space**<br><sub>Yecong Wan, Fan Li, Mingwen Shao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14469) · [PDF](https://arxiv.org/pdf/2612.14469) |
+| 2026-12-09 | **StreamST: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models**<br><sub>Peilin Sun, Guo-Hua Wang, Xiaohao Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14373) · [PDF](https://arxiv.org/pdf/2612.14373) |
+| 2026-12-09 | **Budget-Conditioned Operator Scheduling for Language Model Program Search**<br><sub>Cai Li, wangbobo, tianhaide et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14209) · [PDF](https://arxiv.org/pdf/2612.14209) |
+| 2026-12-09 | **Recovering Degradations with Generative Models: A Consistency-Aware Distillation Network for Infrared and Visible Image Fusion**<br><sub>Hongwei Yu, Daoqing Zha, Jiawei Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14148) · [PDF](https://arxiv.org/pdf/2612.14148) |
+| 2026-12-08 | **Instruction Distillation for Startup Pitch Ranking: LLMs as a Scalable First-Pass Filter**<br><sub>Mikhail L. Arbuzov, Lee Mosbacker</sub> | [arXiv](https://arxiv.org/abs/2612.14092) · [PDF](https://arxiv.org/pdf/2612.14092) |
 | 2026-12-08 | **Recovery, Transfer and Forgetting with On-Policy Distillation**<br><sub>Ashutosh Adhikari, Florian Strub, Tom Hosking</sub> | [arXiv](https://arxiv.org/abs/2612.13544) · [PDF](https://arxiv.org/pdf/2612.13544) |
 | 2026-12-08 | **Improving Hybrid Attention for Efficient Autoregressive Video Generation**<br><sub>Liuzhou Zhang, Disen Lan, Harold Haodong Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13428) · [PDF](https://arxiv.org/pdf/2612.13428) |
 | 2026-12-08 | **SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking**<br><sub>Yichen Sun, Qirui Liu, Yan Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12969) · [PDF](https://arxiv.org/pdf/2612.12969) |
@@ -34,7 +44,7 @@
 | 2026-12-07 | **StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration**<br><sub>Runguo Li, Zhixuan Liang, Xuhan Sheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10628) · [PDF](https://arxiv.org/pdf/2612.10628) |
 | 2026-12-07 | **JoyInside-Perception-VL: Two-Stage Predictive-Encoder Self-Distillation for Codec-Based Video-Language Models**<br><sub>YuJia Hu, LuYao Wang, JingYi Yuan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10616) · [PDF](https://arxiv.org/pdf/2612.10616) |
 | 2026-12-07 | **Factor Forcing: Distillation Beyond Teacher Matching for Streaming Talking Avatars**<br><sub>Zhizhuo Yin, Yuyang Wang, Pan Hui</sub> | [arXiv](https://arxiv.org/abs/2612.10571) · [PDF](https://arxiv.org/pdf/2612.10571) |
-| 2026-12-07 | **Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers**<br><sub>Jiawei Xin, Minjie Chen</sub> | [arXiv](https://arxiv.org/abs/2612.10488) · [PDF](https://arxiv.org/pdf/2612.10488) |
+| 2026-12-07 | **Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers**<br><sub>Jiawei Xin, Minjie Chen</sub> | [arXiv](https://arxiv.org/abs/2612.10488) · [PDF](https://arxiv.org/pdf/2612.10488) · [Code](https://github.com/SanQing-justsoso/style-not-capability) |
 | 2026-12-07 | **Coarse-to-Sparse Diffusion for Efficient Image and Video Generation**<br><sub>Howard Xiao, Weiwei Wu, Gordon Wetzstein</sub> | [arXiv](https://arxiv.org/abs/2612.10446) · [PDF](https://arxiv.org/pdf/2612.10446) |
 | 2026-12-07 | **Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control**<br><sub>Yan Zhang, Zhiqiang Dong, Rongjian Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.10340) · [PDF](https://arxiv.org/pdf/2612.10340) |
 | 2026-12-06 | **GALA: Global Amortized Latent Attention for KV Cache Compression**<br><sub>Guang Yang, Fengchen Liu</sub> | [arXiv](https://arxiv.org/abs/2612.10105) · [PDF](https://arxiv.org/pdf/2612.10105) |
