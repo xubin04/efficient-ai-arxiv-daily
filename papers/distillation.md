@@ -4,10 +4,21 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-768 papers · newest submission first
+779 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-10 | **SoPhy: Physically Plausible Video Generation via Self-Distillation**<br><sub>Md Haider Zama, David Romero, Salman Khan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17344) · [PDF](https://arxiv.org/pdf/2612.17344) |
+| 2026-12-10 | **DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**<br><sub>Diyuan Hou, Yifan Tang, Zhicheng Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17024) · [PDF](https://arxiv.org/pdf/2612.17024) |
+| 2026-12-10 | **Improved Cross Tokenizer Distillation via Sequence Alignment Maximization**<br><sub>Mohd Abbas Zaidi, Anshumann, Akhil Kedia et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16905) · [PDF](https://arxiv.org/pdf/2612.16905) |
+| 2026-12-10 | **Learning Instance-Specific Timestep Schedules for Few-Step Diffusion Inverse Problems**<br><sub>Yujia Wu, Lingdan Wu, Sicheng Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16859) · [PDF](https://arxiv.org/pdf/2612.16859) |
+| 2026-12-10 | **CARE-OPD: CAlibrated Reward Extrapolation for Multi-Teacher On-Policy Distillation of Flow-Matching Models**<br><sub>Tiankuo Hou, Zhong Fan, Ronghui Mu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16783) · [PDF](https://arxiv.org/pdf/2612.16783) · [Code](https://github.com/tankuccino/CARE-OPD) |
+| 2026-12-10 | **ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation**<br><sub>Jiatong Si, Zhengyang Liang, Zhihan Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16368) · [PDF](https://arxiv.org/pdf/2612.16368) |
+| 2026-12-10 | **HeCo: Fast-Slow Hebbian Co-Processors for Frozen Language Models: Compositional State Tracking with Single-Token Answers and Optimizer-Free Updates**<br><sub>Qifei Wu</sub> | [arXiv](https://arxiv.org/abs/2612.16354) · [PDF](https://arxiv.org/pdf/2612.16354) |
+| 2026-12-10 | **Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation**<br><sub>Tongye Xu, Yumeng Liu, Yijun Fan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16207) · [PDF](https://arxiv.org/pdf/2612.16207) |
+| 2026-12-10 | **Vigil: Scalable Deductive Liveness Verification for RTL**<br><sub>Jingyu Ke, Boxuan Liang, Jingyang Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16181) · [PDF](https://arxiv.org/pdf/2612.16181) |
+| 2026-12-10 | **When Logits Lie: Attacking and Defending Federated LLM Distillation**<br><sub>Sahar Ghoflsaz Ghinani, Elaheh Sadredini</sub> | [arXiv](https://arxiv.org/abs/2612.15974) · [PDF](https://arxiv.org/pdf/2612.15974) |
+| 2026-12-09 | **Healing Unlocks Deep Cross-Layer KV Cache Compression**<br><sub>Denys Ruban, Sukhbinder Singh, Román Orús</sub> | [arXiv](https://arxiv.org/abs/2612.15818) · [PDF](https://arxiv.org/pdf/2612.15818) |
 | 2026-12-09 | **Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**<br><sub>Xvyuan Liu, Honglin Zhang, Zhiheng Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15470) · [PDF](https://arxiv.org/pdf/2612.15470) |
 | 2026-12-09 | **Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training**<br><sub>Zhuoru Ma, Jiahao Zhang, Chuijing Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15211) · [PDF](https://arxiv.org/pdf/2612.15211) |
 | 2026-12-09 | **Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design**<br><sub>Yizhen Luo, Jiashuo Wang, Suyuan Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15018) · [PDF](https://arxiv.org/pdf/2612.15018) · [Code](https://github.com/PharMolix/RL4SBDD) |

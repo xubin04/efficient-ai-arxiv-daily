@@ -4,13 +4,30 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-452 papers · newest submission first
+469 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-10 | **Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU**<br><sub>Hakam Atassi, Noa Zilberman, Amro Awad</sub> | [arXiv](https://arxiv.org/abs/2612.17137) · [PDF](https://arxiv.org/pdf/2612.17137) |
+| 2026-12-10 | **Dual-Column Tensor Parallelism for MoE Inference**<br><sub>Guancheng Du, Qize Yang, Yuqing Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16928) · [PDF](https://arxiv.org/pdf/2612.16928) |
+| 2026-12-10 | **MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking**<br><sub>Boou Jiang, Yichen Hao, Xiangyu Zou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16618) · [PDF](https://arxiv.org/pdf/2612.16618) |
+| 2026-12-10 | **Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving**<br><sub>Junjie Chen, Yang Li, Huijun Shen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16457) · [PDF](https://arxiv.org/pdf/2612.16457) |
+| 2026-12-10 | **FuseFlow: Mega Kernel system for General and Efficient Computation and Communication Overlapping**<br><sub>Mingjun Zhang, Shuyong Zhu, Ruohai You et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16414) · [PDF](https://arxiv.org/pdf/2612.16414) |
+| 2026-12-10 | **Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks**<br><sub>Zeshen Li, Fangming Zhao, Zihan Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16402) · [PDF](https://arxiv.org/pdf/2612.16402) |
+| 2026-12-10 | **CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training**<br><sub>Zhiqiang Tan, Sijie Wang, Wenxiang Lin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16393) · [PDF](https://arxiv.org/pdf/2612.16393) |
+| 2026-12-10 | **JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models**<br><sub>Sule Bai, Ximan Liu, Shi-Yu Tian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16321) · [PDF](https://arxiv.org/pdf/2612.16321) |
+| 2026-12-10 | **KVCC: Compiling KV Cache Optimizations into Production Inference Engines**<br><sub>Yuyang Huang, Yuhan Liu, Rui Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16243) · [PDF](https://arxiv.org/pdf/2612.16243) |
+| 2026-12-10 | **FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation**<br><sub>Yifei Liu, Junbin Pan, Juntong Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16214) · [PDF](https://arxiv.org/pdf/2612.16214) |
+| 2026-12-10 | **Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving**<br><sub>Chaofan Ling, Xuebing Yu, Yingquan Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16206) · [PDF](https://arxiv.org/pdf/2612.16206) |
+| 2026-12-10 | **BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving**<br><sub>Qijing Li, Chiheng Lou, Wencong Lin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16196) · [PDF](https://arxiv.org/pdf/2612.16196) |
+| 2026-12-10 | **Edro: Microsecond-Scale Memory Bandwidth Control on Shared GPUs**<br><sub>Xiayang Jin, Yawen Wang, Francis Y. Yan</sub> | [arXiv](https://arxiv.org/abs/2612.16178) · [PDF](https://arxiv.org/pdf/2612.16178) |
+| 2026-12-10 | **SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse**<br><sub>Rocky Wang, Yuetao Jiang, Bin Liang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16000) · [PDF](https://arxiv.org/pdf/2612.16000) |
+| 2026-12-10 | **Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving**<br><sub>Youhe Jiang, Ziming Mao, Jiayi Nie et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15982) · [PDF](https://arxiv.org/pdf/2612.15982) |
+| 2026-12-09 | **Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters**<br><sub>Haoran Wu, Can Xiao, Hanzhang Shen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15798) · [PDF](https://arxiv.org/pdf/2612.15798) |
+| 2026-12-09 | **HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference**<br><sub>Zifan He, Rui Ma, Yang Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15731) · [PDF](https://arxiv.org/pdf/2612.15731) |
 | 2026-12-09 | **MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design**<br><sub>Yongjun He, Boran Han, Annan Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15467) · [PDF](https://arxiv.org/pdf/2612.15467) |
 | 2026-12-09 | **UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**<br><sub>Jiazhi Mi, Zicong Hong, Jian Lin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15197) · [PDF](https://arxiv.org/pdf/2612.15197) |
-| 2026-12-09 | **Poppins: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compressio**<br><sub>Tiancheng Hu, Zijing Xu, Yilong Luo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15109) · [PDF](https://arxiv.org/pdf/2612.15109) |
+| 2026-12-09 | **Poppins: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compression**<br><sub>Tiancheng Hu, Zijing Xu, Yilong Luo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15109) · [PDF](https://arxiv.org/pdf/2612.15109) |
 | 2026-12-09 | **LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models**<br><sub>Zhaoxu Ding, Yuan Hua, Zhijie Jian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15005) · [PDF](https://arxiv.org/pdf/2612.15005) |
 | 2026-12-09 | **Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving**<br><sub>Tiancheng Zhang, Yunfeng Zhao, Cheng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14893) · [PDF](https://arxiv.org/pdf/2612.14893) |
 | 2026-12-09 | **Ferry: Coordinated Expert Movement in Lossless Batched MoE Offloading**<br><sub>Lingtao Tang, Tiancheng Fei, Gaoqiang Ji et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14885) · [PDF](https://arxiv.org/pdf/2612.14885) |

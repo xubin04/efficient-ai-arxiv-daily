@@ -4,10 +4,21 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-429 papers · newest submission first
+440 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-10 | **Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU**<br><sub>Hakam Atassi, Noa Zilberman, Amro Awad</sub> | [arXiv](https://arxiv.org/abs/2612.17137) · [PDF](https://arxiv.org/pdf/2612.17137) |
+| 2026-12-10 | **Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models**<br><sub>Curtis Siemens</sub> | [arXiv](https://arxiv.org/abs/2612.17084) · [PDF](https://arxiv.org/pdf/2612.17084) |
+| 2026-12-10 | **Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks**<br><sub>Zeshen Li, Fangming Zhao, Zihan Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16402) · [PDF](https://arxiv.org/pdf/2612.16402) |
+| 2026-12-10 | **Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion**<br><sub>Jusen Du, Yuyang Zhao, Yu Cheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16349) · [PDF](https://arxiv.org/pdf/2612.16349) · [Code](https://github.com/JusenD/FrameAttention) |
+| 2026-12-10 | **KVCC: Compiling KV Cache Optimizations into Production Inference Engines**<br><sub>Yuyang Huang, Yuhan Liu, Rui Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16243) · [PDF](https://arxiv.org/pdf/2612.16243) |
+| 2026-12-10 | **Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving**<br><sub>Chaofan Ling, Xuebing Yu, Yingquan Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16206) · [PDF](https://arxiv.org/pdf/2612.16206) |
+| 2026-12-10 | **BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving**<br><sub>Qijing Li, Chiheng Lou, Wencong Lin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16196) · [PDF](https://arxiv.org/pdf/2612.16196) |
+| 2026-12-09 | **Healing Unlocks Deep Cross-Layer KV Cache Compression**<br><sub>Denys Ruban, Sukhbinder Singh, Román Orús</sub> | [arXiv](https://arxiv.org/abs/2612.15818) · [PDF](https://arxiv.org/pdf/2612.15818) |
+| 2026-12-09 | **SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation**<br><sub>Bowen Lin, Zhenghui Guo, Fanjiang Ye et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15740) · [PDF](https://arxiv.org/pdf/2612.15740) · [Code](https://github.com/linbowen0719-beep/SuBitKV) |
+| 2026-12-09 | **HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference**<br><sub>Zifan He, Rui Ma, Yang Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15731) · [PDF](https://arxiv.org/pdf/2612.15731) |
+| 2026-12-09 | **SparseHBF: Efficient KV Management for Native Sparse Attention on High-Bandwidth Flash**<br><sub>Yifan Zhou, Tongbin Zhao, Shuzhang Zhong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15728) · [PDF](https://arxiv.org/pdf/2612.15728) |
 | 2026-12-09 | **Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training**<br><sub>Zhuoru Ma, Jiahao Zhang, Chuijing Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15211) · [PDF](https://arxiv.org/pdf/2612.15211) |
 | 2026-12-09 | **UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**<br><sub>Jiazhi Mi, Zicong Hong, Jian Lin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15197) · [PDF](https://arxiv.org/pdf/2612.15197) |
 | 2026-12-09 | **REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models**<br><sub>Minyoung Lee, Ki-Seok Chung</sub> | [arXiv](https://arxiv.org/abs/2612.14464) · [PDF](https://arxiv.org/pdf/2612.14464) · [Code](https://github.com/lmo970901/REFILL) |
