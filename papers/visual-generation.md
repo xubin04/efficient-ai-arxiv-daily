@@ -4,11 +4,15 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-405 papers · newest submission first
+409 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-11 | **Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model**<br><sub>Shengming Yin, Zhening Liu, Ningyuan Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18943) · [PDF](https://arxiv.org/pdf/2612.18943) |
+| 2026-12-11 | **From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars**<br><sub>Andrija Petrović, Miloš Milićević, Emilija Stevanović et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18661) · [PDF](https://arxiv.org/pdf/2612.18661) |
+| 2026-12-11 | **DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation**<br><sub>Xiaoxi Liang, Yishan Huang, Jiasheng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18615) · [PDF](https://arxiv.org/pdf/2612.18615) · [Code](https://github.com/shawksliang/DECODE) |
 | 2026-12-10 | **SoPhy: Physically Plausible Video Generation via Self-Distillation**<br><sub>Md Haider Zama, David Romero, Salman Khan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17344) · [PDF](https://arxiv.org/pdf/2612.17344) |
+| 2026-12-10 | **Energy-Efficient Generative AI Inference Through Hybrid Stochastic Computing and Monolithic 3D Near-Memory Co-Design**<br><sub>Bipin Thapa Magar, Ishan Thakkar, Sudeep Pasricha</sub> | [arXiv](https://arxiv.org/abs/2612.17516) · [PDF](https://arxiv.org/pdf/2612.17516) |
 | 2026-12-10 | **DirectCrowd: Direct Clean-Target Prediction with Conditional Diffusion for Crowd Density Forecasting**<br><sub>Miaogen Ling, Yuchen Ni, Yubao Sun</sub> | [arXiv](https://arxiv.org/abs/2612.16686) · [PDF](https://arxiv.org/pdf/2612.16686) |
 | 2026-12-10 | **Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion**<br><sub>Jusen Du, Yuyang Zhao, Yu Cheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16349) · [PDF](https://arxiv.org/pdf/2612.16349) · [Code](https://github.com/JusenD/FrameAttention) |
 | 2026-12-09 | **SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation**<br><sub>Bowen Lin, Zhenghui Guo, Fanjiang Ye et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15740) · [PDF](https://arxiv.org/pdf/2612.15740) · [Code](https://github.com/linbowen0719-beep/SuBitKV) |

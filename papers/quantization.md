@@ -4,14 +4,21 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-392 papers · newest submission first
+399 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-11 | **Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models**<br><sub>Gennaro Gala, Johannes C. Thiele, Xin Wang</sub> | [arXiv](https://arxiv.org/abs/2612.18699) · [PDF](https://arxiv.org/pdf/2612.18699) |
+| 2026-12-11 | **Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses**<br><sub>Bowen Wang, Diyou Shen, Chi Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18491) · [PDF](https://arxiv.org/pdf/2612.18491) |
+| 2026-12-11 | **Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL**<br><sub>Lejs Behric</sub> | [arXiv](https://arxiv.org/abs/2612.18291) · [PDF](https://arxiv.org/pdf/2612.18291) |
+| 2026-12-11 | **Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression**<br><sub>Lixinran Tang, Wenxuan Zhou, Zhihao Qu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18227) · [PDF](https://arxiv.org/pdf/2612.18227) |
+| 2026-12-11 | **QuantEL: Quantization-Informed Activation Editing Localization for Hallucination Mitigation in Quantized LLMs**<br><sub>Tianbo Wang, Lingyan Meng, Yuqing Ma et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17917) · [PDF](https://arxiv.org/pdf/2612.17917) |
+| 2026-12-11 | **Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?**<br><sub>Oitijhya Hoque, Tasinul Islam Ahon, Sheikh Azizul Hakim</sub> | [arXiv](https://arxiv.org/abs/2612.17862) · [PDF](https://arxiv.org/pdf/2612.17862) |
 | 2026-12-10 | **LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine**<br><sub>Guanxiong Luo, Qianjun Zheng, Tianchi Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15928) · [PDF](https://arxiv.org/pdf/2612.15928) |
 | 2026-12-09 | **Healing Unlocks Deep Cross-Layer KV Cache Compression**<br><sub>Denys Ruban, Sukhbinder Singh, Román Orús</sub> | [arXiv](https://arxiv.org/abs/2612.15818) · [PDF](https://arxiv.org/pdf/2612.15818) |
 | 2026-12-09 | **SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation**<br><sub>Bowen Lin, Zhenghui Guo, Fanjiang Ye et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15740) · [PDF](https://arxiv.org/pdf/2612.15740) · [Code](https://github.com/linbowen0719-beep/SuBitKV) |
 | 2026-12-09 | **FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs**<br><sub>Swastik Bhattacharya, Dipali Jain, Amisha Srivastava et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15379) · [PDF](https://arxiv.org/pdf/2612.15379) |
+| 2026-12-09 | **Bias in Quantized MLLMs: Abstention Shifts and Output Instability**<br><sub>Satya Uday Sanku, Zaima Zarnaz, Ian Cody Koratsky et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18591) · [PDF](https://arxiv.org/pdf/2612.18591) |
 | 2026-12-08 | **Trajectory-Aware Precision Scheduling for FP4 Attention in Video Diffusion Transformers**<br><sub>Jingru Li, Zhi Chen</sub> | [arXiv](https://arxiv.org/abs/2612.13017) · [PDF](https://arxiv.org/pdf/2612.13017) |
 | 2026-12-08 | **BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores**<br><sub>Liang Qiao, Yue Dai, Jiali Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.13790) · [PDF](https://arxiv.org/pdf/2612.13790) |
 | 2026-12-08 | **Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving**<br><sub>Jeffrey T. H. Wong, Cheng Zhang, Wayne Luk et al.</sub> | [arXiv](https://arxiv.org/abs/2612.12957) · [PDF](https://arxiv.org/pdf/2612.12957) |

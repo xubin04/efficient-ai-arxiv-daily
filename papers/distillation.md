@@ -4,10 +4,18 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-779 papers · newest submission first
+787 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-11 | **Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model**<br><sub>Shengming Yin, Zhening Liu, Ningyuan Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18943) · [PDF](https://arxiv.org/pdf/2612.18943) |
+| 2026-12-11 | **There and Back Again: Higher-Order Bidirectional Consistency for Few-Step Flow Matching**<br><sub>Krishna Srikar Durbha, Shashank Gupta, Alan C. Bovik</sub> | [arXiv](https://arxiv.org/abs/2612.18933) · [PDF](https://arxiv.org/pdf/2612.18933) |
+| 2026-12-11 | **From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars**<br><sub>Andrija Petrović, Miloš Milićević, Emilija Stevanović et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18661) · [PDF](https://arxiv.org/pdf/2612.18661) |
+| 2026-12-11 | **DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation**<br><sub>Xiaoxi Liang, Yishan Huang, Jiasheng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18615) · [PDF](https://arxiv.org/pdf/2612.18615) · [Code](https://github.com/shawksliang/DECODE) |
+| 2026-12-11 | **Cross-modal Heterogeneous Privileged Policy Optimization for Medical Image Understanding**<br><sub>Juntao Jiang, Wenqi Zhong, Guangyu Guo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18150) · [PDF](https://arxiv.org/pdf/2612.18150) |
+| 2026-12-11 | **σ-Shift: Rethinking Flow Initialization for One-Step Action Generation in World-Action Models**<br><sub>Lin Li, Song Jin, Long Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18007) · [PDF](https://arxiv.org/pdf/2612.18007) |
+| 2026-12-11 | **Fast Cross-Domain Image Composition via One-Step Inversion**<br><sub>Sunghyun Kim, Sangbeom Han, Minsik Lee</sub> | [arXiv](https://arxiv.org/abs/2612.17929) · [PDF](https://arxiv.org/pdf/2612.17929) |
+| 2026-12-10 | **The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient**<br><sub>Yufa Zhou, Yu Li</sub> | [arXiv](https://arxiv.org/abs/2612.17722) · [PDF](https://arxiv.org/pdf/2612.17722) · [Code](https://github.com/MasterZhou1/posttrain-arithmetic) |
 | 2026-12-10 | **SoPhy: Physically Plausible Video Generation via Self-Distillation**<br><sub>Md Haider Zama, David Romero, Salman Khan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17344) · [PDF](https://arxiv.org/pdf/2612.17344) |
 | 2026-12-10 | **DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**<br><sub>Diyuan Hou, Yifan Tang, Zhicheng Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17024) · [PDF](https://arxiv.org/pdf/2612.17024) |
 | 2026-12-10 | **Improved Cross Tokenizer Distillation via Sequence Alignment Maximization**<br><sub>Mohd Abbas Zaidi, Anshumann, Akhil Kedia et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16905) · [PDF](https://arxiv.org/pdf/2612.16905) |

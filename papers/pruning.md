@@ -4,10 +4,13 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-379 papers · newest submission first
+382 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-11 | **SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models**<br><sub>Wenbo Li, Ji Ma, Wei Suo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18674) · [PDF](https://arxiv.org/pdf/2612.18674) |
+| 2026-12-11 | **Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses**<br><sub>Bowen Wang, Diyou Shen, Chi Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18491) · [PDF](https://arxiv.org/pdf/2612.18491) |
+| 2026-12-11 | **From Tokens to Physical Evidence: Query-Aware Visual Compression for Efficient 3D-VLMs**<br><sub>Mu Qiao, Jie Yin, Yunzhi Zhuge et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18487) · [PDF](https://arxiv.org/pdf/2612.18487) |
 | 2026-12-10 | **Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models**<br><sub>Miyeon Kim, Yoonseo Chung, Richeng Xuan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17189) · [PDF](https://arxiv.org/pdf/2612.17189) |
 | 2026-12-10 | **ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation**<br><sub>Jiatong Si, Zhengyang Liang, Zhihan Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16368) · [PDF](https://arxiv.org/pdf/2612.16368) |
 | 2026-12-09 | **Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity**<br><sub>Hanyun Cui, Fansen Meng, Yuan Meng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15336) · [PDF](https://arxiv.org/pdf/2612.15336) · [Code](https://github.com/ZzzzzzHhhhhhh/Rethinking-VLM-Calibration) |

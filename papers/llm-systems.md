@@ -4,10 +4,17 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-469 papers · newest submission first
+476 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-11 | **ResGate: A Category Firewall for Selectively Serving Abliterated Language Models**<br><sub>Kai Ni, Jiaming Li</sub> | [arXiv](https://arxiv.org/abs/2612.18498) · [PDF](https://arxiv.org/pdf/2612.18498) |
+| 2026-12-11 | **RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving**<br><sub>Juntong Wu, Junyi Chen, Yifei Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18163) · [PDF](https://arxiv.org/pdf/2612.18163) |
+| 2026-12-11 | **Unison: Unifying Weight Synchronization and Weight Offloading for LLM RL Post-Training via CXL Memory Pool**<br><sub>Xi Wang, Yizhuo Liang, Taeyoon Kim et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18092) · [PDF](https://arxiv.org/pdf/2612.18092) |
+| 2026-12-11 | **Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision**<br><sub>Tianle Zhou, Yang Zhang, Tianyu Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18060) · [PDF](https://arxiv.org/pdf/2612.18060) |
+| 2026-12-11 | **No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference**<br><sub>Ting Sun, Yixuan Qiu, Yanru Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18018) · [PDF](https://arxiv.org/pdf/2612.18018) |
+| 2026-12-10 | **Premix: Towards Optimal Caching for Hybrid LLM Serving**<br><sub>Yi Pan, Yibo Wu, Kan Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17776) · [PDF](https://arxiv.org/pdf/2612.17776) |
+| 2026-12-10 | **BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving**<br><sub>Xiangchen Li, Falong Fan, Saeid Ghafouri et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17590) · [PDF](https://arxiv.org/pdf/2612.17590) |
 | 2026-12-10 | **Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU**<br><sub>Hakam Atassi, Noa Zilberman, Amro Awad</sub> | [arXiv](https://arxiv.org/abs/2612.17137) · [PDF](https://arxiv.org/pdf/2612.17137) |
 | 2026-12-10 | **Dual-Column Tensor Parallelism for MoE Inference**<br><sub>Guancheng Du, Qize Yang, Yuqing Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16928) · [PDF](https://arxiv.org/pdf/2612.16928) |
 | 2026-12-10 | **MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking**<br><sub>Boou Jiang, Yichen Hao, Xiangyu Zou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16618) · [PDF](https://arxiv.org/pdf/2612.16618) |

@@ -4,10 +4,15 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-273 papers · newest submission first
+278 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-11 | **AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation**<br><sub>Weiying Zheng, Pengxin Guo, Zhiqi Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18712) · [PDF](https://arxiv.org/pdf/2612.18712) |
+| 2026-12-11 | **FluxLoRA: Flux-Limited Dynamical Low-Rank Adaptation under Noisy Pseudo-Labels**<br><sub>Hongyang He, Xinyuan Song, Daizong Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18687) · [PDF](https://arxiv.org/pdf/2612.18687) |
+| 2026-12-11 | **ViPDA: Harness Pre-trained Visual Priors with Dual-Path Adaptation for Improved VLM Industrial Anomaly Detection**<br><sub>Guangpin Tao, Kangxin Yin, Shirong Zou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18297) · [PDF](https://arxiv.org/pdf/2612.18297) |
+| 2026-12-11 | **ET$^5$: Efficient Initialization for Linearizing Vision Transformers with Test-Time Training**<br><sub>Guangfu Guo, Xiaoqian Lu, Linsey Pang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17844) · [PDF](https://arxiv.org/pdf/2612.17844) |
+| 2026-12-10 | **Transformer-in-Paper and The Next Word Lab: An open hands-on resource for language-model literacy**<br><sub>Vijayaraj Nagarajan, Yingyos Jittayasothorn, Rachel R. Caspi</sub> | [arXiv](https://arxiv.org/abs/2612.17593) · [PDF](https://arxiv.org/pdf/2612.17593) · [Code](https://github.com/graphanalytics/next-word-lab/) |
 | 2026-12-10 | **Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents**<br><sub>Akshat Pandey, Aryan Jain, Sarwari Mallela et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17231) · [PDF](https://arxiv.org/pdf/2612.17231) |
 | 2026-12-10 | **Implicit Orthogonal Routing in LoRA Merging**<br><sub>Gal Aharoni, Lior Wolf</sub> | [arXiv](https://arxiv.org/abs/2612.16644) · [PDF](https://arxiv.org/pdf/2612.16644) |
 | 2026-12-09 | **CoPE: Correcting Propagated and Coupled Compression Errors for Post-Training LLM Pruning**<br><sub>Heming Lu, Chao Zhang, Hang Zou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14972) · [PDF](https://arxiv.org/pdf/2612.14972) |

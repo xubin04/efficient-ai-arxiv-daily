@@ -4,10 +4,16 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-440 papers · newest submission first
+446 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-11 | **Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model**<br><sub>Shengming Yin, Zhening Liu, Ningyuan Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18943) · [PDF](https://arxiv.org/pdf/2612.18943) |
+| 2026-12-11 | **TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection**<br><sub>George Pavlidis, Vasileios Arampatzakis, Vasileios Sevetlidis</sub> | [arXiv](https://arxiv.org/abs/2612.18394) · [PDF](https://arxiv.org/pdf/2612.18394) · [Code](https://github.com/gpavlid/TailKeep) |
+| 2026-12-11 | **Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression**<br><sub>Lixinran Tang, Wenxuan Zhou, Zhihao Qu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18227) · [PDF](https://arxiv.org/pdf/2612.18227) |
+| 2026-12-10 | **Premix: Towards Optimal Caching for Hybrid LLM Serving**<br><sub>Yi Pan, Yibo Wu, Kan Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17776) · [PDF](https://arxiv.org/pdf/2612.17776) |
+| 2026-12-10 | **BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving**<br><sub>Xiangchen Li, Falong Fan, Saeid Ghafouri et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17590) · [PDF](https://arxiv.org/pdf/2612.17590) |
+| 2026-12-10 | **Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking**<br><sub>Prajwal Singhania, Emir Gencer, Abhinav Bhatele</sub> | [arXiv](https://arxiv.org/abs/2612.17570) · [PDF](https://arxiv.org/pdf/2612.17570) |
 | 2026-12-10 | **Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU**<br><sub>Hakam Atassi, Noa Zilberman, Amro Awad</sub> | [arXiv](https://arxiv.org/abs/2612.17137) · [PDF](https://arxiv.org/pdf/2612.17137) |
 | 2026-12-10 | **Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models**<br><sub>Curtis Siemens</sub> | [arXiv](https://arxiv.org/abs/2612.17084) · [PDF](https://arxiv.org/pdf/2612.17084) |
 | 2026-12-10 | **Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks**<br><sub>Zeshen Li, Fangming Zhao, Zihan Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16402) · [PDF](https://arxiv.org/pdf/2612.16402) |
