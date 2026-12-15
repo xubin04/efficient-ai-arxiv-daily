@@ -4,10 +4,22 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-446 papers · newest submission first
+458 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-14 | **DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving**<br><sub>Hongyu Su, Kun Quan, Shuai Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22714) · [PDF](https://arxiv.org/pdf/2612.22714) |
+| 2026-12-14 | **Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading**<br><sub>Yikang Yue, Yuqi Xue, Chen Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22688) · [PDF](https://arxiv.org/pdf/2612.22688) |
+| 2026-12-14 | **Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark**<br><sub>Anton Sokolov</sub> | [arXiv](https://arxiv.org/abs/2612.22551) · [PDF](https://arxiv.org/pdf/2612.22551) |
+| 2026-12-14 | **Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving**<br><sub>Sheng Xiang, Zihe Wei, Longbin Lai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22271) · [PDF](https://arxiv.org/pdf/2612.22271) |
+| 2026-12-14 | **SEE-Attn: Simple, Effective, and Efficient Attention for MiniMax-H3 Video Generation**<br><sub>Yunfeng Wu, Liwei Xu, Jun Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22110) · [PDF](https://arxiv.org/pdf/2612.22110) |
+| 2026-12-14 | **Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory**<br><sub>Kuai Yu, Shengwen Liang</sub> | [arXiv](https://arxiv.org/abs/2612.21580) · [PDF](https://arxiv.org/pdf/2612.21580) |
+| 2026-12-14 | **Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference**<br><sub>Maxwell Michalec, Swamit Tannu, Gurindar S. Sohi</sub> | [arXiv](https://arxiv.org/abs/2612.21497) · [PDF](https://arxiv.org/pdf/2612.21497) |
+| 2026-12-13 | **Do Linear Layers Really Remember? Disentangling Recurrent Memory from Softmax Free-Riding in Hybrid LLMs**<br><sub>Qi Lu, Shiyan Tong, Shujie Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.20573) · [PDF](https://arxiv.org/pdf/2612.20573) |
+| 2026-12-13 | **Interlace: Reclaiming Host KV Cache for LLM Agent Workflows**<br><sub>Hailiang Zhao, Wenzhuo Qian, Yufei Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.20381) · [PDF](https://arxiv.org/pdf/2612.20381) |
+| 2026-12-12 | **NaCo: Visual Context Compression for Native MLLMs via Atomic Cluster--Singleton Coverage**<br><sub>Xiuyang Wu, Yangning Li, Shuo Guo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19903) · [PDF](https://arxiv.org/pdf/2612.19903) |
+| 2026-12-12 | **DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention**<br><sub>Nuo Shen, Ziyu Zhong, Yuhuan Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19852) · [PDF](https://arxiv.org/pdf/2612.19852) |
+| 2026-12-11 | **Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness**<br><sub>Ruoling Qi, Yirui Liu, Xuaner Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19499) · [PDF](https://arxiv.org/pdf/2612.19499) |
 | 2026-12-11 | **Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model**<br><sub>Shengming Yin, Zhening Liu, Ningyuan Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18943) · [PDF](https://arxiv.org/pdf/2612.18943) |
 | 2026-12-11 | **TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection**<br><sub>George Pavlidis, Vasileios Arampatzakis, Vasileios Sevetlidis</sub> | [arXiv](https://arxiv.org/abs/2612.18394) · [PDF](https://arxiv.org/pdf/2612.18394) · [Code](https://github.com/gpavlid/TailKeep) |
 | 2026-12-11 | **Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression**<br><sub>Lixinran Tang, Wenxuan Zhou, Zhihao Qu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18227) · [PDF](https://arxiv.org/pdf/2612.18227) |
@@ -26,7 +38,7 @@
 | 2026-12-09 | **HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference**<br><sub>Zifan He, Rui Ma, Yang Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15731) · [PDF](https://arxiv.org/pdf/2612.15731) |
 | 2026-12-09 | **SparseHBF: Efficient KV Management for Native Sparse Attention on High-Bandwidth Flash**<br><sub>Yifan Zhou, Tongbin Zhao, Shuzhang Zhong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15728) · [PDF](https://arxiv.org/pdf/2612.15728) |
 | 2026-12-09 | **Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training**<br><sub>Zhuoru Ma, Jiahao Zhang, Chuijing Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15211) · [PDF](https://arxiv.org/pdf/2612.15211) |
-| 2026-12-09 | **UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**<br><sub>Jiazhi Mi, Zicong Hong, Jian Lin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15197) · [PDF](https://arxiv.org/pdf/2612.15197) |
+| 2026-12-09 | **UnifiedSparse: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving**<br><sub>Jiazhi Mi, Zicong Hong, Jian Lin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15197) · [PDF](https://arxiv.org/pdf/2612.15197) |
 | 2026-12-09 | **REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models**<br><sub>Minyoung Lee, Ki-Seok Chung</sub> | [arXiv](https://arxiv.org/abs/2612.14464) · [PDF](https://arxiv.org/pdf/2612.14464) · [Code](https://github.com/lmo970901/REFILL) |
 | 2026-12-09 | **Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration**<br><sub>Chenxuan Yao, Hua Cheng, Mingqi Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14422) · [PDF](https://arxiv.org/pdf/2612.14422) |
 | 2026-12-09 | **Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse**<br><sub>Karthik Namboori, Agrim Bari, Dhruv Deshmukh et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14344) · [PDF](https://arxiv.org/pdf/2612.14344) |

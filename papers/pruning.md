@@ -4,13 +4,26 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-382 papers · newest submission first
+395 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-14 | **Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading**<br><sub>Yikang Yue, Yuqi Xue, Chen Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22688) · [PDF](https://arxiv.org/pdf/2612.22688) |
+| 2026-12-14 | **AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems**<br><sub>Donghwa Kang, Mingyu Jun, Doohyun Kim et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22073) · [PDF](https://arxiv.org/pdf/2612.22073) |
+| 2026-12-14 | **WETAP: Width-Entropy-Aware Token Tree with Probability-Depth Pruning for LLM Speculative Decoding**<br><sub>Leiquan Zheng, Yuan Liu</sub> | [arXiv](https://arxiv.org/abs/2612.21876) · [PDF](https://arxiv.org/pdf/2612.21876) |
+| 2026-12-14 | **Subset Selection Techniques for Robust and Efficient Machine Learning**<br><sub>Kiran Purohit</sub> | [arXiv](https://arxiv.org/abs/2612.21772) · [PDF](https://arxiv.org/pdf/2612.21772) |
+| 2026-12-14 | **Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs**<br><sub>Yangfu Zhu, Hang Feng, Pengpeng Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.21710) · [PDF](https://arxiv.org/pdf/2612.21710) |
+| 2026-12-13 | **One Set, Every Step: Horizon-Resolved Token Pruning for Vision-Language-Action Models**<br><sub>Jing Li, Hongyu Qu, Rongxing Ding et al.</sub> | [arXiv](https://arxiv.org/abs/2612.21026) · [PDF](https://arxiv.org/pdf/2612.21026) |
+| 2026-12-13 | **LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity**<br><sub>Sukmin Cho, Jihoon Kim, Seungjae Moon et al.</sub> | [arXiv](https://arxiv.org/abs/2612.20507) · [PDF](https://arxiv.org/pdf/2612.20507) |
+| 2026-12-13 | **The Cost of Pruning Looped Language Models**<br><sub>Aakash Kumar Nain, Ayush Thakur, Anmol Sharma</sub> | [arXiv](https://arxiv.org/abs/2612.20448) · [PDF](https://arxiv.org/pdf/2612.20448) |
+| 2026-12-13 | **MIGPruner: Exploring Adaptive Visual Token Allocation via Marginal Information Gain for Efficient MLLMs**<br><sub>Liupeng Li, Zhongbo Cao, Zhenyu Lu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.20431) · [PDF](https://arxiv.org/pdf/2612.20431) |
+| 2026-12-12 | **NaCo: Visual Context Compression for Native MLLMs via Atomic Cluster--Singleton Coverage**<br><sub>Xiuyang Wu, Yangning Li, Shuo Guo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19903) · [PDF](https://arxiv.org/pdf/2612.19903) |
+| 2026-12-12 | **Puget: A Spatiotemporal-Relevance Patch Pruner for High-Throughput Video LLMs**<br><sub>Chanwut Kittivorawong, Litao Hu, Zhaoning Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19674) · [PDF](https://arxiv.org/pdf/2612.19674) |
+| 2026-12-12 | **Anchor-Segment Consolidation for Token-Efficient Omni-Model Video Understanding**<br><sub>Han Wang, Hao Wu, Yajie Chai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19628) · [PDF](https://arxiv.org/pdf/2612.19628) |
 | 2026-12-11 | **SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models**<br><sub>Wenbo Li, Ji Ma, Wei Suo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18674) · [PDF](https://arxiv.org/pdf/2612.18674) |
 | 2026-12-11 | **Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses**<br><sub>Bowen Wang, Diyou Shen, Chi Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18491) · [PDF](https://arxiv.org/pdf/2612.18491) |
 | 2026-12-11 | **From Tokens to Physical Evidence: Query-Aware Visual Compression for Efficient 3D-VLMs**<br><sub>Mu Qiao, Jie Yin, Yunzhi Zhuge et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18487) · [PDF](https://arxiv.org/pdf/2612.18487) |
+| 2026-12-11 | **LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models**<br><sub>Liangrui Li</sub> | [arXiv](https://arxiv.org/abs/2612.19204) · [PDF](https://arxiv.org/pdf/2612.19204) · [Code](https://github.com/larryllr/LuckySpec) |
 | 2026-12-10 | **Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models**<br><sub>Miyeon Kim, Yoonseo Chung, Richeng Xuan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17189) · [PDF](https://arxiv.org/pdf/2612.17189) |
 | 2026-12-10 | **ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation**<br><sub>Jiatong Si, Zhengyang Liang, Zhihan Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16368) · [PDF](https://arxiv.org/pdf/2612.16368) |
 | 2026-12-09 | **Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity**<br><sub>Hanyun Cui, Fansen Meng, Yuan Meng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15336) · [PDF](https://arxiv.org/pdf/2612.15336) · [Code](https://github.com/ZzzzzzHhhhhhh/Rethinking-VLM-Calibration) |

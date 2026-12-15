@@ -4,11 +4,20 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-241 papers · newest submission first
+250 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-14 | **Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading**<br><sub>Yikang Yue, Yuqi Xue, Chen Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22688) · [PDF](https://arxiv.org/pdf/2612.22688) |
+| 2026-12-14 | **Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving**<br><sub>Sheng Xiang, Zihe Wei, Longbin Lai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22271) · [PDF](https://arxiv.org/pdf/2612.22271) |
+| 2026-12-14 | **WETAP: Width-Entropy-Aware Token Tree with Probability-Depth Pruning for LLM Speculative Decoding**<br><sub>Leiquan Zheng, Yuan Liu</sub> | [arXiv](https://arxiv.org/abs/2612.21876) · [PDF](https://arxiv.org/pdf/2612.21876) |
+| 2026-12-13 | **SHORE: Parallel Decoding of Masked Diffusion LLMs under Spatial Uncertainty**<br><sub>Junzhao Huang, Tai Yu, Yiming Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.20394) · [PDF](https://arxiv.org/pdf/2612.20394) · [Code](https://github.com/sugarblock233/SHORE) |
+| 2026-12-12 | **SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs**<br><sub>Tianao Li, Yizhou Luo, Yanbo Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19820) · [PDF](https://arxiv.org/pdf/2612.19820) |
+| 2026-12-12 | **When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE**<br><sub>Fanzhe Wei, Tong Li, Xing Fang</sub> | [arXiv](https://arxiv.org/abs/2612.19754) · [PDF](https://arxiv.org/pdf/2612.19754) |
+| 2026-12-11 | **Coherent Parallel Drafting for Speculative Decoding in Looped Language Models**<br><sub>Tianyi Zhao, Chen Chen</sub> | [arXiv](https://arxiv.org/abs/2612.19421) · [PDF](https://arxiv.org/pdf/2612.19421) |
+| 2026-12-11 | **Consolidating Specialized Drafters for Multi-Domain Speculative Decoding**<br><sub>HamidReza Imani, Ali Suvizi, Rasool Sharifi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19412) · [PDF](https://arxiv.org/pdf/2612.19412) |
 | 2026-12-11 | **How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding**<br><sub>Chang Han, Yijie Hu, Wenhan Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18604) · [PDF](https://arxiv.org/pdf/2612.18604) |
+| 2026-12-11 | **LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models**<br><sub>Liangrui Li</sub> | [arXiv](https://arxiv.org/abs/2612.19204) · [PDF](https://arxiv.org/pdf/2612.19204) · [Code](https://github.com/larryllr/LuckySpec) |
 | 2026-12-10 | **Don&#x27;t Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation**<br><sub>Juhyung Ha, Yu Wang, Frangil M Ramirez et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16102) · [PDF](https://arxiv.org/pdf/2612.16102) |
 | 2026-12-09 | **Diffusion Test-Time Scaling via Memory-Induced Sampling and Detail-Sensitive Reward**<br><sub>Yining Huang, Jinglin Liang, Chao Yin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14244) · [PDF](https://arxiv.org/pdf/2612.14244) |
 | 2026-12-09 | **TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference**<br><sub>Yong Wu, GuoZhi Zhao, TengTeng Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.14213) · [PDF](https://arxiv.org/pdf/2612.14213) |

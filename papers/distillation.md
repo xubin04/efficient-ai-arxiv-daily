@@ -4,10 +4,21 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-787 papers · newest submission first
+799 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-14 | **GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors**<br><sub>Qi Wu, Tarasha Khurana, Deva Ramanan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22925) · [PDF](https://arxiv.org/pdf/2612.22925) |
+| 2026-12-14 | **Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning**<br><sub>Khiem Vuong, Nikhil Keetha, Johannes Schönberger et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22924) · [PDF](https://arxiv.org/pdf/2612.22924) |
+| 2026-12-14 | **One Rollout Is Enough: Offline On-Policy Distillation for Vision-Language Models**<br><sub>Chunze Yang, Yutong Luo, Qidong Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.21623) · [PDF](https://arxiv.org/pdf/2612.21623) · [Code](https://github.com/Pureeeee/R3-OPD) |
+| 2026-12-13 | **Does Better Rationale Generation Improve Classification? Context-Aware Fusion and Dual-Head Reasoning Distillation for Small Language Models**<br><sub>Guibin Chen</sub> | [arXiv](https://arxiv.org/abs/2612.21229) · [PDF](https://arxiv.org/pdf/2612.21229) |
+| 2026-12-13 | **Spatially-Grounded Long Video Generation with Self Geometry Forcing**<br><sub>Chenguo Lin, Panwang Pan, Bowen Xue et al.</sub> | [arXiv](https://arxiv.org/abs/2612.21014) · [PDF](https://arxiv.org/pdf/2612.21014) |
+| 2026-12-13 | **Do Linear Layers Really Remember? Disentangling Recurrent Memory from Softmax Free-Riding in Hybrid LLMs**<br><sub>Qi Lu, Shiyan Tong, Shujie Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.20573) · [PDF](https://arxiv.org/pdf/2612.20573) |
+| 2026-12-13 | **FaithfulEdit: Faithful, Fast, and Training-free Source-to-Target Image Editing via Schrödinger Bridge Transition**<br><sub>Shaoliang Xu, Zehua Chen, Andong Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.20373) · [PDF](https://arxiv.org/pdf/2612.20373) |
+| 2026-12-13 | **Why Use Rollouts Only Once? Encore: Efficient On-Policy Distillation with Anchored Rollout Reuse**<br><sub>Yu Fei, Simin Fan, Genglin Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.20324) · [PDF](https://arxiv.org/pdf/2612.20324) |
+| 2026-12-12 | **Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior**<br><sub>Chen Yang</sub> | [arXiv](https://arxiv.org/abs/2612.20160) · [PDF](https://arxiv.org/pdf/2612.20160) · [Code](https://github.com/healthonrails/annolid) |
+| 2026-12-12 | **Delay-Aware Online Distillation Scheduling for Continual Adaptation of Edge LLMs**<br><sub>Wenhao Yuan, Chenchen Lin, Jian Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19665) · [PDF](https://arxiv.org/pdf/2612.19665) |
+| 2026-12-12 | **Anchor-Segment Consolidation for Token-Efficient Omni-Model Video Understanding**<br><sub>Han Wang, Hao Wu, Yajie Chai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19628) · [PDF](https://arxiv.org/pdf/2612.19628) |
 | 2026-12-11 | **Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model**<br><sub>Shengming Yin, Zhening Liu, Ningyuan Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18943) · [PDF](https://arxiv.org/pdf/2612.18943) |
 | 2026-12-11 | **There and Back Again: Higher-Order Bidirectional Consistency for Few-Step Flow Matching**<br><sub>Krishna Srikar Durbha, Shashank Gupta, Alan C. Bovik</sub> | [arXiv](https://arxiv.org/abs/2612.18933) · [PDF](https://arxiv.org/pdf/2612.18933) |
 | 2026-12-11 | **From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars**<br><sub>Andrija Petrović, Miloš Milićević, Emilija Stevanović et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18661) · [PDF](https://arxiv.org/pdf/2612.18661) |
@@ -30,6 +41,7 @@
 | 2026-12-09 | **Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**<br><sub>Xvyuan Liu, Honglin Zhang, Zhiheng Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15470) · [PDF](https://arxiv.org/pdf/2612.15470) |
 | 2026-12-09 | **Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training**<br><sub>Zhuoru Ma, Jiahao Zhang, Chuijing Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15211) · [PDF](https://arxiv.org/pdf/2612.15211) |
 | 2026-12-09 | **Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design**<br><sub>Yizhen Luo, Jiashuo Wang, Suyuan Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.15018) · [PDF](https://arxiv.org/pdf/2612.15018) · [Code](https://github.com/PharMolix/RL4SBDD) |
+| 2026-12-09 | **KRIOS: Knowledge Boundary-Grounded On-Policy Self-Distillation for Medical Vision-Language Models**<br><sub>Guanyu Chen, Jia Han, Ying Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19176) · [PDF](https://arxiv.org/pdf/2612.19176) |
 | 2026-12-09 | **Mask-Free Defect Image Generation with Defect Prior Distillation**<br><sub>Tianyu Hao, Fengjun Guo, Li Niu</sub> | [arXiv](https://arxiv.org/abs/2612.14528) · [PDF](https://arxiv.org/pdf/2612.14528) |
 | 2026-12-09 | **Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion**<br><sub>Lu Wang, Zhenyu Zhou, Can Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14481) · [PDF](https://arxiv.org/pdf/2612.14481) |
 | 2026-12-09 | **NaviCraft: Scaling Generalizable 3D Scene Editing in Native 3D Latent Space**<br><sub>Yecong Wan, Fan Li, Mingwen Shao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14469) · [PDF](https://arxiv.org/pdf/2612.14469) |

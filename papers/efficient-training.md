@@ -4,10 +4,16 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-278 papers · newest submission first
+284 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-14 | **FreeRoll: An Overlooked Free Lunch for Accelerating Flow Matching Reinforcement Learning**<br><sub>Renye Yan, Jikang Cheng, Yi Gao</sub> | [arXiv](https://arxiv.org/abs/2612.22433) · [PDF](https://arxiv.org/pdf/2612.22433) |
+| 2026-12-14 | **One Adapter per Token: Plug-and-Play Multi-Concept LoRA Composition on Multimodal Diffusion Transformers**<br><sub>Yerin Yoon, Ho Bae</sub> | [arXiv](https://arxiv.org/abs/2612.21383) · [PDF](https://arxiv.org/pdf/2612.21383) |
+| 2026-12-14 | **Combining Linguistic Priors and Semantic Constraints for Low-Resource Swahili Speech Recognition**<br><sub>Hyunjoo Cho, Younghee Jeong, Mohamed Khattab et al.</sub> | [arXiv](https://arxiv.org/abs/2612.21339) · [PDF](https://arxiv.org/pdf/2612.21339) |
+| 2026-12-13 | **MSFC: Learning Utility-Aware Context Selection for Tool Calling in Large Language Models**<br><sub>Shiwei Chen, Qian Chen</sub> | [arXiv](https://arxiv.org/abs/2612.20687) · [PDF](https://arxiv.org/pdf/2612.20687) |
+| 2026-12-12 | **Sindhi-English Conversational Parallel Corpus for Low-Resource Neural Machine Translation**<br><sub>Ahmed Faraz, Wazir Ali</sub> | [arXiv](https://arxiv.org/abs/2612.20129) · [PDF](https://arxiv.org/pdf/2612.20129) |
+| 2026-12-12 | **Evidence-Gated Lifecycle Decision Framework for LoRA Adapter Ecosystems**<br><sub>Joyita Chakraborty, Arpita Kundu, Ashutosh Kumar et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19570) · [PDF](https://arxiv.org/pdf/2612.19570) |
 | 2026-12-11 | **AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation**<br><sub>Weiying Zheng, Pengxin Guo, Zhiqi Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18712) · [PDF](https://arxiv.org/pdf/2612.18712) |
 | 2026-12-11 | **FluxLoRA: Flux-Limited Dynamical Low-Rank Adaptation under Noisy Pseudo-Labels**<br><sub>Hongyang He, Xinyuan Song, Daizong Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18687) · [PDF](https://arxiv.org/pdf/2612.18687) |
 | 2026-12-11 | **ViPDA: Harness Pre-trained Visual Priors with Dual-Path Adaptation for Improved VLM Industrial Anomaly Detection**<br><sub>Guangpin Tao, Kangxin Yin, Shirong Zou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18297) · [PDF](https://arxiv.org/pdf/2612.18297) |
