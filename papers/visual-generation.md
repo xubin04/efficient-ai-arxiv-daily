@@ -4,10 +4,15 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-419 papers · newest submission first
+424 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-15 | **RH-H3 Infinite: Real-Time and Long-Horizon Audiovisual Generation with a 33B Diffusion Transformer**<br><sub>Haonan Li, Linxin Guo, Hongyuan Liang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24571) · [PDF](https://arxiv.org/pdf/2612.24571) · [Code](https://github.com/RH-RunningHub/RH-H3-Infinite) |
+| 2026-12-15 | **GaMEnhancer: Efficient Diffusion-Based Continuous Space-Time Video Super-Resolution with Content-Adaptive Gaussian Modeling**<br><sub>Shuoyan Wei, Feng Li, Man Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24557) · [PDF](https://arxiv.org/pdf/2612.24557) |
+| 2026-12-15 | **MOSAICache: Heterogeneous Memory for Long-Video Generation**<br><sub>Suyang Hou, Rui Zhao, Binyan Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.23678) · [PDF](https://arxiv.org/pdf/2612.23678) |
+| 2026-12-15 | **C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis**<br><sub>Shufan Li, Akash Gokul, Konstantinos Kallidromitis et al.</sub> | [arXiv](https://arxiv.org/abs/2612.23492) · [PDF](https://arxiv.org/pdf/2612.23492) |
+| 2026-12-14 | **RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation**<br><sub>Penglin Li, Weihang Li, Wanli Ma et al.</sub> | [arXiv](https://arxiv.org/abs/2612.23210) · [PDF](https://arxiv.org/pdf/2612.23210) |
 | 2026-12-14 | **GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors**<br><sub>Qi Wu, Tarasha Khurana, Deva Ramanan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22925) · [PDF](https://arxiv.org/pdf/2612.22925) |
 | 2026-12-14 | **Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning**<br><sub>Khiem Vuong, Nikhil Keetha, Johannes Schönberger et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22924) · [PDF](https://arxiv.org/pdf/2612.22924) |
 | 2026-12-14 | **GaLaDrive: An Efficient World-Action Model in Semantic Gaussian Latent Space**<br><sub>Sibing Yang, Haoang Lu, Zhenye Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22137) · [PDF](https://arxiv.org/pdf/2612.22137) |

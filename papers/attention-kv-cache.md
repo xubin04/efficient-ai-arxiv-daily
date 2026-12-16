@@ -4,10 +4,14 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-458 papers · newest submission first
+462 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-15 | **Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM**<br><sub>Yanjing Wang, Lizhou Wu, Hanzhi Xun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24477) · [PDF](https://arxiv.org/pdf/2612.24477) |
+| 2026-12-15 | **Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes**<br><sub>Rishi Ravikumar, Riza Batista-Navarro</sub> | [arXiv](https://arxiv.org/abs/2612.24258) · [PDF](https://arxiv.org/pdf/2612.24258) |
+| 2026-12-15 | **Compute, Commit, Retrieve: How Recurrent Computation Reaches Attention Memory in Hybrid Language Models**<br><sub>Yihao Liang, Niraj K. Jha</sub> | [arXiv](https://arxiv.org/abs/2612.23920) · [PDF](https://arxiv.org/pdf/2612.23920) |
+| 2026-12-14 | **How Far Must Gradients Travel in Fast-Weight Language Models?**<br><sub>Marcus Armstrong</sub> | [arXiv](https://arxiv.org/abs/2612.23341) · [PDF](https://arxiv.org/pdf/2612.23341) |
 | 2026-12-14 | **DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving**<br><sub>Hongyu Su, Kun Quan, Shuai Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22714) · [PDF](https://arxiv.org/pdf/2612.22714) |
 | 2026-12-14 | **Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading**<br><sub>Yikang Yue, Yuqi Xue, Chen Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22688) · [PDF](https://arxiv.org/pdf/2612.22688) |
 | 2026-12-14 | **Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark**<br><sub>Anton Sokolov</sub> | [arXiv](https://arxiv.org/abs/2612.22551) · [PDF](https://arxiv.org/pdf/2612.22551) |

@@ -4,15 +4,20 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-409 papers · newest submission first
+414 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-15 | **SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning**<br><sub>Jingze Ge, Yun Liu, Wanqi Dong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24385) · [PDF](https://arxiv.org/pdf/2612.24385) |
+| 2026-12-15 | **The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models**<br><sub>Amit Sagtani, Saloni Garg</sub> | [arXiv](https://arxiv.org/abs/2612.24159) · [PDF](https://arxiv.org/pdf/2612.24159) |
+| 2026-12-15 | **Residual Geometry as a Diagnostic for Hidden Failure Modes in Fast Language Model Compression**<br><sub>Jun-Sik Yoo</sub> | [arXiv](https://arxiv.org/abs/2612.23595) · [PDF](https://arxiv.org/pdf/2612.23595) |
 | 2026-12-14 | **DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving**<br><sub>Hongyu Su, Kun Quan, Shuai Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22714) · [PDF](https://arxiv.org/pdf/2612.22714) |
 | 2026-12-14 | **Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading**<br><sub>Yikang Yue, Yuqi Xue, Chen Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22688) · [PDF](https://arxiv.org/pdf/2612.22688) |
 | 2026-12-14 | **Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization**<br><sub>Yongkang Yang, Yi Liu, Yangrong Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.21533) · [PDF](https://arxiv.org/pdf/2612.21533) |
 | 2026-12-14 | **Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference**<br><sub>Maxwell Michalec, Swamit Tannu, Gurindar S. Sohi</sub> | [arXiv](https://arxiv.org/abs/2612.21497) · [PDF](https://arxiv.org/pdf/2612.21497) |
 | 2026-12-14 | **VLE-Quant: Accurate Quantization of Vision-Language Encoders via Diversity-Aware Calibration and Representation Preservation**<br><sub>Minjun Kim, Jeongin Yun, Jongjin Kim et al.</sub> | [arXiv](https://arxiv.org/abs/2612.21345) · [PDF](https://arxiv.org/pdf/2612.21345) |
+| 2026-12-13 | **Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression**<br><sub>Harsh Kumar</sub> | [arXiv](https://arxiv.org/abs/2612.23087) · [PDF](https://arxiv.org/pdf/2612.23087) |
+| 2026-12-13 | **Can a weight editor still identify its target after quantization?**<br><sub>Dekun Yang</sub> | [arXiv](https://arxiv.org/abs/2612.23086) · [PDF](https://arxiv.org/pdf/2612.23086) |
 | 2026-12-13 | **Digit-Budget Quantization: Cheap Weights for Hardwired Language Models**<br><sub>Aditya Karan</sub> | [arXiv](https://arxiv.org/abs/2612.20748) · [PDF](https://arxiv.org/pdf/2612.20748) |
 | 2026-12-13 | **TanPPO: 4-Bit Reinforcement Learning for Diffusion Models**<br><sub>Darius O. Simon, Yang Ouyang, Ethan Liang Rong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.20643) · [PDF](https://arxiv.org/pdf/2612.20643) |
 | 2026-12-13 | **Fisher-Hessian Based Mixed-Format Quantization**<br><sub>Yutong Liu, Wen Li, Cairong Zhao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.20546) · [PDF](https://arxiv.org/pdf/2612.20546) |

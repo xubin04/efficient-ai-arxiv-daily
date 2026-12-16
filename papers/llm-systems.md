@@ -4,10 +4,18 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-496 papers · newest submission first
+504 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-15 | **Estimating LLM Serving Latency Near and Beyond the Training Data**<br><sub>Yasmin Moslem, John D. Kelleher</sub> | [arXiv](https://arxiv.org/abs/2612.25078) · [PDF](https://arxiv.org/pdf/2612.25078) · [Code](https://github.com/ymoslem/ServeRoofline) |
+| 2026-12-15 | **Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill**<br><sub>Hannah Atmer, Stefanos Kaxiras</sub> | [arXiv](https://arxiv.org/abs/2612.24686) · [PDF](https://arxiv.org/pdf/2612.24686) |
+| 2026-12-15 | **EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback**<br><sub>Junyi Bian, Chenghao Yang, Haipang Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24603) · [PDF](https://arxiv.org/pdf/2612.24603) |
+| 2026-12-15 | **Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM**<br><sub>Yanjing Wang, Lizhou Wu, Hanzhi Xun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24477) · [PDF](https://arxiv.org/pdf/2612.24477) |
+| 2026-12-15 | **CNMSearch: Residency-Preserving Whole-Program Compilation for Compute-Near-Memory Systems**<br><sub>Clément Fournier, Georg Maximilian Kunze, Jeronimo Castrillon et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24197) · [PDF](https://arxiv.org/pdf/2612.24197) |
+| 2026-12-15 | **Feeding Draft Models Richer Target Features: Sparse Feature Fusion and Slot Mixing for Speculative Decoding**<br><sub>Rui Guo, Xiandong Zhao, Tiantian Han et al.</sub> | [arXiv](https://arxiv.org/abs/2612.23699) · [PDF](https://arxiv.org/pdf/2612.23699) |
+| 2026-12-15 | **DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems**<br><sub>Seokjin Hwang, Kiwan Maeng</sub> | [arXiv](https://arxiv.org/abs/2612.23651) · [PDF](https://arxiv.org/pdf/2612.23651) |
+| 2026-12-15 | **CoKV: Accelerating Multi-Agent Serving with KV Page Ownership**<br><sub>Zezhou Wang, Chenxingyu Zhao, Xiangyu Gao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.23532) · [PDF](https://arxiv.org/pdf/2612.23532) |
 | 2026-12-14 | **DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving**<br><sub>Hongyu Su, Kun Quan, Shuai Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22714) · [PDF](https://arxiv.org/pdf/2612.22714) |
 | 2026-12-14 | **Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading**<br><sub>Yikang Yue, Yuqi Xue, Chen Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22688) · [PDF](https://arxiv.org/pdf/2612.22688) |
 | 2026-12-14 | **BOLT-KV: Rethinking KV Movement in Confidential LLM Serving**<br><sub>Tsubasa Takahashi, Shumpei Shiina, Haruka Takahashi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22447) · [PDF](https://arxiv.org/pdf/2612.22447) |

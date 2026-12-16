@@ -4,10 +4,15 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-799 papers · newest submission first
+804 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-15 | **EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback**<br><sub>Junyi Bian, Chenghao Yang, Haipang Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24603) · [PDF](https://arxiv.org/pdf/2612.24603) |
+| 2026-12-15 | **RH-H3 Infinite: Real-Time and Long-Horizon Audiovisual Generation with a 33B Diffusion Transformer**<br><sub>Haonan Li, Linxin Guo, Hongyuan Liang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24571) · [PDF](https://arxiv.org/pdf/2612.24571) · [Code](https://github.com/RH-RunningHub/RH-H3-Infinite) |
+| 2026-12-15 | **Same Answer, Different Lesson: Defending On-Policy Distillation via Signal Decoupling**<br><sub>Yufan Zhou, Suyun Zhao, Hong Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.23878) · [PDF](https://arxiv.org/pdf/2612.23878) |
+| 2026-12-15 | **Factorized Fast Memories for Linearizing Vision Transformers**<br><sub>Yuxin Mao, Yuting He, Zhen Qin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.23861) · [PDF](https://arxiv.org/pdf/2612.23861) |
+| 2026-12-14 | **CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining**<br><sub>Gaochen Wu, Yuehan Jin, Junhui Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.23219) · [PDF](https://arxiv.org/pdf/2612.23219) |
 | 2026-12-14 | **GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors**<br><sub>Qi Wu, Tarasha Khurana, Deva Ramanan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22925) · [PDF](https://arxiv.org/pdf/2612.22925) |
 | 2026-12-14 | **Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning**<br><sub>Khiem Vuong, Nikhil Keetha, Johannes Schönberger et al.</sub> | [arXiv](https://arxiv.org/abs/2612.22924) · [PDF](https://arxiv.org/pdf/2612.22924) |
 | 2026-12-14 | **One Rollout Is Enough: Offline On-Policy Distillation for Vision-Language Models**<br><sub>Chunze Yang, Yutong Luo, Qidong Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.21623) · [PDF](https://arxiv.org/pdf/2612.21623) · [Code](https://github.com/Pureeeee/R3-OPD) |
