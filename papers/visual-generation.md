@@ -4,10 +4,12 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-424 papers · newest submission first
+426 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-16 | **Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation**<br><sub>Chao Liu, Ying Shen, Shaowei Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27215) · [PDF](https://arxiv.org/pdf/2612.27215) |
+| 2026-12-15 | **Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation**<br><sub>Hongze Chen, Lunjie Zhu, Xingtong Ge et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25314) · [PDF](https://arxiv.org/pdf/2612.25314) |
 | 2026-12-15 | **RH-H3 Infinite: Real-Time and Long-Horizon Audiovisual Generation with a 33B Diffusion Transformer**<br><sub>Haonan Li, Linxin Guo, Hongyuan Liang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24571) · [PDF](https://arxiv.org/pdf/2612.24571) · [Code](https://github.com/RH-RunningHub/RH-H3-Infinite) |
 | 2026-12-15 | **GaMEnhancer: Efficient Diffusion-Based Continuous Space-Time Video Super-Resolution with Content-Adaptive Gaussian Modeling**<br><sub>Shuoyan Wei, Feng Li, Man Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24557) · [PDF](https://arxiv.org/pdf/2612.24557) |
 | 2026-12-15 | **MOSAICache: Heterogeneous Memory for Long-Video Generation**<br><sub>Suyang Hou, Rui Zhao, Binyan Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.23678) · [PDF](https://arxiv.org/pdf/2612.23678) |
@@ -23,7 +25,7 @@
 | 2026-12-12 | **DuoCache: Sparse Evaluation Grid Caching for Accelerating Diffusion Models**<br><sub>Zongze Li, Xiang Tang, Feiyu Shi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19733) · [PDF](https://arxiv.org/pdf/2612.19733) |
 | 2026-12-12 | **LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting**<br><sub>Xuanwei Chang, Fangjie Li, Ayberk Acar et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19636) · [PDF](https://arxiv.org/pdf/2612.19636) |
 | 2026-12-11 | **Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model**<br><sub>Shengming Yin, Zhening Liu, Ningyuan Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18943) · [PDF](https://arxiv.org/pdf/2612.18943) |
-| 2026-12-11 | **From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars**<br><sub>Andrija Petrović, Miloš Milićević, Emilija Stevanović et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18661) · [PDF](https://arxiv.org/pdf/2612.18661) |
+| 2026-12-11 | **From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars**<br><sub>Andrija Petrović, Miloš Milićević, Emilija Stevanović et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18661) · [PDF](https://arxiv.org/pdf/2612.18661) · [Code](https://github.com/andrijaster/avatar-distill) |
 | 2026-12-11 | **DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation**<br><sub>Xiaoxi Liang, Yishan Huang, Jiasheng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18615) · [PDF](https://arxiv.org/pdf/2612.18615) · [Code](https://github.com/shawksliang/DECODE) |
 | 2026-12-10 | **SoPhy: Physically Plausible Video Generation via Self-Distillation**<br><sub>Md Haider Zama, David Romero, Salman Khan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17344) · [PDF](https://arxiv.org/pdf/2612.17344) |
 | 2026-12-10 | **Energy-Efficient Generative AI Inference Through Hybrid Stochastic Computing and Monolithic 3D Near-Memory Co-Design**<br><sub>Bipin Thapa Magar, Ishan Thakkar, Sudeep Pasricha</sub> | [arXiv](https://arxiv.org/abs/2612.17516) · [PDF](https://arxiv.org/pdf/2612.17516) |

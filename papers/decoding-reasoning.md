@@ -4,10 +4,15 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-253 papers · newest submission first
+258 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-16 | **Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation**<br><sub>Chao Liu, Ying Shen, Shaowei Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27215) · [PDF](https://arxiv.org/pdf/2612.27215) |
+| 2026-12-16 | **Fast Block Diffusion Training via Multi-Mask Context Sharing**<br><sub>Tengyu Pan, Weilin Zhao, Yutao Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26899) · [PDF](https://arxiv.org/pdf/2612.26899) |
+| 2026-12-16 | **Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding**<br><sub>Hui Zeng, Xinran Wei, Wenxuan Hou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26162) · [PDF](https://arxiv.org/pdf/2612.26162) · [Code](https://github.com/hzeng2000/Ocyroe) |
+| 2026-12-16 | **ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference**<br><sub>Yongji Long, Jintao Li, Hanlin Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26034) · [PDF](https://arxiv.org/pdf/2612.26034) · [Code](https://github.com/Adamlong3/ReTree) |
+| 2026-12-15 | **Zero Entropy Speculative Decoding**<br><sub>Morris Yau, Chris Re, Percy Liang</sub> | [arXiv](https://arxiv.org/abs/2612.25280) · [PDF](https://arxiv.org/pdf/2612.25280) |
 | 2026-12-15 | **DraftBridge: Bridging Neural Drafts and Context Reuse for Speculative Decoding**<br><sub>Steven Lee, Xudong Yang, Yurun Miao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.23924) · [PDF](https://arxiv.org/pdf/2612.23924) |
 | 2026-12-15 | **SpeCo: Unifying Draft Model Training for Speculative Decoding**<br><sub>Peixiang Tan, Shuang Li, Runping Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.23918) · [PDF](https://arxiv.org/pdf/2612.23918) · [Code](https://github.com/verl-project/verl-SpeCo) |
 | 2026-12-15 | **Feeding Draft Models Richer Target Features: Sparse Feature Fusion and Slot Mixing for Speculative Decoding**<br><sub>Rui Guo, Xiandong Zhao, Tiantian Han et al.</sub> | [arXiv](https://arxiv.org/abs/2612.23699) · [PDF](https://arxiv.org/pdf/2612.23699) |

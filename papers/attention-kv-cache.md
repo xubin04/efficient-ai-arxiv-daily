@@ -4,10 +4,14 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-462 papers · newest submission first
+466 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-16 | **Fast Block Diffusion Training via Multi-Mask Context Sharing**<br><sub>Tengyu Pan, Weilin Zhao, Yutao Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26899) · [PDF](https://arxiv.org/pdf/2612.26899) |
+| 2026-12-16 | **RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution**<br><sub>Yaoqi Chen, Baotong Lu, Qianxi Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25912) · [PDF](https://arxiv.org/pdf/2612.25912) · [Code](https://github.com/microsoft/RetrievalAttention) |
+| 2026-12-16 | **CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers**<br><sub>Kerry Yi</sub> | [arXiv](https://arxiv.org/abs/2612.25814) · [PDF](https://arxiv.org/pdf/2612.25814) |
+| 2026-12-16 | **Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers**<br><sub>Sam Isac Aegerter, Lorenz K. Müller, Jiawei Zhuang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25687) · [PDF](https://arxiv.org/pdf/2612.25687) |
 | 2026-12-15 | **Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM**<br><sub>Yanjing Wang, Lizhou Wu, Hanzhi Xun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24477) · [PDF](https://arxiv.org/pdf/2612.24477) |
 | 2026-12-15 | **Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes**<br><sub>Rishi Ravikumar, Riza Batista-Navarro</sub> | [arXiv](https://arxiv.org/abs/2612.24258) · [PDF](https://arxiv.org/pdf/2612.24258) |
 | 2026-12-15 | **Compute, Commit, Retrieve: How Recurrent Computation Reaches Attention Memory in Hybrid Language Models**<br><sub>Yihao Liang, Niraj K. Jha</sub> | [arXiv](https://arxiv.org/abs/2612.23920) · [PDF](https://arxiv.org/pdf/2612.23920) |

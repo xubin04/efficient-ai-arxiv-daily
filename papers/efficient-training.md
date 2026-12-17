@@ -4,10 +4,15 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-284 papers · newest submission first
+289 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-16 | **Fast Block Diffusion Training via Multi-Mask Context Sharing**<br><sub>Tengyu Pan, Weilin Zhao, Yutao Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26899) · [PDF](https://arxiv.org/pdf/2612.26899) |
+| 2026-12-16 | **Spatial-temporal Attributes Enhanced Prompt Weighting and Fusion for Video Recognition**<br><sub>Weilin Qiu, Kaiyan Cao, Andy Jin-Hua Ma</sub> | [arXiv](https://arxiv.org/abs/2612.26227) · [PDF](https://arxiv.org/pdf/2612.26227) · [Code](https://github.com/QiuWilliam/ST-AWF.git) |
+| 2026-12-16 | **Generative vs. Embedding-Based Emotion Recognition in Dialogue: The Role of Symbolic Multimodal Cues**<br><sub>Prajwal Vijay Kajare, Vivek Sapkal, Priyanshu Priya et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25920) · [PDF](https://arxiv.org/pdf/2612.25920) |
+| 2026-12-16 | **Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers**<br><sub>Sam Isac Aegerter, Lorenz K. Müller, Jiawei Zhuang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25687) · [PDF](https://arxiv.org/pdf/2612.25687) |
+| 2026-12-15 | **Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment**<br><sub>Markus Hisch, Yi Ren, Yarin Gal et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25563) · [PDF](https://arxiv.org/pdf/2612.25563) |
 | 2026-12-14 | **FreeRoll: An Overlooked Free Lunch for Accelerating Flow Matching Reinforcement Learning**<br><sub>Renye Yan, Jikang Cheng, Yi Gao</sub> | [arXiv](https://arxiv.org/abs/2612.22433) · [PDF](https://arxiv.org/pdf/2612.22433) |
 | 2026-12-14 | **One Adapter per Token: Plug-and-Play Multi-Concept LoRA Composition on Multimodal Diffusion Transformers**<br><sub>Yerin Yoon, Ho Bae</sub> | [arXiv](https://arxiv.org/abs/2612.21383) · [PDF](https://arxiv.org/pdf/2612.21383) |
 | 2026-12-14 | **Combining Linguistic Priors and Semantic Constraints for Low-Resource Swahili Speech Recognition**<br><sub>Hyunjoo Cho, Younghee Jeong, Mohamed Khattab et al.</sub> | [arXiv](https://arxiv.org/abs/2612.21339) · [PDF](https://arxiv.org/pdf/2612.21339) |

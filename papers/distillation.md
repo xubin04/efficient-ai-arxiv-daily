@@ -4,10 +4,19 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-804 papers · newest submission first
+813 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-16 | **Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation**<br><sub>Chao Liu, Ying Shen, Shaowei Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27215) · [PDF](https://arxiv.org/pdf/2612.27215) |
+| 2026-12-16 | **General-to-Specific Knowledge Transfer: Modality-Aware On-Policy Distillation for Compact RGB-T Vision-Language Models**<br><sub>Jiawen Xi, Tianyi Zhao, Xue Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26839) · [PDF](https://arxiv.org/pdf/2612.26839) |
+| 2026-12-16 | **Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation**<br><sub>Zhonghao Yan, Hao Chen, Nuowei Han et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26675) · [PDF](https://arxiv.org/pdf/2612.26675) |
+| 2026-12-16 | **Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation**<br><sub>Junwei Chen, Jinrui Zhang, Zhiyuan Qi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26075) · [PDF](https://arxiv.org/pdf/2612.26075) · [Code](https://github.com/PolyU-VCLab/StreamDuo) |
+| 2026-12-16 | **TOSS: Test-Time On-Policy Self-Distillation for Continual Self-Improvement**<br><sub>Meng Lou, Xilin Chen, Yizhou Yu</sub> | [arXiv](https://arxiv.org/abs/2612.25962) · [PDF](https://arxiv.org/pdf/2612.25962) · [Code](https://github.com/LMMMEng/TOSS) |
+| 2026-12-16 | **Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models**<br><sub>Yuxiang Wang, Kunyu Feng, Haoning Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25816) · [PDF](https://arxiv.org/pdf/2612.25816) · [Code](https://github.com/JensenYX/SOFT) |
+| 2026-12-16 | **CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers**<br><sub>Kerry Yi</sub> | [arXiv](https://arxiv.org/abs/2612.25814) · [PDF](https://arxiv.org/pdf/2612.25814) |
+| 2026-12-15 | **Entity J-Space Is an Output Interface, Not the Consumer-Independent Code at the Memory Position**<br><sub>James O&#x27;Neill, Fergal Reid</sub> | [arXiv](https://arxiv.org/abs/2612.25419) · [PDF](https://arxiv.org/pdf/2612.25419) |
+| 2026-12-15 | **Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation**<br><sub>Hongze Chen, Lunjie Zhu, Xingtong Ge et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25314) · [PDF](https://arxiv.org/pdf/2612.25314) |
 | 2026-12-15 | **EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback**<br><sub>Junyi Bian, Chenghao Yang, Haipang Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24603) · [PDF](https://arxiv.org/pdf/2612.24603) |
 | 2026-12-15 | **RH-H3 Infinite: Real-Time and Long-Horizon Audiovisual Generation with a 33B Diffusion Transformer**<br><sub>Haonan Li, Linxin Guo, Hongyuan Liang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24571) · [PDF](https://arxiv.org/pdf/2612.24571) · [Code](https://github.com/RH-RunningHub/RH-H3-Infinite) |
 | 2026-12-15 | **Same Answer, Different Lesson: Defending On-Policy Distillation via Signal Decoupling**<br><sub>Yufan Zhou, Suyun Zhao, Hong Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.23878) · [PDF](https://arxiv.org/pdf/2612.23878) |
@@ -26,7 +35,7 @@
 | 2026-12-12 | **Anchor-Segment Consolidation for Token-Efficient Omni-Model Video Understanding**<br><sub>Han Wang, Hao Wu, Yajie Chai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19628) · [PDF](https://arxiv.org/pdf/2612.19628) |
 | 2026-12-11 | **Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model**<br><sub>Shengming Yin, Zhening Liu, Ningyuan Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18943) · [PDF](https://arxiv.org/pdf/2612.18943) |
 | 2026-12-11 | **There and Back Again: Higher-Order Bidirectional Consistency for Few-Step Flow Matching**<br><sub>Krishna Srikar Durbha, Shashank Gupta, Alan C. Bovik</sub> | [arXiv](https://arxiv.org/abs/2612.18933) · [PDF](https://arxiv.org/pdf/2612.18933) |
-| 2026-12-11 | **From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars**<br><sub>Andrija Petrović, Miloš Milićević, Emilija Stevanović et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18661) · [PDF](https://arxiv.org/pdf/2612.18661) |
+| 2026-12-11 | **From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars**<br><sub>Andrija Petrović, Miloš Milićević, Emilija Stevanović et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18661) · [PDF](https://arxiv.org/pdf/2612.18661) · [Code](https://github.com/andrijaster/avatar-distill) |
 | 2026-12-11 | **DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation**<br><sub>Xiaoxi Liang, Yishan Huang, Jiasheng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18615) · [PDF](https://arxiv.org/pdf/2612.18615) · [Code](https://github.com/shawksliang/DECODE) |
 | 2026-12-11 | **Cross-modal Heterogeneous Privileged Policy Optimization for Medical Image Understanding**<br><sub>Juntao Jiang, Wenqi Zhong, Guangyu Guo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18150) · [PDF](https://arxiv.org/pdf/2612.18150) |
 | 2026-12-11 | **σ-Shift: Rethinking Flow Initialization for One-Step Action Generation in World-Action Models**<br><sub>Lin Li, Song Jin, Long Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18007) · [PDF](https://arxiv.org/pdf/2612.18007) |

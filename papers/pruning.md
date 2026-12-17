@@ -4,10 +4,17 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-398 papers · newest submission first
+405 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-16 | **When Adversarial Evidence Is Partially Removed: Robust Targeted Transfer Attacks Under Visual Token Compression**<br><sub>Yufeng Li, Peng Zeng, Dezhang Kong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26129) · [PDF](https://arxiv.org/pdf/2612.26129) · [Code](https://github.com/LYF199903/PERSIST) |
+| 2026-12-16 | **$C^2$: Content-Aware Token Compression for Efficient Video LLMs**<br><sub>Joonsik Nam, Hyunbin Kim, Hyunwoo Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26061) · [PDF](https://arxiv.org/pdf/2612.26061) · [Code](https://github.com/wwwjjn/C2) |
+| 2026-12-16 | **BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents**<br><sub>Chihun Choi, Jungyoon Shin, Hyosu Kim et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26032) · [PDF](https://arxiv.org/pdf/2612.26032) |
+| 2026-12-16 | **RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution**<br><sub>Yaoqi Chen, Baotong Lu, Qianxi Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25912) · [PDF](https://arxiv.org/pdf/2612.25912) · [Code](https://github.com/microsoft/RetrievalAttention) |
+| 2026-12-16 | **Hyperspectral Image Restoration with Co-Regularization of Frequency-Specialized Diffusion and Adaptive Graph Group Sparsity**<br><sub>Yifan Cai, Ting Hu, Zhe Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25868) · [PDF](https://arxiv.org/pdf/2612.25868) |
+| 2026-12-16 | **CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers**<br><sub>Kerry Yi</sub> | [arXiv](https://arxiv.org/abs/2612.25814) · [PDF](https://arxiv.org/pdf/2612.25814) |
+| 2026-12-16 | **Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models**<br><sub>Haitian Zhang, Junzhe Zhou, Luxi Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25768) · [PDF](https://arxiv.org/pdf/2612.25768) |
 | 2026-12-15 | **BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget**<br><sub>Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25139) · [PDF](https://arxiv.org/pdf/2612.25139) |
 | 2026-12-15 | **Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes**<br><sub>Rishi Ravikumar, Riza Batista-Navarro</sub> | [arXiv](https://arxiv.org/abs/2612.24258) · [PDF](https://arxiv.org/pdf/2612.24258) |
 | 2026-12-15 | **Feeding Draft Models Richer Target Features: Sparse Feature Fusion and Slot Mixing for Speculative Decoding**<br><sub>Rui Guo, Xiandong Zhao, Tiantian Han et al.</sub> | [arXiv](https://arxiv.org/abs/2612.23699) · [PDF](https://arxiv.org/pdf/2612.23699) |

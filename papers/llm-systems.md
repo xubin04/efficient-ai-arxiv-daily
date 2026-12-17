@@ -4,10 +4,15 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-504 papers · newest submission first
+509 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-16 | **Filtered Gumbel Sampling: Accelerating Reproducible Token Selection in Large Language Models**<br><sub>Pengwei Xing</sub> | [arXiv](https://arxiv.org/abs/2612.26706) · [PDF](https://arxiv.org/pdf/2612.26706) |
+| 2026-12-16 | **CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving**<br><sub>Hao Yin, Yichen Wang, Fangyong Jin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26616) · [PDF](https://arxiv.org/pdf/2612.26616) |
+| 2026-12-16 | **Hybrid Inference: Serving LLMs on Local GPUs with SLO-Aware Remote Offloading**<br><sub>Glen Liu, Muxin Tian, Yiyu Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26123) · [PDF](https://arxiv.org/pdf/2612.26123) |
+| 2026-12-16 | **EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving**<br><sub>Zuxi Chen, Yuhuan Zhao, Mo Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26085) · [PDF](https://arxiv.org/pdf/2612.26085) |
+| 2026-12-15 | **SafeServe: Securing LLM Agents via Introspective Serving**<br><sub>Yibo Zhao, Yunze Zhao, Nengneng Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25579) · [PDF](https://arxiv.org/pdf/2612.25579) · [Code](https://github.com/ProjectDMX/SafeServe) |
 | 2026-12-15 | **Estimating LLM Serving Latency Near and Beyond the Training Data**<br><sub>Yasmin Moslem, John D. Kelleher</sub> | [arXiv](https://arxiv.org/abs/2612.25078) · [PDF](https://arxiv.org/pdf/2612.25078) · [Code](https://github.com/ymoslem/ServeRoofline) |
 | 2026-12-15 | **Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill**<br><sub>Hannah Atmer, Stefanos Kaxiras</sub> | [arXiv](https://arxiv.org/abs/2612.24686) · [PDF](https://arxiv.org/pdf/2612.24686) |
 | 2026-12-15 | **EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback**<br><sub>Junyi Bian, Chenghao Yang, Haipang Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24603) · [PDF](https://arxiv.org/pdf/2612.24603) |

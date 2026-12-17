@@ -4,10 +4,12 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-414 papers · newest submission first
+416 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-16 | **The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization**<br><sub>Chunyang Zhao</sub> | [arXiv](https://arxiv.org/abs/2612.26652) · [PDF](https://arxiv.org/pdf/2612.26652) |
+| 2026-12-15 | **Exploring Hardware Support for Ternary LLMs in CPUs**<br><sub>David Aledo, Sergio Martinez-Arribas, Pablo Prieto et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25365) · [PDF](https://arxiv.org/pdf/2612.25365) |
 | 2026-12-15 | **SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning**<br><sub>Jingze Ge, Yun Liu, Wanqi Dong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24385) · [PDF](https://arxiv.org/pdf/2612.24385) |
 | 2026-12-15 | **The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models**<br><sub>Amit Sagtani, Saloni Garg</sub> | [arXiv](https://arxiv.org/abs/2612.24159) · [PDF](https://arxiv.org/pdf/2612.24159) |
 | 2026-12-15 | **Residual Geometry as a Diagnostic for Hidden Failure Modes in Fast Language Model Compression**<br><sub>Jun-Sik Yoo</sub> | [arXiv](https://arxiv.org/abs/2612.23595) · [PDF](https://arxiv.org/pdf/2612.23595) |
