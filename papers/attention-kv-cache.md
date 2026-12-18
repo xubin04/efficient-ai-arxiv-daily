@@ -4,10 +4,22 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-466 papers · newest submission first
+478 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-17 | **DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models**<br><sub>Jungwon Choi, Saehoon Kim, Byungseok Roh et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29415) · [PDF](https://arxiv.org/pdf/2612.29415) · [Code](https://github.com/jungwon-choi/DuplexKV) |
+| 2026-12-17 | **EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration**<br><sub>Fanzhe Yan, An Wang, Hankun Dai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29397) · [PDF](https://arxiv.org/pdf/2612.29397) |
+| 2026-12-17 | **Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving**<br><sub>Akshat Valse, Mahdi Samani, Ali Jannesari</sub> | [arXiv](https://arxiv.org/abs/2612.29390) · [PDF](https://arxiv.org/pdf/2612.29390) |
+| 2026-12-17 | **DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression**<br><sub>Yixiang Tang, Qi Hao, Pengyang Wang</sub> | [arXiv](https://arxiv.org/abs/2612.28907) · [PDF](https://arxiv.org/pdf/2612.28907) |
+| 2026-12-17 | **How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory**<br><sub>Kirill Dubovikov, Martin Takáč, Salem Lahlou</sub> | [arXiv](https://arxiv.org/abs/2612.28608) · [PDF](https://arxiv.org/pdf/2612.28608) |
+| 2026-12-17 | **FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration**<br><sub>Ziming Dai</sub> | [arXiv](https://arxiv.org/abs/2612.28330) · [PDF](https://arxiv.org/pdf/2612.28330) |
+| 2026-12-17 | **MICA: Multi-resolution Inference via Curvature-adaptive Scheduling and Entropy-aware Attention**<br><sub>Huimin Liu, Weibo Zhao, Lansong Diao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27995) · [PDF](https://arxiv.org/pdf/2612.27995) |
+| 2026-12-17 | **Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression**<br><sub>Minyoung Go, Taehyeong Park, MinJae Suh et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27983) · [PDF](https://arxiv.org/pdf/2612.27983) |
+| 2026-12-17 | **Tracking Evolving Subspaces: Online Low-Rank Recurrent State Compression for Hybrid LLMs**<br><sub>Byeongho Yu, Juncheol Shin, Eunhyeok Park</sub> | [arXiv](https://arxiv.org/abs/2612.27979) · [PDF](https://arxiv.org/pdf/2612.27979) |
+| 2026-12-17 | **BLoCS-GDN: Block-Level Streaming and Cooperative Scheduling for Efficient Gated DeltaNet**<br><sub>Jiayi Wang, Minghan Jiang, Chenyu Ni et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27978) · [PDF](https://arxiv.org/pdf/2612.27978) |
+| 2026-12-17 | **Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression**<br><sub>Jun He, Deying Yu</sub> | [arXiv](https://arxiv.org/abs/2612.27765) · [PDF](https://arxiv.org/pdf/2612.27765) · [Code](https://github.com/openkedge/pdds/tree/aod-kv-compression-v1.3/aod-kv-compression) |
+| 2026-12-16 | **Model Compression and Inference Acceleration for Large Language Models: A Survey**<br><sub>Weizhong Huang, Yuexiao Ma, Xiawu Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27335) · [PDF](https://arxiv.org/pdf/2612.27335) · [Code](https://github.com/MAC-AutoML/Awesome-LLM-Compression-and-Acceleration) |
 | 2026-12-16 | **Fast Block Diffusion Training via Multi-Mask Context Sharing**<br><sub>Tengyu Pan, Weilin Zhao, Yutao Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26899) · [PDF](https://arxiv.org/pdf/2612.26899) |
 | 2026-12-16 | **RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution**<br><sub>Yaoqi Chen, Baotong Lu, Qianxi Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25912) · [PDF](https://arxiv.org/pdf/2612.25912) · [Code](https://github.com/microsoft/RetrievalAttention) |
 | 2026-12-16 | **CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers**<br><sub>Kerry Yi</sub> | [arXiv](https://arxiv.org/abs/2612.25814) · [PDF](https://arxiv.org/pdf/2612.25814) |

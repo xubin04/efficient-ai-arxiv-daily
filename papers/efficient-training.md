@@ -4,10 +4,12 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-289 papers · newest submission first
+291 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-17 | **How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use**<br><sub>Sirisilp Kongsilp</sub> | [arXiv](https://arxiv.org/abs/2612.28037) · [PDF](https://arxiv.org/pdf/2612.28037) · [Code](https://github.com/kratai-desci/research/tree/learning-potential) |
+| 2026-12-16 | **Online Subspace Tracking for Kronecker Preconditioners: Partial-Refresh SOAP and Low-Rank Coupled KL-Shampoo**<br><sub>Ethan Smith</sub> | [arXiv](https://arxiv.org/abs/2612.27616) · [PDF](https://arxiv.org/pdf/2612.27616) |
 | 2026-12-16 | **Fast Block Diffusion Training via Multi-Mask Context Sharing**<br><sub>Tengyu Pan, Weilin Zhao, Yutao Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26899) · [PDF](https://arxiv.org/pdf/2612.26899) |
 | 2026-12-16 | **Spatial-temporal Attributes Enhanced Prompt Weighting and Fusion for Video Recognition**<br><sub>Weilin Qiu, Kaiyan Cao, Andy Jin-Hua Ma</sub> | [arXiv](https://arxiv.org/abs/2612.26227) · [PDF](https://arxiv.org/pdf/2612.26227) · [Code](https://github.com/QiuWilliam/ST-AWF.git) |
 | 2026-12-16 | **Generative vs. Embedding-Based Emotion Recognition in Dialogue: The Role of Symbolic Multimodal Cues**<br><sub>Prajwal Vijay Kajare, Vivek Sapkal, Priyanshu Priya et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25920) · [PDF](https://arxiv.org/pdf/2612.25920) |

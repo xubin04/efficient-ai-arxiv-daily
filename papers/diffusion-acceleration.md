@@ -4,10 +4,14 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=diffusion-acceleration)
 
-222 papers · newest submission first
+226 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-17 | **PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models**<br><sub>Zhongjing Du, Xuehan Hou, Lei Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29356) · [PDF](https://arxiv.org/pdf/2612.29356) |
+| 2026-12-17 | **Reusing Learned Degradation Models via Counter-Degradation Guidance for Diffusion Dehazing**<br><sub>Miso Park, Boseok Jang, Bushin Choi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28660) · [PDF](https://arxiv.org/pdf/2612.28660) |
+| 2026-12-17 | **Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference**<br><sub>Whoi Ree Ha, Tackgeun You, Hwasup Lim</sub> | [arXiv](https://arxiv.org/abs/2612.28082) · [PDF](https://arxiv.org/pdf/2612.28082) |
+| 2026-12-17 | **MICA: Multi-resolution Inference via Curvature-adaptive Scheduling and Entropy-aware Attention**<br><sub>Huimin Liu, Weibo Zhao, Lansong Diao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27995) · [PDF](https://arxiv.org/pdf/2612.27995) |
 | 2026-12-16 | **Draft the Gap: Faster Diffusion Sampling by Predicting the Response to Noise**<br><sub>Bowen Xiong, Chunyu Wu, Yujie Liu</sub> | [arXiv](https://arxiv.org/abs/2612.26392) · [PDF](https://arxiv.org/pdf/2612.26392) |
 | 2026-12-16 | **TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models**<br><sub>Dongjin Lee, Che Hyun Lee, Sungroh Yoon</sub> | [arXiv](https://arxiv.org/abs/2612.26137) · [PDF](https://arxiv.org/pdf/2612.26137) |
 | 2026-12-15 | **DraftBridge: Bridging Neural Drafts and Context Reuse for Speculative Decoding**<br><sub>Steven Lee, Xudong Yang, Yurun Miao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.23924) · [PDF](https://arxiv.org/pdf/2612.23924) |

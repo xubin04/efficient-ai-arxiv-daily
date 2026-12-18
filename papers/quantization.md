@@ -4,11 +4,16 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-416 papers · newest submission first
+421 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-17 | **FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration**<br><sub>Ziming Dai</sub> | [arXiv](https://arxiv.org/abs/2612.28330) · [PDF](https://arxiv.org/pdf/2612.28330) |
+| 2026-12-17 | **Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression**<br><sub>Jun He, Deying Yu</sub> | [arXiv](https://arxiv.org/abs/2612.27765) · [PDF](https://arxiv.org/pdf/2612.27765) · [Code](https://github.com/openkedge/pdds/tree/aod-kv-compression-v1.3/aod-kv-compression) |
+| 2026-12-16 | **Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance**<br><sub>Zhenyu Feng</sub> | [arXiv](https://arxiv.org/abs/2612.27635) · [PDF](https://arxiv.org/pdf/2612.27635) |
+| 2026-12-16 | **Model Compression and Inference Acceleration for Large Language Models: A Survey**<br><sub>Weizhong Huang, Yuexiao Ma, Xiawu Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27335) · [PDF](https://arxiv.org/pdf/2612.27335) · [Code](https://github.com/MAC-AutoML/Awesome-LLM-Compression-and-Acceleration) |
 | 2026-12-16 | **The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization**<br><sub>Chunyang Zhao</sub> | [arXiv](https://arxiv.org/abs/2612.26652) · [PDF](https://arxiv.org/pdf/2612.26652) |
+| 2026-12-15 | **Harness engineering as a capacity substitute for small language models on commodity hardware**<br><sub>Abdüssamet Sökel</sub> | [arXiv](https://arxiv.org/abs/2612.27703) · [PDF](https://arxiv.org/pdf/2612.27703) |
 | 2026-12-15 | **Exploring Hardware Support for Ternary LLMs in CPUs**<br><sub>David Aledo, Sergio Martinez-Arribas, Pablo Prieto et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25365) · [PDF](https://arxiv.org/pdf/2612.25365) |
 | 2026-12-15 | **SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning**<br><sub>Jingze Ge, Yun Liu, Wanqi Dong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24385) · [PDF](https://arxiv.org/pdf/2612.24385) |
 | 2026-12-15 | **The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models**<br><sub>Amit Sagtani, Saloni Garg</sub> | [arXiv](https://arxiv.org/abs/2612.24159) · [PDF](https://arxiv.org/pdf/2612.24159) |

@@ -4,10 +4,13 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-258 papers · newest submission first
+262 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-17 | **COBIR: Adaptive Intervention-Mode Routing for Cost-Efficient Reasoning**<br><sub>Jinchang Zhang, Mingxuan Xia, Ziyi Weng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28357) · [PDF](https://arxiv.org/pdf/2612.28357) |
+| 2026-12-17 | **LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding**<br><sub>Leiquan Zheng, Yuan Liu</sub> | [arXiv](https://arxiv.org/abs/2612.28261) · [PDF](https://arxiv.org/pdf/2612.28261) |
+| 2026-12-16 | **Model Compression and Inference Acceleration for Large Language Models: A Survey**<br><sub>Weizhong Huang, Yuexiao Ma, Xiawu Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27335) · [PDF](https://arxiv.org/pdf/2612.27335) · [Code](https://github.com/MAC-AutoML/Awesome-LLM-Compression-and-Acceleration) |
 | 2026-12-16 | **Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation**<br><sub>Chao Liu, Ying Shen, Shaowei Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27215) · [PDF](https://arxiv.org/pdf/2612.27215) |
 | 2026-12-16 | **Fast Block Diffusion Training via Multi-Mask Context Sharing**<br><sub>Tengyu Pan, Weilin Zhao, Yutao Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26899) · [PDF](https://arxiv.org/pdf/2612.26899) |
 | 2026-12-16 | **Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding**<br><sub>Hui Zeng, Xinran Wei, Wenxuan Hou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26162) · [PDF](https://arxiv.org/pdf/2612.26162) · [Code](https://github.com/hzeng2000/Ocyroe) |
@@ -26,6 +29,7 @@
 | 2026-12-11 | **Consolidating Specialized Drafters for Multi-Domain Speculative Decoding**<br><sub>HamidReza Imani, Ali Suvizi, Rasool Sharifi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.19412) · [PDF](https://arxiv.org/pdf/2612.19412) |
 | 2026-12-11 | **How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding**<br><sub>Chang Han, Yijie Hu, Wenhan Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.18604) · [PDF](https://arxiv.org/pdf/2612.18604) |
 | 2026-12-11 | **LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models**<br><sub>Liangrui Li</sub> | [arXiv](https://arxiv.org/abs/2612.19204) · [PDF](https://arxiv.org/pdf/2612.19204) · [Code](https://github.com/larryllr/LuckySpec) |
+| 2026-12-10 | **StackEvolve: How Much Faster Can AI Make State-of-the-Art LLM Systems?**<br><sub>Haoyu Zheng, Zhengyu Chen, Huaisheng Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16914) · [PDF](https://arxiv.org/pdf/2612.16914) |
 | 2026-12-10 | **Don&#x27;t Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation**<br><sub>Juhyung Ha, Yu Wang, Frangil M Ramirez et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16102) · [PDF](https://arxiv.org/pdf/2612.16102) |
 | 2026-12-09 | **Diffusion Test-Time Scaling via Memory-Induced Sampling and Detail-Sensitive Reward**<br><sub>Yining Huang, Jinglin Liang, Chao Yin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.14244) · [PDF](https://arxiv.org/pdf/2612.14244) |
 | 2026-12-09 | **TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference**<br><sub>Yong Wu, GuoZhi Zhao, TengTeng Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.14213) · [PDF](https://arxiv.org/pdf/2612.14213) |

@@ -4,10 +4,18 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-426 papers · newest submission first
+434 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-17 | **RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**<br><sub>Connor Dunlop, Pinar Yanardag</sub> | [arXiv](https://arxiv.org/abs/2612.29448) · [PDF](https://arxiv.org/pdf/2612.29448) |
+| 2026-12-17 | **CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination**<br><sub>Yiming Huang, Wojciech Zielonka, Siwei Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29413) · [PDF](https://arxiv.org/pdf/2612.29413) |
+| 2026-12-17 | **PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models**<br><sub>Zhongjing Du, Xuehan Hou, Lei Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29356) · [PDF](https://arxiv.org/pdf/2612.29356) |
+| 2026-12-17 | **Panode: World Exploration via Incremental Panoramic Node Generation**<br><sub>Yajiao Xiong, Youyu Luan, Xiaoyu Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28675) · [PDF](https://arxiv.org/pdf/2612.28675) |
+| 2026-12-17 | **Anchor-Conditioned On-Policy Distillation for Concept Erasure in Text-to-Image Generative Models**<br><sub>Uichan Lee, Sangheum Hwang</sub> | [arXiv](https://arxiv.org/abs/2612.28284) · [PDF](https://arxiv.org/pdf/2612.28284) · [Code](https://github.com/Coffeeloveman/AC-OPD) |
+| 2026-12-17 | **MICA: Multi-resolution Inference via Curvature-adaptive Scheduling and Entropy-aware Attention**<br><sub>Huimin Liu, Weibo Zhao, Lansong Diao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27995) · [PDF](https://arxiv.org/pdf/2612.27995) |
+| 2026-12-17 | **E-SDS: Energy-guided Score Distillation Sampling for Realistic Text-to-3D Synthesis**<br><sub>Jaeeun Ko, Uchae Jun, Jiwoo Kang</sub> | [arXiv](https://arxiv.org/abs/2612.27926) · [PDF](https://arxiv.org/pdf/2612.27926) |
+| 2026-12-16 | **PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview**<br><sub>Lehan Yang, Haitian Zheng, Zhifei Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27478) · [PDF](https://arxiv.org/pdf/2612.27478) |
 | 2026-12-16 | **Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation**<br><sub>Chao Liu, Ying Shen, Shaowei Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27215) · [PDF](https://arxiv.org/pdf/2612.27215) |
 | 2026-12-15 | **Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation**<br><sub>Hongze Chen, Lunjie Zhu, Xingtong Ge et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25314) · [PDF](https://arxiv.org/pdf/2612.25314) |
 | 2026-12-15 | **RH-H3 Infinite: Real-Time and Long-Horizon Audiovisual Generation with a 33B Diffusion Transformer**<br><sub>Haonan Li, Linxin Guo, Hongyuan Liang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.24571) · [PDF](https://arxiv.org/pdf/2612.24571) · [Code](https://github.com/RH-RunningHub/RH-H3-Infinite) |

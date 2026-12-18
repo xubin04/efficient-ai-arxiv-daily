@@ -4,10 +4,20 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-509 papers · newest submission first
+520 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-17 | **Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving**<br><sub>Akshat Valse, Mahdi Samani, Ali Jannesari</sub> | [arXiv](https://arxiv.org/abs/2612.29390) · [PDF](https://arxiv.org/pdf/2612.29390) |
+| 2026-12-17 | **When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving**<br><sub>Tugrahan Karakadioglu</sub> | [arXiv](https://arxiv.org/abs/2612.29041) · [PDF](https://arxiv.org/pdf/2612.29041) |
+| 2026-12-17 | **SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads**<br><sub>Zhenyu Zhang, Zhichao Cao</sub> | [arXiv](https://arxiv.org/abs/2612.28884) · [PDF](https://arxiv.org/pdf/2612.28884) |
+| 2026-12-17 | **Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs**<br><sub>Sukmin Cho, Seungjae Lim, Sangjin Choi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28028) · [PDF](https://arxiv.org/pdf/2612.28028) |
+| 2026-12-17 | **Harvest Early, Cool Late: Thermal-Aware LLM Co-Serving for Tool-Calling Agents on Fanless Devices**<br><sub>Difan Tan, Hua Wang, Changlin Wan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28004) · [PDF](https://arxiv.org/pdf/2612.28004) |
+| 2026-12-17 | **What Tokens per Second Hides: Load, Energy, and Goodput in LLM Serving on a Consumer GPU**<br><sub>Yichen Li, Zhenyu Qi, Jiajie Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28002) · [PDF](https://arxiv.org/pdf/2612.28002) |
+| 2026-12-16 | **Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations**<br><sub>Wenhan Gao, Sourabh Kulkarni, Shubhanshu Mishra et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27628) · [PDF](https://arxiv.org/pdf/2612.27628) |
+| 2026-12-16 | **VLM-Guided Cross-Encoders for Scalable Search Relevance**<br><sub>Austin Jenkins, Han Wang, Sheng-Min Shih et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27420) · [PDF](https://arxiv.org/pdf/2612.27420) |
+| 2026-12-16 | **Model Compression and Inference Acceleration for Large Language Models: A Survey**<br><sub>Weizhong Huang, Yuexiao Ma, Xiawu Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27335) · [PDF](https://arxiv.org/pdf/2612.27335) · [Code](https://github.com/MAC-AutoML/Awesome-LLM-Compression-and-Acceleration) |
+| 2026-12-16 | **EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement**<br><sub>Daili Hua, Guoqing Jiang, Liwei Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27311) · [PDF](https://arxiv.org/pdf/2612.27311) |
 | 2026-12-16 | **Filtered Gumbel Sampling: Accelerating Reproducible Token Selection in Large Language Models**<br><sub>Pengwei Xing</sub> | [arXiv](https://arxiv.org/abs/2612.26706) · [PDF](https://arxiv.org/pdf/2612.26706) |
 | 2026-12-16 | **CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving**<br><sub>Hao Yin, Yichen Wang, Fangyong Jin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26616) · [PDF](https://arxiv.org/pdf/2612.26616) |
 | 2026-12-16 | **Hybrid Inference: Serving LLMs on Local GPUs with SLO-Aware Remote Offloading**<br><sub>Glen Liu, Muxin Tian, Yiyu Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26123) · [PDF](https://arxiv.org/pdf/2612.26123) |
@@ -50,6 +60,7 @@ LLM 推理服务、调度、卸载与分布式系统
 | 2026-12-10 | **BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving**<br><sub>Xiangchen Li, Falong Fan, Saeid Ghafouri et al.</sub> | [arXiv](https://arxiv.org/abs/2612.17590) · [PDF](https://arxiv.org/pdf/2612.17590) |
 | 2026-12-10 | **Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU**<br><sub>Hakam Atassi, Noa Zilberman, Amro Awad</sub> | [arXiv](https://arxiv.org/abs/2612.17137) · [PDF](https://arxiv.org/pdf/2612.17137) |
 | 2026-12-10 | **Dual-Column Tensor Parallelism for MoE Inference**<br><sub>Guancheng Du, Qize Yang, Yuqing Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16928) · [PDF](https://arxiv.org/pdf/2612.16928) |
+| 2026-12-10 | **StackEvolve: How Much Faster Can AI Make State-of-the-Art LLM Systems?**<br><sub>Haoyu Zheng, Zhengyu Chen, Huaisheng Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16914) · [PDF](https://arxiv.org/pdf/2612.16914) |
 | 2026-12-10 | **MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking**<br><sub>Boou Jiang, Yichen Hao, Xiangyu Zou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16618) · [PDF](https://arxiv.org/pdf/2612.16618) |
 | 2026-12-10 | **Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving**<br><sub>Junjie Chen, Yang Li, Huijun Shen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16457) · [PDF](https://arxiv.org/pdf/2612.16457) |
 | 2026-12-10 | **FuseFlow: Mega Kernel system for General and Efficient Computation and Communication Overlapping**<br><sub>Mingjun Zhang, Shuyong Zhu, Ruohai You et al.</sub> | [arXiv](https://arxiv.org/abs/2612.16414) · [PDF](https://arxiv.org/pdf/2612.16414) |

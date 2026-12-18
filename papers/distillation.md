@@ -4,10 +4,20 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-813 papers · newest submission first
+823 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-17 | **Logical Distillation of Transformer Encoders**<br><sub>Matteo Forasassi, Thomas Gärtner, Thomas Lukasiewicz et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29214) · [PDF](https://arxiv.org/pdf/2612.29214) · [Code](https://github.com/MatteoForasassi/LogDist-Transformers) |
+| 2026-12-17 | **Don&#x27;t Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models**<br><sub>Marc Lafon, Elias Ramzi, Monika Wysoczańska et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28714) · [PDF](https://arxiv.org/pdf/2612.28714) |
+| 2026-12-17 | **OERG: Odd-Even Response Geometry for Efficient Test-Time Adversarial Defense of VLMs**<br><sub>Hongru Huang, Chi-Man Pun, Jielun Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28616) · [PDF](https://arxiv.org/pdf/2612.28616) |
+| 2026-12-17 | **Anchor-Conditioned On-Policy Distillation for Concept Erasure in Text-to-Image Generative Models**<br><sub>Uichan Lee, Sangheum Hwang</sub> | [arXiv](https://arxiv.org/abs/2612.28284) · [PDF](https://arxiv.org/pdf/2612.28284) · [Code](https://github.com/Coffeeloveman/AC-OPD) |
+| 2026-12-17 | **Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning**<br><sub>Zinan Liu, Soumyaratna Debnath, Zhaolin Men et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28168) · [PDF](https://arxiv.org/pdf/2612.28168) |
+| 2026-12-17 | **IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation**<br><sub>Vuong Hoang Tran, Chi Khanh Pham, Linh Van Ngo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28156) · [PDF](https://arxiv.org/pdf/2612.28156) |
+| 2026-12-17 | **E-SDS: Energy-guided Score Distillation Sampling for Realistic Text-to-3D Synthesis**<br><sub>Jaeeun Ko, Uchae Jun, Jiwoo Kang</sub> | [arXiv](https://arxiv.org/abs/2612.27926) · [PDF](https://arxiv.org/pdf/2612.27926) |
+| 2026-12-17 | **What Limits Few-Step Diffusion Bridge Sampling?**<br><sub>Sankarshana Venugopal, Mohammad Mostafavi, Jonghyun Choi</sub> | [arXiv](https://arxiv.org/abs/2612.27924) · [PDF](https://arxiv.org/pdf/2612.27924) |
+| 2026-12-16 | **Uncovering the Agentic Cost of Low-Rank Compression**<br><sub>Daniel Agyei Asante, Yang Li</sub> | [arXiv](https://arxiv.org/abs/2612.27611) · [PDF](https://arxiv.org/pdf/2612.27611) |
+| 2026-12-16 | **Model Compression and Inference Acceleration for Large Language Models: A Survey**<br><sub>Weizhong Huang, Yuexiao Ma, Xiawu Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27335) · [PDF](https://arxiv.org/pdf/2612.27335) · [Code](https://github.com/MAC-AutoML/Awesome-LLM-Compression-and-Acceleration) |
 | 2026-12-16 | **Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation**<br><sub>Chao Liu, Ying Shen, Shaowei Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27215) · [PDF](https://arxiv.org/pdf/2612.27215) |
 | 2026-12-16 | **General-to-Specific Knowledge Transfer: Modality-Aware On-Policy Distillation for Compact RGB-T Vision-Language Models**<br><sub>Jiawen Xi, Tianyi Zhao, Xue Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26839) · [PDF](https://arxiv.org/pdf/2612.26839) |
 | 2026-12-16 | **Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation**<br><sub>Zhonghao Yan, Hao Chen, Nuowei Han et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26675) · [PDF](https://arxiv.org/pdf/2612.26675) |

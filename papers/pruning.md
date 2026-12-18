@@ -4,10 +4,14 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-405 papers · newest submission first
+409 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-17 | **In-Context Learning as a Rehearsal of Recovery for Depth Pruning**<br><sub>Geewook Kim, Sangdoo Yun</sub> | [arXiv](https://arxiv.org/abs/2612.29360) · [PDF](https://arxiv.org/pdf/2612.29360) |
+| 2026-12-17 | **FlexNM: Adaptive Sparse Planes for Semi-structured LLM Compression**<br><sub>Meng Li, Peisong Wang, Hongli Wen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28182) · [PDF](https://arxiv.org/pdf/2612.28182) |
+| 2026-12-17 | **What Does Layer Pruning Remove? Answer Format and Knowledge in Depth-Pruned Language Models**<br><sub>Guilherme Dallmann Lima, Ulisses Brisolara Corrêa, Marilia Rosa Silveira et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27951) · [PDF](https://arxiv.org/pdf/2612.27951) |
+| 2026-12-16 | **Model Compression and Inference Acceleration for Large Language Models: A Survey**<br><sub>Weizhong Huang, Yuexiao Ma, Xiawu Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27335) · [PDF](https://arxiv.org/pdf/2612.27335) · [Code](https://github.com/MAC-AutoML/Awesome-LLM-Compression-and-Acceleration) |
 | 2026-12-16 | **When Adversarial Evidence Is Partially Removed: Robust Targeted Transfer Attacks Under Visual Token Compression**<br><sub>Yufeng Li, Peng Zeng, Dezhang Kong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26129) · [PDF](https://arxiv.org/pdf/2612.26129) · [Code](https://github.com/LYF199903/PERSIST) |
 | 2026-12-16 | **$C^2$: Content-Aware Token Compression for Efficient Video LLMs**<br><sub>Joonsik Nam, Hyunbin Kim, Hyunwoo Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26061) · [PDF](https://arxiv.org/pdf/2612.26061) · [Code](https://github.com/wwwjjn/C2) |
 | 2026-12-16 | **BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents**<br><sub>Chihun Choi, Jungyoon Shin, Hyosu Kim et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26032) · [PDF](https://arxiv.org/pdf/2612.26032) |
