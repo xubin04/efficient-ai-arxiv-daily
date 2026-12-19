@@ -8,7 +8,7 @@
 
 **[Browse & search papers ↗](https://xubin04.github.io/efficient-ai-arxiv-daily/)** · [Atom feed](https://xubin04.github.io/efficient-ai-arxiv-daily/feed.xml) · [Search configuration](config.json) · [All paper metadata](data/papers.json)
 
-Last successful scan: **2026-12-18 14:40 CST** · **2814 unique papers** · Newest submission: **2026-12-17**
+Last successful scan: **2026-12-19 14:18 CST** · **2814 unique papers** · Newest submission: **2026-12-17**
 
 > Dates below are original arXiv submission dates. The scan time is shown separately. A paper can belong to multiple topics; topic counts overlap.
 
@@ -26,34 +26,11 @@ Last successful scan: **2026-12-18 14:40 CST** · **2814 unique papers** · Newe
 | [Diffusion Caching & Acceleration](#diffusion-acceleration) | 扩散模型/DiT 的特征缓存、复用与采样加速 | 226 |
 | [Efficient Image & Video Generation](#visual-generation) | 图像/视频生成的计算、显存与延迟优化 | 434 |
 
-## Newly indexed · 2026-12-18
+## Newly indexed · 2026-12-19
 
 These papers were first added to this repository today. The initial import includes older papers within the backfill window.
 
-| Published | Paper & authors | Links |
-|:---|:---|:---|
-| 2026-12-17 | **RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**<br><sub>Connor Dunlop, Pinar Yanardag</sub> | [arXiv](https://arxiv.org/abs/2612.29448) · [PDF](https://arxiv.org/pdf/2612.29448) |
-| 2026-12-17 | **DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models**<br><sub>Jungwon Choi, Saehoon Kim, Byungseok Roh et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29415) · [PDF](https://arxiv.org/pdf/2612.29415) · [Code](https://github.com/jungwon-choi/DuplexKV) |
-| 2026-12-17 | **CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination**<br><sub>Yiming Huang, Wojciech Zielonka, Siwei Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29413) · [PDF](https://arxiv.org/pdf/2612.29413) |
-| 2026-12-17 | **EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration**<br><sub>Fanzhe Yan, An Wang, Hankun Dai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29397) · [PDF](https://arxiv.org/pdf/2612.29397) |
-| 2026-12-17 | **Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving**<br><sub>Akshat Valse, Mahdi Samani, Ali Jannesari</sub> | [arXiv](https://arxiv.org/abs/2612.29390) · [PDF](https://arxiv.org/pdf/2612.29390) |
-| 2026-12-17 | **In-Context Learning as a Rehearsal of Recovery for Depth Pruning**<br><sub>Geewook Kim, Sangdoo Yun</sub> | [arXiv](https://arxiv.org/abs/2612.29360) · [PDF](https://arxiv.org/pdf/2612.29360) |
-| 2026-12-17 | **PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models**<br><sub>Zhongjing Du, Xuehan Hou, Lei Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29356) · [PDF](https://arxiv.org/pdf/2612.29356) |
-| 2026-12-17 | **Logical Distillation of Transformer Encoders**<br><sub>Matteo Forasassi, Thomas Gärtner, Thomas Lukasiewicz et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29214) · [PDF](https://arxiv.org/pdf/2612.29214) · [Code](https://github.com/MatteoForasassi/LogDist-Transformers) |
-| 2026-12-17 | **When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving**<br><sub>Tugrahan Karakadioglu</sub> | [arXiv](https://arxiv.org/abs/2612.29041) · [PDF](https://arxiv.org/pdf/2612.29041) |
-| 2026-12-17 | **DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression**<br><sub>Yixiang Tang, Qi Hao, Pengyang Wang</sub> | [arXiv](https://arxiv.org/abs/2612.28907) · [PDF](https://arxiv.org/pdf/2612.28907) |
-| 2026-12-17 | **SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads**<br><sub>Zhenyu Zhang, Zhichao Cao</sub> | [arXiv](https://arxiv.org/abs/2612.28884) · [PDF](https://arxiv.org/pdf/2612.28884) |
-| 2026-12-17 | **Don&#x27;t Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models**<br><sub>Marc Lafon, Elias Ramzi, Monika Wysoczańska et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28714) · [PDF](https://arxiv.org/pdf/2612.28714) |
-| 2026-12-17 | **Panode: World Exploration via Incremental Panoramic Node Generation**<br><sub>Yajiao Xiong, Youyu Luan, Xiaoyu Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28675) · [PDF](https://arxiv.org/pdf/2612.28675) |
-| 2026-12-17 | **Reusing Learned Degradation Models via Counter-Degradation Guidance for Diffusion Dehazing**<br><sub>Miso Park, Boseok Jang, Bushin Choi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28660) · [PDF](https://arxiv.org/pdf/2612.28660) |
-| 2026-12-17 | **OERG: Odd-Even Response Geometry for Efficient Test-Time Adversarial Defense of VLMs**<br><sub>Hongru Huang, Chi-Man Pun, Jielun Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28616) · [PDF](https://arxiv.org/pdf/2612.28616) |
-| 2026-12-17 | **How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory**<br><sub>Kirill Dubovikov, Martin Takáč, Salem Lahlou</sub> | [arXiv](https://arxiv.org/abs/2612.28608) · [PDF](https://arxiv.org/pdf/2612.28608) |
-| 2026-12-17 | **COBIR: Adaptive Intervention-Mode Routing for Cost-Efficient Reasoning**<br><sub>Jinchang Zhang, Mingxuan Xia, Ziyi Weng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28357) · [PDF](https://arxiv.org/pdf/2612.28357) |
-| 2026-12-17 | **FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration**<br><sub>Ziming Dai</sub> | [arXiv](https://arxiv.org/abs/2612.28330) · [PDF](https://arxiv.org/pdf/2612.28330) |
-| 2026-12-17 | **Anchor-Conditioned On-Policy Distillation for Concept Erasure in Text-to-Image Generative Models**<br><sub>Uichan Lee, Sangheum Hwang</sub> | [arXiv](https://arxiv.org/abs/2612.28284) · [PDF](https://arxiv.org/pdf/2612.28284) · [Code](https://github.com/Coffeeloveman/AC-OPD) |
-| 2026-12-17 | **LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding**<br><sub>Leiquan Zheng, Yuan Liu</sub> | [arXiv](https://arxiv.org/abs/2612.28261) · [PDF](https://arxiv.org/pdf/2612.28261) |
-
-[View all 46 newly indexed papers](https://xubin04.github.io/efficient-ai-arxiv-daily/?new=1).
+No newly indexed papers in this scan.
 
 <a id="quantization"></a>
 
