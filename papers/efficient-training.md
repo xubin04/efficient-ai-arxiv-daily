@@ -4,10 +4,16 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-291 papers · newest submission first
+297 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-18 | **LARVAE: Lightweight Aligned Residual Variational Autoencoders**<br><sub>Levon Papikyan, Elliot Lichtman, Awni Altabaa et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31244) · [PDF](https://arxiv.org/pdf/2612.31244) · [Code](https://github.com/LevonnPapikyan/adapter-residual-vae) |
+| 2026-12-18 | **ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows**<br><sub>Yuanjun Li, Dapeng Li, Lingming Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30585) · [PDF](https://arxiv.org/pdf/2612.30585) · [Code](https://github.com/MaoMaoLYJ/ASPECT) |
+| 2026-12-18 | **Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation**<br><sub>Choo Sin Wai, Dake Zhong, Jingye Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30389) · [PDF](https://arxiv.org/pdf/2612.30389) |
+| 2026-12-18 | **Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks**<br><sub>Harsh Patel</sub> | [arXiv](https://arxiv.org/abs/2612.30224) · [PDF](https://arxiv.org/pdf/2612.30224) · [Code](https://github.com/harshpatel1692/gemma4-editwall) |
+| 2026-12-18 | **I-CVA: Identity-Initialized Cross-View Adaptation for Compact Multimodal Models**<br><sub>Tejas Vyas, Christopher Indris, Leihan Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30038) · [PDF](https://arxiv.org/pdf/2612.30038) · [Code](https://github.com/tejas1794/icva) |
+| 2026-12-18 | **Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning**<br><sub>Zijian Gu, Yuxi Liu, Zhenhao Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29898) · [PDF](https://arxiv.org/pdf/2612.29898) |
 | 2026-12-17 | **How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use**<br><sub>Sirisilp Kongsilp</sub> | [arXiv](https://arxiv.org/abs/2612.28037) · [PDF](https://arxiv.org/pdf/2612.28037) · [Code](https://github.com/kratai-desci/research/tree/learning-potential) |
 | 2026-12-16 | **Online Subspace Tracking for Kronecker Preconditioners: Partial-Refresh SOAP and Low-Rank Coupled KL-Shampoo**<br><sub>Ethan Smith</sub> | [arXiv](https://arxiv.org/abs/2612.27616) · [PDF](https://arxiv.org/pdf/2612.27616) |
 | 2026-12-16 | **Fast Block Diffusion Training via Multi-Mask Context Sharing**<br><sub>Tengyu Pan, Weilin Zhao, Yutao Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26899) · [PDF](https://arxiv.org/pdf/2612.26899) |

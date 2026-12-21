@@ -4,10 +4,15 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-409 papers · newest submission first
+414 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-18 | **Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence**<br><sub>Yihong Tang, Guilong Li, Chunwei Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30761) · [PDF](https://arxiv.org/pdf/2612.30761) |
+| 2026-12-18 | **Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs**<br><sub>Hua Hu, Zikang Zhou, Chengtai Cao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30683) · [PDF](https://arxiv.org/pdf/2612.30683) |
+| 2026-12-18 | **Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation**<br><sub>Ruitao Feng, Xudong Hong, Mayank Jobanputra et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30538) · [PDF](https://arxiv.org/pdf/2612.30538) |
+| 2026-12-18 | **Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints**<br><sub>Devesh Maheshwari, Nicholas E. Corrado, Josiah P. Hanna</sub> | [arXiv](https://arxiv.org/abs/2612.29871) · [PDF](https://arxiv.org/pdf/2612.29871) · [Code](https://github.com/Devesh-Maheshwari/quiz-rl) |
+| 2026-12-17 | **Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning**<br><sub>Peyman Gholami, Robert Xiao, Leonid Sigal</sub> | [arXiv](https://arxiv.org/abs/2612.29796) · [PDF](https://arxiv.org/pdf/2612.29796) |
 | 2026-12-17 | **In-Context Learning as a Rehearsal of Recovery for Depth Pruning**<br><sub>Geewook Kim, Sangdoo Yun</sub> | [arXiv](https://arxiv.org/abs/2612.29360) · [PDF](https://arxiv.org/pdf/2612.29360) |
 | 2026-12-17 | **FlexNM: Adaptive Sparse Planes for Semi-structured LLM Compression**<br><sub>Meng Li, Peisong Wang, Hongli Wen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28182) · [PDF](https://arxiv.org/pdf/2612.28182) |
 | 2026-12-17 | **What Does Layer Pruning Remove? Answer Format and Knowledge in Depth-Pruned Language Models**<br><sub>Guilherme Dallmann Lima, Ulisses Brisolara Corrêa, Marilia Rosa Silveira et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27951) · [PDF](https://arxiv.org/pdf/2612.27951) |

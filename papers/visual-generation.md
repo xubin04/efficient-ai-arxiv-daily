@@ -4,10 +4,13 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-434 papers · newest submission first
+437 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-18 | **Compression, Selection, and Gating: Towards Efficient Medical Image De-annotation**<br><sub>Tao Huang, Zhiwei Wang, Wentao Jiang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30647) · [PDF](https://arxiv.org/pdf/2612.30647) · [Code](https://github.com/MiliLab/CSG) |
+| 2026-12-18 | **Semantic Compass: Directional Self-Check Test-Time Scaling for Prompt-Faithful Image Generation**<br><sub>Yu Zhang, Jialei Zhou, Jiankai Zuo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30338) · [PDF](https://arxiv.org/pdf/2612.30338) |
+| 2026-12-18 | **Reveris: Adaptive Reference Conditioning for Few-Step Visual Effect Transfer**<br><sub>Jiayang Xu, Majun Zhang, Siyu Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30295) · [PDF](https://arxiv.org/pdf/2612.30295) |
 | 2026-12-17 | **RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**<br><sub>Connor Dunlop, Pinar Yanardag</sub> | [arXiv](https://arxiv.org/abs/2612.29448) · [PDF](https://arxiv.org/pdf/2612.29448) |
 | 2026-12-17 | **CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination**<br><sub>Yiming Huang, Wojciech Zielonka, Siwei Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29413) · [PDF](https://arxiv.org/pdf/2612.29413) |
 | 2026-12-17 | **PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models**<br><sub>Zhongjing Du, Xuehan Hou, Lei Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29356) · [PDF](https://arxiv.org/pdf/2612.29356) |

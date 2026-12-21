@@ -4,10 +4,16 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-421 papers · newest submission first
+427 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-18 | **Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator**<br><sub>Muhammad Ahmad, Khurram Usman Mazher, Taimur Ahmad et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31117) · [PDF](https://arxiv.org/pdf/2612.31117) |
+| 2026-12-18 | **Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference**<br><sub>Changjo Lee, Suhwan Kim, Myeonggyun Han</sub> | [arXiv](https://arxiv.org/abs/2612.31103) · [PDF](https://arxiv.org/pdf/2612.31103) |
+| 2026-12-18 | **GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text**<br><sub>Fina Polat, Ilaria Tiddi, Paul Groth</sub> | [arXiv](https://arxiv.org/abs/2612.31092) · [PDF](https://arxiv.org/pdf/2612.31092) |
+| 2026-12-18 | **VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding**<br><sub>Zha Zhongyi, Jiawen Wei, Guangrui Ma et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30433) · [PDF](https://arxiv.org/pdf/2612.30433) |
+| 2026-12-18 | **LLM-Codec: Energy-Aware Hardware IP for High-Throughput LLM KV Cache Quantization**<br><sub>Miao Sun, Umit Yusuf Ogras, Partha Pratim Pande</sub> | [arXiv](https://arxiv.org/abs/2612.30101) · [PDF](https://arxiv.org/pdf/2612.30101) |
+| 2026-12-18 | **No Expert Left Behind: Calibrating MoE Quantization from the Router Itself**<br><sub>Houji Wen, Jiangyong Yu, Yuan Cheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29854) · [PDF](https://arxiv.org/pdf/2612.29854) |
 | 2026-12-17 | **FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration**<br><sub>Ziming Dai</sub> | [arXiv](https://arxiv.org/abs/2612.28330) · [PDF](https://arxiv.org/pdf/2612.28330) |
 | 2026-12-17 | **Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression**<br><sub>Jun He, Deying Yu</sub> | [arXiv](https://arxiv.org/abs/2612.27765) · [PDF](https://arxiv.org/pdf/2612.27765) · [Code](https://github.com/openkedge/pdds/tree/aod-kv-compression-v1.3/aod-kv-compression) |
 | 2026-12-16 | **Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance**<br><sub>Zhenyu Feng</sub> | [arXiv](https://arxiv.org/abs/2612.27635) · [PDF](https://arxiv.org/pdf/2612.27635) |

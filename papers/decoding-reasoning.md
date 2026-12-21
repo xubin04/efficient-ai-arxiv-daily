@@ -4,10 +4,19 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-262 papers · newest submission first
+271 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-18 | **QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding**<br><sub>Zhi-Kai Chen, Mo-Han Ding, Wen-Hao Guo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31275) · [PDF](https://arxiv.org/pdf/2612.31275) · [Code](https://github.com/Czzzk/QuotaAccept) |
+| 2026-12-18 | **Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving**<br><sub>Jaeyeong Park, Changjo Lee, Myeonggyun Han</sub> | [arXiv](https://arxiv.org/abs/2612.31105) · [PDF](https://arxiv.org/pdf/2612.31105) |
+| 2026-12-18 | **Think Smarter, Focus Wisely: Adaptive Cognitive Allocation for LLM Reasoning**<br><sub>Haosheng Chen, Yun Hua, Xiangfeng Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31065) · [PDF](https://arxiv.org/pdf/2612.31065) |
+| 2026-12-18 | **Sample the Order, Not the Token: Test-Time Scaling for Masked Diffusion Language Models**<br><sub>Maryam Hashemzadeh, Jerry Huang, Sarath Chandar et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30508) · [PDF](https://arxiv.org/pdf/2612.30508) |
+| 2026-12-18 | **DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models**<br><sub>Peng Xu, Jingwei Zhang, Jiacheng Sun</sub> | [arXiv](https://arxiv.org/abs/2612.30417) · [PDF](https://arxiv.org/pdf/2612.30417) |
+| 2026-12-18 | **Semantic Compass: Directional Self-Check Test-Time Scaling for Prompt-Faithful Image Generation**<br><sub>Yu Zhang, Jialei Zhou, Jiankai Zuo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30338) · [PDF](https://arxiv.org/pdf/2612.30338) |
+| 2026-12-18 | **SparseDFlash: Dynamic Context Retrieval for Long-Video Speculative Decoding**<br><sub>Won Young Jhoo, Youngjae Cho, Jongsuk Kim</sub> | [arXiv](https://arxiv.org/abs/2612.30324) · [PDF](https://arxiv.org/pdf/2612.30324) |
+| 2026-12-18 | **Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints**<br><sub>Devesh Maheshwari, Nicholas E. Corrado, Josiah P. Hanna</sub> | [arXiv](https://arxiv.org/abs/2612.29871) · [PDF](https://arxiv.org/pdf/2612.29871) · [Code](https://github.com/Devesh-Maheshwari/quiz-rl) |
+| 2026-12-17 | **TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly**<br><sub>Fali Wang, Jingying Zeng, Zhenwei Dai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29495) · [PDF](https://arxiv.org/pdf/2612.29495) |
 | 2026-12-17 | **COBIR: Adaptive Intervention-Mode Routing for Cost-Efficient Reasoning**<br><sub>Jinchang Zhang, Mingxuan Xia, Ziyi Weng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28357) · [PDF](https://arxiv.org/pdf/2612.28357) |
 | 2026-12-17 | **LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding**<br><sub>Leiquan Zheng, Yuan Liu</sub> | [arXiv](https://arxiv.org/abs/2612.28261) · [PDF](https://arxiv.org/pdf/2612.28261) |
 | 2026-12-16 | **Model Compression and Inference Acceleration for Large Language Models: A Survey**<br><sub>Weizhong Huang, Yuexiao Ma, Xiawu Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27335) · [PDF](https://arxiv.org/pdf/2612.27335) · [Code](https://github.com/MAC-AutoML/Awesome-LLM-Compression-and-Acceleration) |

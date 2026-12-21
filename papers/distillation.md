@@ -4,10 +4,16 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-823 papers · newest submission first
+829 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-18 | **One Model, Two Speeds: Self-Distilling Reasoning Marginals into Calibrated Decision Modes**<br><sub>Wenliang Zhong, Qi Li, Kushal Kumar et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31084) · [PDF](https://arxiv.org/pdf/2612.31084) |
+| 2026-12-18 | **When Does Contrastive Distillation Help? Contrastive Learning Strategy and Student Architecture in Dialogue Summarization**<br><sub>Fadhlan Nazhif Azizy, Ahmad Rizki, Ayu Purwarianti et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30771) · [PDF](https://arxiv.org/pdf/2612.30771) · [Code](https://github.com/buatanalan/SLMCSDialogueSumm) |
+| 2026-12-18 | **Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation**<br><sub>Choo Sin Wai, Dake Zhong, Jingye Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30389) · [PDF](https://arxiv.org/pdf/2612.30389) |
+| 2026-12-18 | **Reveris: Adaptive Reference Conditioning for Few-Step Visual Effect Transfer**<br><sub>Jiayang Xu, Majun Zhang, Siyu Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30295) · [PDF](https://arxiv.org/pdf/2612.30295) |
+| 2026-12-18 | **Preserving Identity: A Near-Free Lunch in Ultra-Low-Rate Face Compression**<br><sub>Jooyoung Lee, Yeongwoong Kim, Seong-Jun Bae et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30169) · [PDF](https://arxiv.org/pdf/2612.30169) · [Code](https://github.com/JooyoungLeeETRI/IdentiCodec) |
+| 2026-12-18 | **Look Where You Reason: Reasoning-Guided Spatial Grounding for Distilling Reasoning Segmentation Models**<br><sub>Wanjun Du, Zifeng Yuan, Tingting Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29883) · [PDF](https://arxiv.org/pdf/2612.29883) |
 | 2026-12-17 | **Logical Distillation of Transformer Encoders**<br><sub>Matteo Forasassi, Thomas Gärtner, Thomas Lukasiewicz et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29214) · [PDF](https://arxiv.org/pdf/2612.29214) · [Code](https://github.com/MatteoForasassi/LogDist-Transformers) |
 | 2026-12-17 | **Don&#x27;t Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models**<br><sub>Marc Lafon, Elias Ramzi, Monika Wysoczańska et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28714) · [PDF](https://arxiv.org/pdf/2612.28714) |
 | 2026-12-17 | **OERG: Odd-Even Response Geometry for Efficient Test-Time Adversarial Defense of VLMs**<br><sub>Hongru Huang, Chi-Man Pun, Jielun Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28616) · [PDF](https://arxiv.org/pdf/2612.28616) |

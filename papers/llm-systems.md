@@ -4,10 +4,15 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-520 papers · newest submission first
+525 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-18 | **Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving**<br><sub>Jaeyeong Park, Changjo Lee, Myeonggyun Han</sub> | [arXiv](https://arxiv.org/abs/2612.31105) · [PDF](https://arxiv.org/pdf/2612.31105) |
+| 2026-12-18 | **Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference**<br><sub>Changjo Lee, Suhwan Kim, Myeonggyun Han</sub> | [arXiv](https://arxiv.org/abs/2612.31103) · [PDF](https://arxiv.org/pdf/2612.31103) |
+| 2026-12-18 | **EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding**<br><sub>Xiaobo Zhao, Peng Yuan Zhou, Daniel E. Lucani</sub> | [arXiv](https://arxiv.org/abs/2612.30841) · [PDF](https://arxiv.org/pdf/2612.30841) |
+| 2026-12-18 | **Obligo: Serving Hybrid LLM Agents via Recovery Obligations**<br><sub>Shanfeng Huang, Zhou Fang, Song Xiao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30793) · [PDF](https://arxiv.org/pdf/2612.30793) |
+| 2026-12-18 | **Reducing KV Cache Restoration Stalls in LLM Serving**<br><sub>Hyunmok Choi, Younghun Go, Jaerim Park et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29939) · [PDF](https://arxiv.org/pdf/2612.29939) |
 | 2026-12-17 | **Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving**<br><sub>Akshat Valse, Mahdi Samani, Ali Jannesari</sub> | [arXiv](https://arxiv.org/abs/2612.29390) · [PDF](https://arxiv.org/pdf/2612.29390) |
 | 2026-12-17 | **When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving**<br><sub>Tugrahan Karakadioglu</sub> | [arXiv](https://arxiv.org/abs/2612.29041) · [PDF](https://arxiv.org/pdf/2612.29041) |
 | 2026-12-17 | **SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads**<br><sub>Zhenyu Zhang, Zhichao Cao</sub> | [arXiv](https://arxiv.org/abs/2612.28884) · [PDF](https://arxiv.org/pdf/2612.28884) |

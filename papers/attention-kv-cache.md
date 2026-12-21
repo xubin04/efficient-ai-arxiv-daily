@@ -4,10 +4,13 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-478 papers · newest submission first
+481 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-18 | **EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding**<br><sub>Xiaobo Zhao, Peng Yuan Zhou, Daniel E. Lucani</sub> | [arXiv](https://arxiv.org/abs/2612.30841) · [PDF](https://arxiv.org/pdf/2612.30841) |
+| 2026-12-18 | **LLM-Codec: Energy-Aware Hardware IP for High-Throughput LLM KV Cache Quantization**<br><sub>Miao Sun, Umit Yusuf Ogras, Partha Pratim Pande</sub> | [arXiv](https://arxiv.org/abs/2612.30101) · [PDF](https://arxiv.org/pdf/2612.30101) |
+| 2026-12-18 | **Reducing KV Cache Restoration Stalls in LLM Serving**<br><sub>Hyunmok Choi, Younghun Go, Jaerim Park et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29939) · [PDF](https://arxiv.org/pdf/2612.29939) |
 | 2026-12-17 | **DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models**<br><sub>Jungwon Choi, Saehoon Kim, Byungseok Roh et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29415) · [PDF](https://arxiv.org/pdf/2612.29415) · [Code](https://github.com/jungwon-choi/DuplexKV) |
 | 2026-12-17 | **EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration**<br><sub>Fanzhe Yan, An Wang, Hankun Dai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29397) · [PDF](https://arxiv.org/pdf/2612.29397) |
 | 2026-12-17 | **Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving**<br><sub>Akshat Valse, Mahdi Samani, Ali Jannesari</sub> | [arXiv](https://arxiv.org/abs/2612.29390) · [PDF](https://arxiv.org/pdf/2612.29390) |
