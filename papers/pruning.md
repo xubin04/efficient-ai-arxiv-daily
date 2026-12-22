@@ -4,10 +4,24 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-414 papers · newest submission first
+428 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-21 | **The Relevance Trap: Self-Confirmation Drives Hallucination in Visual Token Pruning**<br><sub>Chaehee Song, Seokil Ham, Wonjun Lee et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34553) · [PDF](https://arxiv.org/pdf/2612.34553) · [Code](https://github.com/chssong/relevance-trap) |
+| 2026-12-21 | **CoSAE: Teaching Sparse Autoencoders a Trick for Semantic Consistency**<br><sub>Eyad Alshami, Ada Görgün, Robin Hesse et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34516) · [PDF](https://arxiv.org/pdf/2612.34516) |
+| 2026-12-21 | **LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference**<br><sub>Elisabeth Fink</sub> | [arXiv](https://arxiv.org/abs/2612.34279) · [PDF](https://arxiv.org/pdf/2612.34279) · [Code](https://huggingface.co/spaces/emfink/LinTreeGemma1B) |
+| 2026-12-21 | **FeatureCam: Function-Preserving Safety Feature Camouflage Against Adaptive Neuron Pruning in Mixture-of-Experts LLMs**<br><sub>Gong Cheng, Minfeng Qi, Tianqing Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34079) · [PDF](https://arxiv.org/pdf/2612.34079) |
+| 2026-12-21 | **Fast and Accurate 2:4 Pruning with Per-Block Column Permutations**<br><sub>Zitong Li, Zijun Sun, Yanning Shen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33774) · [PDF](https://arxiv.org/pdf/2612.33774) |
+| 2026-12-20 | **SPADE: Sparse Attention for Video Diffusion Transformers Without the Knee**<br><sub>Debopam Sanyal, Pranav Maneriker, Divya Kothandaraman et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33740) · [PDF](https://arxiv.org/pdf/2612.33740) |
+| 2026-12-20 | **Encode, Mix, then Read: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs**<br><sub>Hugo Malard, Michel Olvera, Prem Seetharaman et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33695) · [PDF](https://arxiv.org/pdf/2612.33695) |
+| 2026-12-20 | **M$^3$MoE: Multi-Level Routing Capacity Allocation for Extremely Sparse Multimodal MoE Inference**<br><sub>Baihui Liu, Yanqi Shi, Kaiyuan Tian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33424) · [PDF](https://arxiv.org/pdf/2612.33424) |
+| 2026-12-20 | **Trust-Region On-Policy Sparse Optimization for Pruning Reasoning Language Models**<br><sub>Doyoon Kim, Donghyun Oh, Minjae Oh et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33368) · [PDF](https://arxiv.org/pdf/2612.33368) · [Code](https://github.com/LOG-postech/scout) |
+| 2026-12-20 | **LoopPrune: Evolutionary Module Selection with Iterative Execution for Efficient Large Language Model Compression**<br><sub>Shang Wang</sub> | [arXiv](https://arxiv.org/abs/2612.32834) · [PDF](https://arxiv.org/pdf/2612.32834) · [Code](https://github.com/ra225/LoopPrune) |
+| 2026-12-20 | **Keep What the Answer Needs: Visual Variational Token Compression for Vision-Language Models**<br><sub>Xiao Liang, Wenjie Yang, Yuyu Guo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32775) · [PDF](https://arxiv.org/pdf/2612.32775) |
+| 2026-12-20 | **PathMambaVLM: Mamba-Driven Token Compression for Whole-Slide Pathology Vision-Language Models**<br><sub>Tien Dang, Truong-Son Hy</sub> | [arXiv](https://arxiv.org/abs/2612.32705) · [PDF](https://arxiv.org/pdf/2612.32705) · [Code](https://github.com/HySonLab/pathmamba-vlm) |
+| 2026-12-19 | **Weight-Space Model Pruning**<br><sub>Shreyas Fadnavis, Anirudh Rayas, Praitayini Kanakaraj et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32566) · [PDF](https://arxiv.org/pdf/2612.32566) |
+| 2026-12-19 | **Portix: Efficient LLM Inference Rescheduling via Progressive KV Cache Migration**<br><sub>Yu Zhao, Shihao Zhou, Boyu Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31839) · [PDF](https://arxiv.org/pdf/2612.31839) |
 | 2026-12-18 | **Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence**<br><sub>Yihong Tang, Guilong Li, Chunwei Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30761) · [PDF](https://arxiv.org/pdf/2612.30761) |
 | 2026-12-18 | **Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs**<br><sub>Hua Hu, Zikang Zhou, Chengtai Cao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30683) · [PDF](https://arxiv.org/pdf/2612.30683) |
 | 2026-12-18 | **Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation**<br><sub>Ruitao Feng, Xudong Hong, Mayank Jobanputra et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30538) · [PDF](https://arxiv.org/pdf/2612.30538) |

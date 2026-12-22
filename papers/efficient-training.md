@@ -4,10 +4,21 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-297 papers · newest submission first
+308 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-21 | **Making Self-Drafting Fast on a Hybrid Model: A Study of Uno on Qwen3.8-27B**<br><sub>Li Wan, Wentao Lu, Jesse Clark</sub> | [arXiv](https://arxiv.org/abs/2612.33910) · [PDF](https://arxiv.org/pdf/2612.33910) · [Code](https://github.com/ai-celeris/vllm-uno) |
+| 2026-12-20 | **Diving in Pairs: Probing-Driven Injection for Difference Perception in MLLMs**<br><sub>Yudi Shi, Shangzhe Di, Jiayin Cai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33419) · [PDF](https://arxiv.org/pdf/2612.33419) |
+| 2026-12-20 | **AG-SDM: Aquascape generation based on stable diffusion model with low-rank adaptation**<br><sub>Muyang Zhang, Jinming Yang, Yuewei Xian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33374) · [PDF](https://arxiv.org/pdf/2612.33374) |
+| 2026-12-20 | **LoRASweep: Selective Post-Revocation Backdoor Recovery for Federated LoRA under Secure Aggregation**<br><sub>Shuai Wang, Youliang Tian, Zuan Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33203) · [PDF](https://arxiv.org/pdf/2612.33203) |
+| 2026-12-20 | **Recall Is Not Enough: Two Small-Scale Diagnostics of Unprompted Personal-Memory Use in LLMs**<br><sub>HuangSheng Gan</sub> | [arXiv](https://arxiv.org/abs/2612.33143) · [PDF](https://arxiv.org/pdf/2612.33143) |
+| 2026-12-20 | **PathMambaVLM: Mamba-Driven Token Compression for Whole-Slide Pathology Vision-Language Models**<br><sub>Tien Dang, Truong-Son Hy</sub> | [arXiv](https://arxiv.org/abs/2612.32705) · [PDF](https://arxiv.org/pdf/2612.32705) · [Code](https://github.com/HySonLab/pathmamba-vlm) |
+| 2026-12-19 | **LoRA Parameter Generation: What Works and What Comes Next**<br><sub>Chenjia Li, Zhou Yu, Yusen Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32552) · [PDF](https://arxiv.org/pdf/2612.32552) |
+| 2026-12-19 | **STAGE: Scaling Task-Specific LoRA Generation from Few-Shot Examples**<br><sub>Md Sajid Ahmed, Chenjia Li, Jiaqi Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32024) · [PDF](https://arxiv.org/pdf/2612.32024) |
+| 2026-12-19 | **From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift**<br><sub>Soheyl Massoudi, Nathan Corecco, Grégory Duthé et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31817) · [PDF](https://arxiv.org/pdf/2612.31817) |
+| 2026-12-18 | **NG-LoRA: Closed-Form Natural-Gradient Low-Rank Adaptation for Large Language Models**<br><sub>Yan Wen, Zhaolu Kang, Siheng Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31559) · [PDF](https://arxiv.org/pdf/2612.31559) |
+| 2026-12-18 | **What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models**<br><sub>Zhiyong Jin</sub> | [arXiv](https://arxiv.org/abs/2612.31557) · [PDF](https://arxiv.org/pdf/2612.31557) |
 | 2026-12-18 | **LARVAE: Lightweight Aligned Residual Variational Autoencoders**<br><sub>Levon Papikyan, Elliot Lichtman, Awni Altabaa et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31244) · [PDF](https://arxiv.org/pdf/2612.31244) · [Code](https://github.com/LevonnPapikyan/adapter-residual-vae) |
 | 2026-12-18 | **ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows**<br><sub>Yuanjun Li, Dapeng Li, Lingming Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30585) · [PDF](https://arxiv.org/pdf/2612.30585) · [Code](https://github.com/MaoMaoLYJ/ASPECT) |
 | 2026-12-18 | **Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation**<br><sub>Choo Sin Wai, Dake Zhong, Jingye Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30389) · [PDF](https://arxiv.org/pdf/2612.30389) |

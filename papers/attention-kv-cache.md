@@ -4,16 +4,28 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-481 papers · newest submission first
+493 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-21 | **ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back**<br><sub>Chanyoung Moon, Jinwoo Jeong, Jeongseob Ahn</sub> | [arXiv](https://arxiv.org/abs/2612.34404) · [PDF](https://arxiv.org/pdf/2612.34404) |
+| 2026-12-21 | **Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents**<br><sub>Zixuan Chen, Haiping Wang, Yuxin Qi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34363) · [PDF](https://arxiv.org/pdf/2612.34363) |
+| 2026-12-21 | **REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches**<br><sub>Qian Xu, Feng Zhang, Wenhao Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34146) · [PDF](https://arxiv.org/pdf/2612.34146) |
+| 2026-12-20 | **SPADE: Sparse Attention for Video Diffusion Transformers Without the Knee**<br><sub>Debopam Sanyal, Pranav Maneriker, Divya Kothandaraman et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33740) · [PDF](https://arxiv.org/pdf/2612.33740) |
+| 2026-12-19 | **Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse**<br><sub>Yi Zhong, Jinlong Pang, Cheng-Wei Ching et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32638) · [PDF](https://arxiv.org/pdf/2612.32638) |
+| 2026-12-19 | **MANTA: Information-Adaptive Context Compression via Matryoshka Tokens and Tolerance-Conditioned Allocation**<br><sub>Jianhan Liao, Fanhu Zeng, Yu Bao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32455) · [PDF](https://arxiv.org/pdf/2612.32455) · [Code](https://github.com/SII-ljh/MANTA) |
+| 2026-12-19 | **Loop.xpu: Efficient Looped Language Model Inference on Heterogeneous Mobile SoCs**<br><sub>Hailong Zou, Taohong Han, Maoliang Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32117) · [PDF](https://arxiv.org/pdf/2612.32117) |
+| 2026-12-19 | **Infmem: Unified and Adaptive Memory Management for LLM Inference**<br><sub>Yufei Gao, Shaoting Feng, Yi Pan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32023) · [PDF](https://arxiv.org/pdf/2612.32023) |
+| 2026-12-19 | **Portix: Efficient LLM Inference Rescheduling via Progressive KV Cache Migration**<br><sub>Yu Zhao, Shihao Zhou, Boyu Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31839) · [PDF](https://arxiv.org/pdf/2612.31839) |
+| 2026-12-19 | **Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput**<br><sub>Sicheng Zhao</sub> | [arXiv](https://arxiv.org/abs/2612.31832) · [PDF](https://arxiv.org/pdf/2612.31832) |
+| 2026-12-19 | **ORAS: Opportunistic Runahead for Memory-Constrained Agent Serving**<br><sub>Eunyeong Cho, Jinha Chung, Jehyeon Bang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31797) · [PDF](https://arxiv.org/pdf/2612.31797) |
+| 2026-12-18 | **CertK: Distributed Certified Indexing for Sharded Sparse Attention in Long-Context Language Models**<br><sub>Dongfang Zhao</sub> | [arXiv](https://arxiv.org/abs/2612.31652) · [PDF](https://arxiv.org/pdf/2612.31652) |
+| 2026-12-18 | **Video KV Cache Compression via Coverage-Aware Selection**<br><sub>Kunwoong Kim, JB Kim, Suhyeok Jang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31482) · [PDF](https://arxiv.org/pdf/2612.31482) |
 | 2026-12-18 | **EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding**<br><sub>Xiaobo Zhao, Peng Yuan Zhou, Daniel E. Lucani</sub> | [arXiv](https://arxiv.org/abs/2612.30841) · [PDF](https://arxiv.org/pdf/2612.30841) |
 | 2026-12-18 | **LLM-Codec: Energy-Aware Hardware IP for High-Throughput LLM KV Cache Quantization**<br><sub>Miao Sun, Umit Yusuf Ogras, Partha Pratim Pande</sub> | [arXiv](https://arxiv.org/abs/2612.30101) · [PDF](https://arxiv.org/pdf/2612.30101) |
 | 2026-12-18 | **Reducing KV Cache Restoration Stalls in LLM Serving**<br><sub>Hyunmok Choi, Younghun Go, Jaerim Park et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29939) · [PDF](https://arxiv.org/pdf/2612.29939) |
 | 2026-12-17 | **DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models**<br><sub>Jungwon Choi, Saehoon Kim, Byungseok Roh et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29415) · [PDF](https://arxiv.org/pdf/2612.29415) · [Code](https://github.com/jungwon-choi/DuplexKV) |
 | 2026-12-17 | **EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration**<br><sub>Fanzhe Yan, An Wang, Hankun Dai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29397) · [PDF](https://arxiv.org/pdf/2612.29397) |
-| 2026-12-17 | **Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving**<br><sub>Akshat Valse, Mahdi Samani, Ali Jannesari</sub> | [arXiv](https://arxiv.org/abs/2612.29390) · [PDF](https://arxiv.org/pdf/2612.29390) |
 | 2026-12-17 | **DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression**<br><sub>Yixiang Tang, Qi Hao, Pengyang Wang</sub> | [arXiv](https://arxiv.org/abs/2612.28907) · [PDF](https://arxiv.org/pdf/2612.28907) |
 | 2026-12-17 | **How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory**<br><sub>Kirill Dubovikov, Martin Takáč, Salem Lahlou</sub> | [arXiv](https://arxiv.org/abs/2612.28608) · [PDF](https://arxiv.org/pdf/2612.28608) |
 | 2026-12-17 | **FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration**<br><sub>Ziming Dai</sub> | [arXiv](https://arxiv.org/abs/2612.28330) · [PDF](https://arxiv.org/pdf/2612.28330) |

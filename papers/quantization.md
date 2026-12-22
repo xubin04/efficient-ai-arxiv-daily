@@ -4,10 +4,20 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-427 papers · newest submission first
+437 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-21 | **SOLM: Self-Organizing Lattice Memory for LLM Agents**<br><sub>Asrith Dasari</sub> | [arXiv](https://arxiv.org/abs/2612.34169) · [PDF](https://arxiv.org/pdf/2612.34169) |
+| 2026-12-21 | **INT4 Is All You Need: A Unified Theory of Computing**<br><sub>Keyao Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.34098) · [PDF](https://arxiv.org/pdf/2612.34098) · [Code](https://github.com/z2512690268/allint4_kit) |
+| 2026-12-21 | **Making Self-Drafting Fast on a Hybrid Model: A Study of Uno on Qwen3.8-27B**<br><sub>Li Wan, Wentao Lu, Jesse Clark</sub> | [arXiv](https://arxiv.org/abs/2612.33910) · [PDF](https://arxiv.org/pdf/2612.33910) · [Code](https://github.com/ai-celeris/vllm-uno) |
+| 2026-12-21 | **Fast and Accurate 2:4 Pruning with Per-Block Column Permutations**<br><sub>Zitong Li, Zijun Sun, Yanning Shen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33774) · [PDF](https://arxiv.org/pdf/2612.33774) |
+| 2026-12-20 | **MxGemmini: Hardware-Software Co-design of Fused Multi-Format Microscaling for Mixed-Precision LLMs**<br><sub>Nicolas Rakela, Man Shi, Chloe Wong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33574) · [PDF](https://arxiv.org/pdf/2612.33574) |
+| 2026-12-20 | **Quantize Dynamics, Not States: Tangent-Preserving Quantization for Video Diffusion Transformers**<br><sub>Bo-Wen Zhang, Yifan Cui, Xiaobin Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32942) · [PDF](https://arxiv.org/pdf/2612.32942) |
+| 2026-12-19 | **Admission Before Arithmetic: Scaling and Anti-Scaling in LLM Inference**<br><sub>Michael Gschwind, Julien Demouth, Carlo del Mundo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32537) · [PDF](https://arxiv.org/pdf/2612.32537) |
+| 2026-12-19 | **Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats**<br><sub>Jinghao Wen, Ruixuan Wang, Xianglong Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32523) · [PDF](https://arxiv.org/pdf/2612.32523) |
+| 2026-12-19 | **MirrorQuant: Learnable Householder Rotations for Low-Bit LLM Quantization**<br><sub>Jiawen Guan, Weikang Meng, Zheng Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.32221) · [PDF](https://arxiv.org/pdf/2612.32221) · [Code](https://github.com/jiawenGuan1/MirrorQuant) |
+| 2026-12-18 | **Big Model, Fixed GPUs: Multi-GPU LLM Inference That Fits, Runs Fast, and Stays Accurate**<br><sub>Luv Verma</sub> | [arXiv](https://arxiv.org/abs/2612.31723) · [PDF](https://arxiv.org/pdf/2612.31723) |
 | 2026-12-18 | **Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator**<br><sub>Muhammad Ahmad, Khurram Usman Mazher, Taimur Ahmad et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31117) · [PDF](https://arxiv.org/pdf/2612.31117) |
 | 2026-12-18 | **Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference**<br><sub>Changjo Lee, Suhwan Kim, Myeonggyun Han</sub> | [arXiv](https://arxiv.org/abs/2612.31103) · [PDF](https://arxiv.org/pdf/2612.31103) |
 | 2026-12-18 | **GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text**<br><sub>Fina Polat, Ilaria Tiddi, Paul Groth</sub> | [arXiv](https://arxiv.org/abs/2612.31092) · [PDF](https://arxiv.org/pdf/2612.31092) |

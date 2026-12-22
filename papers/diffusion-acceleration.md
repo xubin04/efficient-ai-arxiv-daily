@@ -4,10 +4,15 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=diffusion-acceleration)
 
-226 papers · newest submission first
+231 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-21 | **HoltSeer: Exponential Smoothing for Robust Cache-then-Forecast in Highly Accelerated Diffusion Sampling**<br><sub>Bukun Huang, Benlei Cui, Zhizeng Ye et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34558) · [PDF](https://arxiv.org/pdf/2612.34558) · [Code](https://github.com/Alibaba-VELLDEPTH/HoltSeer) |
+| 2026-12-21 | **REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches**<br><sub>Qian Xu, Feng Zhang, Wenhao Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34146) · [PDF](https://arxiv.org/pdf/2612.34146) |
+| 2026-12-21 | **Spiking Integrated Diffusion Distillation with Memory Consolidation Enhancement**<br><sub>Linghao Feng, Yinqian Sun, Qian Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33929) · [PDF](https://arxiv.org/pdf/2612.33929) · [Code](https://github.com/Caelum2000/sdifftill) |
+| 2026-12-20 | **PRICE: Propagation-Risk-Informed Dynamic Diffusion Caching under Exact Compute Budgets**<br><sub>Zekai Yu, Tong Zhao, Chi Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.33015) · [PDF](https://arxiv.org/pdf/2612.33015) · [Code](https://github.com/Westlake-AGI-Lab/PRICE) |
+| 2026-12-19 | **Lock Settled Tokens: Accelerating Continuous Diffusion Language Models by Decoupling State Evolution from Recomputation**<br><sub>Ya Zhang, Yonggang Che, Tong Lei et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32271) · [PDF](https://arxiv.org/pdf/2612.32271) |
 | 2026-12-17 | **PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models**<br><sub>Zhongjing Du, Xuehan Hou, Lei Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29356) · [PDF](https://arxiv.org/pdf/2612.29356) |
 | 2026-12-17 | **Reusing Learned Degradation Models via Counter-Degradation Guidance for Diffusion Dehazing**<br><sub>Miso Park, Boseok Jang, Bushin Choi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.28660) · [PDF](https://arxiv.org/pdf/2612.28660) |
 | 2026-12-17 | **Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference**<br><sub>Whoi Ree Ha, Tackgeun You, Hwasup Lim</sub> | [arXiv](https://arxiv.org/abs/2612.28082) · [PDF](https://arxiv.org/pdf/2612.28082) |

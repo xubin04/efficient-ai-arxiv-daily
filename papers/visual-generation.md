@@ -4,11 +4,20 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-437 papers · newest submission first
+446 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-21 | **Sparse Hotspot Readouts for Early Seed Triage in Text-to-Video Diffusion**<br><sub>Nannan Shi</sub> | [arXiv](https://arxiv.org/abs/2612.34419) · [PDF](https://arxiv.org/pdf/2612.34419) |
+| 2026-12-21 | **WorldState: Scalable Implicit Memory for Interactive Video World Models**<br><sub>Wenbo Nie, Xuanyang Zhang, Lehan He et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34122) · [PDF](https://arxiv.org/pdf/2612.34122) |
+| 2026-12-21 | **MultiLive: On-Policy Distillation of Video and Multi-View Priors for Multi-View Video Generation**<br><sub>Yifan Niu, Yang-Tian Sun, Haoran Feng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33958) · [PDF](https://arxiv.org/pdf/2612.33958) |
+| 2026-12-20 | **SPADE: Sparse Attention for Video Diffusion Transformers Without the Knee**<br><sub>Debopam Sanyal, Pranav Maneriker, Divya Kothandaraman et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33740) · [PDF](https://arxiv.org/pdf/2612.33740) |
+| 2026-12-20 | **Quantize Dynamics, Not States: Tangent-Preserving Quantization for Video Diffusion Transformers**<br><sub>Bo-Wen Zhang, Yifan Cui, Xiaobin Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32942) · [PDF](https://arxiv.org/pdf/2612.32942) |
+| 2026-12-19 | **Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing**<br><sub>Yipeng Shen, Qianxu Wang, Jianwen Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32299) · [PDF](https://arxiv.org/pdf/2612.32299) |
+| 2026-12-19 | **Student Anchoring for Few-Step Distillation of Unified Masked Diffusion Models**<br><sub>Chaoyang Wang, Boci Peng, Yun Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32009) · [PDF](https://arxiv.org/pdf/2612.32009) |
+| 2026-12-18 | **Video KV Cache Compression via Coverage-Aware Selection**<br><sub>Kunwoong Kim, JB Kim, Suhyeok Jang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31482) · [PDF](https://arxiv.org/pdf/2612.31482) |
 | 2026-12-18 | **Compression, Selection, and Gating: Towards Efficient Medical Image De-annotation**<br><sub>Tao Huang, Zhiwei Wang, Wentao Jiang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30647) · [PDF](https://arxiv.org/pdf/2612.30647) · [Code](https://github.com/MiliLab/CSG) |
+| 2026-12-18 | **A fast multicriteria model for 3D crack image generation**<br><sub>Martin Alexander Memmesheimer, Andrei Rotaru, Christian Jung et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31393) · [PDF](https://arxiv.org/pdf/2612.31393) |
 | 2026-12-18 | **Semantic Compass: Directional Self-Check Test-Time Scaling for Prompt-Faithful Image Generation**<br><sub>Yu Zhang, Jialei Zhou, Jiankai Zuo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30338) · [PDF](https://arxiv.org/pdf/2612.30338) |
 | 2026-12-18 | **Reveris: Adaptive Reference Conditioning for Few-Step Visual Effect Transfer**<br><sub>Jiayang Xu, Majun Zhang, Siyu Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.30295) · [PDF](https://arxiv.org/pdf/2612.30295) |
 | 2026-12-17 | **RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**<br><sub>Connor Dunlop, Pinar Yanardag</sub> | [arXiv](https://arxiv.org/abs/2612.29448) · [PDF](https://arxiv.org/pdf/2612.29448) |

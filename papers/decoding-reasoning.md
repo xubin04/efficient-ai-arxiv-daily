@@ -4,10 +4,21 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-271 papers · newest submission first
+282 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-21 | **SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization**<br><sub>Lubingzhi Guo, Zixuan Yi, Javier Sanz-Cruzado et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34791) · [PDF](https://arxiv.org/pdf/2612.34791) |
+| 2026-12-21 | **Exploiting Token-Expert Affinity for Efficient Distributed DLM-MoE Inference**<br><sub>Xinhao Sun, Maoliang Li, Huadong Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34507) · [PDF](https://arxiv.org/pdf/2612.34507) |
+| 2026-12-21 | **REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches**<br><sub>Qian Xu, Feng Zhang, Wenhao Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34146) · [PDF](https://arxiv.org/pdf/2612.34146) |
+| 2026-12-21 | **Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding**<br><sub>Zengzipeng Tang, Yuxuan Sun, Jialin Dong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34111) · [PDF](https://arxiv.org/pdf/2612.34111) |
+| 2026-12-21 | **Making Self-Drafting Fast on a Hybrid Model: A Study of Uno on Qwen3.8-27B**<br><sub>Li Wan, Wentao Lu, Jesse Clark</sub> | [arXiv](https://arxiv.org/abs/2612.33910) · [PDF](https://arxiv.org/pdf/2612.33910) · [Code](https://github.com/ai-celeris/vllm-uno) |
+| 2026-12-20 | **Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models**<br><sub>Runguo Li, Zixiang Ni</sub> | [arXiv](https://arxiv.org/abs/2612.33353) · [PDF](https://arxiv.org/pdf/2612.33353) |
+| 2026-12-20 | **Expanding Language Models: An Alternative Path for Test-Time Scaling**<br><sub>Siddhartha Datta, Ashton Anderson, Richard Zemel</sub> | [arXiv](https://arxiv.org/abs/2612.33003) · [PDF](https://arxiv.org/pdf/2612.33003) |
+| 2026-12-19 | **Routing the Speculation: Expert-Activation Footprint as a Missing Dimension in MoE Speculative Decoding**<br><sub>Farhoud Jafari Kaleibar, Amr M. Zaki, Honggeun Ji et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32635) · [PDF](https://arxiv.org/pdf/2612.32635) |
+| 2026-12-19 | **Loop.xpu: Efficient Looped Language Model Inference on Heterogeneous Mobile SoCs**<br><sub>Hailong Zou, Taohong Han, Maoliang Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32117) · [PDF](https://arxiv.org/pdf/2612.32117) |
+| 2026-12-19 | **MobiDraft-DiT: Speculative Decoding for Diffusion Transformers on Mobile SoCs**<br><sub>Tianen Song, Xiao Zhang, Yan Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32061) · [PDF](https://arxiv.org/pdf/2612.32061) |
+| 2026-12-19 | **ORAS: Opportunistic Runahead for Memory-Constrained Agent Serving**<br><sub>Eunyeong Cho, Jinha Chung, Jehyeon Bang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31797) · [PDF](https://arxiv.org/pdf/2612.31797) |
 | 2026-12-18 | **QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding**<br><sub>Zhi-Kai Chen, Mo-Han Ding, Wen-Hao Guo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31275) · [PDF](https://arxiv.org/pdf/2612.31275) · [Code](https://github.com/Czzzk/QuotaAccept) |
 | 2026-12-18 | **Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving**<br><sub>Jaeyeong Park, Changjo Lee, Myeonggyun Han</sub> | [arXiv](https://arxiv.org/abs/2612.31105) · [PDF](https://arxiv.org/pdf/2612.31105) |
 | 2026-12-18 | **Think Smarter, Focus Wisely: Adaptive Cognitive Allocation for LLM Reasoning**<br><sub>Haosheng Chen, Yun Hua, Xiangfeng Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.31065) · [PDF](https://arxiv.org/pdf/2612.31065) |
