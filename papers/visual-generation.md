@@ -4,10 +4,17 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-446 papers · newest submission first
+453 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-22 | **Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training**<br><sub>Andrea Miele, Riccardo Tripodi, Robin Faro et al.</sub> | [arXiv](https://arxiv.org/abs/2612.37545) · [PDF](https://arxiv.org/pdf/2612.37545) |
+| 2026-12-22 | **AvatarSR: One-Step DiT for Real-Time Real-World Video Super-Resolution of Audio-Driven Talking Heads**<br><sub>Lang Tian, Yingping Cui</sub> | [arXiv](https://arxiv.org/abs/2612.36901) · [PDF](https://arxiv.org/pdf/2612.36901) |
+| 2026-12-22 | **WhereMoves: Informative and Efficient Point Trajectory WAMs by Anticipating Where Motion Will Occur**<br><sub>Om Khangaonkar, Ahmadreza Moradipari, Kyungtae Han et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36837) · [PDF](https://arxiv.org/pdf/2612.36837) |
+| 2026-12-22 | **SOPD-UIR: Generative Unified Image Restoration via Sub-trajectory On-Policy Distillation**<br><sub>Qiaosi Yi, Zhengqiang Zhang, Shuaizheng Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36321) · [PDF](https://arxiv.org/pdf/2612.36321) · [Code](https://github.com/PolyU-VCLab/SOPD-UIR) |
+| 2026-12-21 | **PointEdit: Precise and Intuitive Image Editing with Sparse Control Points**<br><sub>Yuhan Wang, Zhiqin Chen, Zhen Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.35856) · [PDF](https://arxiv.org/pdf/2612.35856) |
+| 2026-12-21 | **TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models**<br><sub>Yufeng Yuan, Shuaiting Li, Jiahao Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.35525) · [PDF](https://arxiv.org/pdf/2612.35525) · [Code](https://github.com/FelixYuan-YF/TRACER) |
+| 2026-12-21 | **Analyzing and Stabilizing Classifier Score Distillation for Text-to-Image Synthesis**<br><sub>Liangyu Yuan, Dongyang Liu, Zheng Xiong</sub> | [arXiv](https://arxiv.org/abs/2612.35009) · [PDF](https://arxiv.org/pdf/2612.35009) · [Code](https://github.com/851695e35/ASCSD) |
 | 2026-12-21 | **Sparse Hotspot Readouts for Early Seed Triage in Text-to-Video Diffusion**<br><sub>Nannan Shi</sub> | [arXiv](https://arxiv.org/abs/2612.34419) · [PDF](https://arxiv.org/pdf/2612.34419) |
 | 2026-12-21 | **WorldState: Scalable Implicit Memory for Interactive Video World Models**<br><sub>Wenbo Nie, Xuanyang Zhang, Lehan He et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34122) · [PDF](https://arxiv.org/pdf/2612.34122) |
 | 2026-12-21 | **MultiLive: On-Policy Distillation of Video and Multi-View Priors for Multi-View Video Generation**<br><sub>Yifan Niu, Yang-Tian Sun, Haoran Feng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33958) · [PDF](https://arxiv.org/pdf/2612.33958) |

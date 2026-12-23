@@ -4,10 +4,20 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-493 papers · newest submission first
+503 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-22 | **AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference**<br><sub>Hung-Chun Lin, Ching-Lun Tai, Cheng-Yeh Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.37607) · [PDF](https://arxiv.org/pdf/2612.37607) · [Code](https://github.com/hungchun0201/attunekv-release) |
+| 2026-12-22 | **Sluice: Scheduling Host Memory for KV-Cache Reloads on Multi-GPU Nodes**<br><sub>Achref Rebai, Marco Canini</sub> | [arXiv](https://arxiv.org/abs/2612.36934) · [PDF](https://arxiv.org/pdf/2612.36934) |
+| 2026-12-22 | **VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality**<br><sub>Seungmin Baek, Hwayong Nam, Jumin Kim et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36913) · [PDF](https://arxiv.org/pdf/2612.36913) |
+| 2026-12-22 | **Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models**<br><sub>Junjie Gao, Zixuan Zhang, Zhonghua Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36341) · [PDF](https://arxiv.org/pdf/2612.36341) |
+| 2026-12-22 | **Agentic Optimization for Hardware-Aware Large Language Model Compression**<br><sub>Yingbing Huang, Tharun Adithya Srikrishnan, Steven K. Reinhardt et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36110) · [PDF](https://arxiv.org/pdf/2612.36110) |
+| 2026-12-22 | **DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone**<br><sub>Vaibhav Singh, Pierre-André Noël, Torsten Scholak et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36106) · [PDF](https://arxiv.org/pdf/2612.36106) |
+| 2026-12-21 | **Duet: Harmonizing Compute and Memory Demands for LLM Decoding**<br><sub>Cong Guo, Xuanzeng Song, Bowen Duan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.35933) · [PDF](https://arxiv.org/pdf/2612.35933) |
+| 2026-12-21 | **DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving**<br><sub>Chao Fei, Panos Kalnis</sub> | [arXiv](https://arxiv.org/abs/2612.35756) · [PDF](https://arxiv.org/pdf/2612.35756) |
+| 2026-12-21 | **Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU**<br><sub>Stef Cuyckens, Robin Geens, Chao Fang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34918) · [PDF](https://arxiv.org/pdf/2612.34918) |
+| 2026-12-21 | **Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs**<br><sub>Shuai Wang, Shitong Shao, Qi Xuan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34850) · [PDF](https://arxiv.org/pdf/2612.34850) |
 | 2026-12-21 | **ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back**<br><sub>Chanyoung Moon, Jinwoo Jeong, Jeongseob Ahn</sub> | [arXiv](https://arxiv.org/abs/2612.34404) · [PDF](https://arxiv.org/pdf/2612.34404) |
 | 2026-12-21 | **Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents**<br><sub>Zixuan Chen, Haiping Wang, Yuxin Qi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34363) · [PDF](https://arxiv.org/pdf/2612.34363) |
 | 2026-12-21 | **REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches**<br><sub>Qian Xu, Feng Zhang, Wenhao Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34146) · [PDF](https://arxiv.org/pdf/2612.34146) |

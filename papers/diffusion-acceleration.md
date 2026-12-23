@@ -4,10 +4,15 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=diffusion-acceleration)
 
-231 papers · newest submission first
+236 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-22 | **Accelerating R3GANs**<br><sub>Mohamed Elashmouney, Maurizio Filippone</sub> | [arXiv](https://arxiv.org/abs/2612.36603) · [PDF](https://arxiv.org/pdf/2612.36603) |
+| 2026-12-22 | **Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models**<br><sub>Junjie Gao, Zixuan Zhang, Zhonghua Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36341) · [PDF](https://arxiv.org/pdf/2612.36341) |
+| 2026-12-22 | **DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone**<br><sub>Vaibhav Singh, Pierre-André Noël, Torsten Scholak et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36106) · [PDF](https://arxiv.org/pdf/2612.36106) |
+| 2026-12-22 | **CausalCache: Aligning Computation with Action in Diffusion Policies**<br><sub>Qiang Zhou, Han-Yi Lin, Jianing Deng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36088) · [PDF](https://arxiv.org/pdf/2612.36088) · [Code](https://github.com/qzhou711/CausalCache) |
+| 2026-12-21 | **MemoryRoPE: Camera-Ray Rotary Position Embedding with Memory for View-Consistent Video Generation**<br><sub>Yangyang Xu, Chendong Xiang, Xi Ye et al.</sub> | [arXiv](https://arxiv.org/abs/2612.35659) · [PDF](https://arxiv.org/pdf/2612.35659) |
 | 2026-12-21 | **HoltSeer: Exponential Smoothing for Robust Cache-then-Forecast in Highly Accelerated Diffusion Sampling**<br><sub>Bukun Huang, Benlei Cui, Zhizeng Ye et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34558) · [PDF](https://arxiv.org/pdf/2612.34558) · [Code](https://github.com/Alibaba-VELLDEPTH/HoltSeer) |
 | 2026-12-21 | **REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches**<br><sub>Qian Xu, Feng Zhang, Wenhao Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34146) · [PDF](https://arxiv.org/pdf/2612.34146) |
 | 2026-12-21 | **Spiking Integrated Diffusion Distillation with Memory Consolidation Enhancement**<br><sub>Linghao Feng, Yinqian Sun, Qian Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33929) · [PDF](https://arxiv.org/pdf/2612.33929) · [Code](https://github.com/Caelum2000/sdifftill) |

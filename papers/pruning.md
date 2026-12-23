@@ -4,10 +4,15 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-428 papers · newest submission first
+433 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-22 | **Measuring and Improving Sparse Autoencoder Monosemanticity**<br><sub>Yunhang Yao, Shijie Ren, Haoyang Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36745) · [PDF](https://arxiv.org/pdf/2612.36745) |
+| 2026-12-22 | **OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning**<br><sub>Naiming Liu, Zhiheng Wu, Weixiang Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36580) · [PDF](https://arxiv.org/pdf/2612.36580) |
+| 2026-12-22 | **Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting**<br><sub>Donghwan Kim, Taewook Kang, Hyeonbeom Choi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36153) · [PDF](https://arxiv.org/pdf/2612.36153) |
+| 2026-12-21 | **Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU**<br><sub>Stef Cuyckens, Robin Geens, Chao Fang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34918) · [PDF](https://arxiv.org/pdf/2612.34918) |
+| 2026-12-21 | **Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs**<br><sub>Shuai Wang, Shitong Shao, Qi Xuan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34850) · [PDF](https://arxiv.org/pdf/2612.34850) |
 | 2026-12-21 | **The Relevance Trap: Self-Confirmation Drives Hallucination in Visual Token Pruning**<br><sub>Chaehee Song, Seokil Ham, Wonjun Lee et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34553) · [PDF](https://arxiv.org/pdf/2612.34553) · [Code](https://github.com/chssong/relevance-trap) |
 | 2026-12-21 | **CoSAE: Teaching Sparse Autoencoders a Trick for Semantic Consistency**<br><sub>Eyad Alshami, Ada Görgün, Robin Hesse et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34516) · [PDF](https://arxiv.org/pdf/2612.34516) |
 | 2026-12-21 | **LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference**<br><sub>Elisabeth Fink</sub> | [arXiv](https://arxiv.org/abs/2612.34279) · [PDF](https://arxiv.org/pdf/2612.34279) · [Code](https://huggingface.co/spaces/emfink/LinTreeGemma1B) |

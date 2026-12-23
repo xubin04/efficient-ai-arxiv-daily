@@ -4,10 +4,19 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-282 papers · newest submission first
+291 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-22 | **RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech**<br><sub>Seungbeom Kim, Junwon Moon, Hoseong Ahn et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36890) · [PDF](https://arxiv.org/pdf/2612.36890) · [Code](https://github.com/slpr-lab/RAPID) |
+| 2026-12-22 | **FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning**<br><sub>Xiyuan Yang, Lingjie Chen, Pinxin Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36461) · [PDF](https://arxiv.org/pdf/2612.36461) · [Code](https://github.com/xiyuanyang45/FlashRobo) |
+| 2026-12-22 | **Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting**<br><sub>Donghwan Kim, Taewook Kang, Hyeonbeom Choi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36153) · [PDF](https://arxiv.org/pdf/2612.36153) |
+| 2026-12-22 | **DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone**<br><sub>Vaibhav Singh, Pierre-André Noël, Torsten Scholak et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36106) · [PDF](https://arxiv.org/pdf/2612.36106) |
+| 2026-12-21 | **Just-in-Time Speculative Decoding**<br><sub>Ayoub Hammal, Pierre Zweigenbaum, Caio Corro</sub> | [arXiv](https://arxiv.org/abs/2612.35758) · [PDF](https://arxiv.org/pdf/2612.35758) |
+| 2026-12-21 | **OmegaLoop: Towards Scalable Deep Looping in Language Models**<br><sub>Jingbo Zhou, Huan Ma, Xinjiang Lu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.35519) · [PDF](https://arxiv.org/pdf/2612.35519) |
+| 2026-12-21 | **Speculative Decoding Already Knows Where Your Model Is Unsure**<br><sub>Sri Surya Sameer Vaddhiparthy, Harshitha Chollangi, SVSLN Surya Suhas Vaddhiparthy</sub> | [arXiv](https://arxiv.org/abs/2612.35041) · [PDF](https://arxiv.org/pdf/2612.35041) |
+| 2026-12-21 | **Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU**<br><sub>Stef Cuyckens, Robin Geens, Chao Fang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34918) · [PDF](https://arxiv.org/pdf/2612.34918) |
+| 2026-12-21 | **Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs**<br><sub>Shuai Wang, Shitong Shao, Qi Xuan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34850) · [PDF](https://arxiv.org/pdf/2612.34850) |
 | 2026-12-21 | **SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization**<br><sub>Lubingzhi Guo, Zixuan Yi, Javier Sanz-Cruzado et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34791) · [PDF](https://arxiv.org/pdf/2612.34791) |
 | 2026-12-21 | **Exploiting Token-Expert Affinity for Efficient Distributed DLM-MoE Inference**<br><sub>Xinhao Sun, Maoliang Li, Huadong Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34507) · [PDF](https://arxiv.org/pdf/2612.34507) |
 | 2026-12-21 | **REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches**<br><sub>Qian Xu, Feng Zhang, Wenhao Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34146) · [PDF](https://arxiv.org/pdf/2612.34146) |

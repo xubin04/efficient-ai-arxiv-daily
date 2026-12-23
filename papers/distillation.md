@@ -4,10 +4,27 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-849 papers · newest submission first
+866 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-22 | **Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents**<br><sub>Heng You, Jinyi Liu, Haoran Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.37536) · [PDF](https://arxiv.org/pdf/2612.37536) |
+| 2026-12-22 | **HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent**<br><sub>Yufei Chen, Yukun Zhao, Lingyong Yan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.37194) · [PDF](https://arxiv.org/pdf/2612.37194) |
+| 2026-12-22 | **AvatarSR: One-Step DiT for Real-Time Real-World Video Super-Resolution of Audio-Driven Talking Heads**<br><sub>Lang Tian, Yingping Cui</sub> | [arXiv](https://arxiv.org/abs/2612.36901) · [PDF](https://arxiv.org/pdf/2612.36901) |
+| 2026-12-22 | **RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech**<br><sub>Seungbeom Kim, Junwon Moon, Hoseong Ahn et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36890) · [PDF](https://arxiv.org/pdf/2612.36890) · [Code](https://github.com/slpr-lab/RAPID) |
+| 2026-12-22 | **Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning**<br><sub>Augusto B. Corrêa, Luckeciano C. Melo, André G. Pereira et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36734) · [PDF](https://arxiv.org/pdf/2612.36734) |
+| 2026-12-22 | **OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning**<br><sub>Naiming Liu, Zhiheng Wu, Weixiang Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36580) · [PDF](https://arxiv.org/pdf/2612.36580) |
+| 2026-12-22 | **CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue**<br><sub>Yun Hong, Yan Zhou, Yang Feng</sub> | [arXiv](https://arxiv.org/abs/2612.36528) · [PDF](https://arxiv.org/pdf/2612.36528) |
+| 2026-12-22 | **Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation**<br><sub>Linhao Zhong, Huanyi Zheng, Liyang Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36522) · [PDF](https://arxiv.org/pdf/2612.36522) |
+| 2026-12-22 | **VoxelMem: video generation with 4D voxel control and memory**<br><sub>Zhiyuan Zhang, Jingbo Zhang, Zhitong Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36479) · [PDF](https://arxiv.org/pdf/2612.36479) |
+| 2026-12-22 | **Elastic Rank Allocation for Fine-Grained Quality-Latency Control in Diffusion Transformers**<br><sub>Sihyeon Ha, Yo-Seb Jeon</sub> | [arXiv](https://arxiv.org/abs/2612.36351) · [PDF](https://arxiv.org/pdf/2612.36351) |
+| 2026-12-22 | **SOPD-UIR: Generative Unified Image Restoration via Sub-trajectory On-Policy Distillation**<br><sub>Qiaosi Yi, Zhengqiang Zhang, Shuaizheng Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36321) · [PDF](https://arxiv.org/pdf/2612.36321) · [Code](https://github.com/PolyU-VCLab/SOPD-UIR) |
+| 2026-12-22 | **STA: Stage-Turn-Anchor Scheduling for Knowledge Distillation in Multi-Turn Domain-Specific Dialogue**<br><sub>Yanjiang Chen, Peihe Zhang, Jian Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36228) · [PDF](https://arxiv.org/pdf/2612.36228) |
+| 2026-12-21 | **Contrastive Self-Distillation from User Feedback**<br><sub>Changyue Wang, Qingyao Ai, Mo Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.35151) · [PDF](https://arxiv.org/pdf/2612.35151) |
+| 2026-12-21 | **Analyzing and Stabilizing Classifier Score Distillation for Text-to-Image Synthesis**<br><sub>Liangyu Yuan, Dongyang Liu, Zheng Xiong</sub> | [arXiv](https://arxiv.org/abs/2612.35009) · [PDF](https://arxiv.org/pdf/2612.35009) · [Code](https://github.com/851695e35/ASCSD) |
+| 2026-12-21 | **Imprint Learning for Few-Step Generative Modeling**<br><sub>Ray Zhang, Weirui Ye</sub> | [arXiv](https://arxiv.org/abs/2612.35006) · [PDF](https://arxiv.org/pdf/2612.35006) |
+| 2026-12-21 | **DTD-Amodal: Structure-and-Detail Dual-Teacher Distillation for Fast and High-Quality Amodal Completion**<br><sub>Chengjie Yi, Xinyang Li, Zhangyu Lai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34863) · [PDF](https://arxiv.org/pdf/2612.34863) |
+| 2026-12-21 | **Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs**<br><sub>Shuai Wang, Shitong Shao, Qi Xuan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34850) · [PDF](https://arxiv.org/pdf/2612.34850) |
 | 2026-12-21 | **Latent Bridge Trajectory Distillation for 3D Super-Resolution**<br><sub>Zhe Xiao, Jun Xiao, Jiarong Lian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34705) · [PDF](https://arxiv.org/pdf/2612.34705) |
 | 2026-12-21 | **ImmuneCoT: Learning Reasoning Immunity via Privileged On-Policy Self-Distillation**<br><sub>Ziyan Zhang, Fengnian Yu, Jinxv Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34353) · [PDF](https://arxiv.org/pdf/2612.34353) |
 | 2026-12-21 | **LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference**<br><sub>Elisabeth Fink</sub> | [arXiv](https://arxiv.org/abs/2612.34279) · [PDF](https://arxiv.org/pdf/2612.34279) · [Code](https://huggingface.co/spaces/emfink/LinTreeGemma1B) |

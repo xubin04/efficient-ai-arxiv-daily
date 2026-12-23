@@ -4,10 +4,21 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-547 papers · newest submission first
+558 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-22 | **Sluice: Scheduling Host Memory for KV-Cache Reloads on Multi-GPU Nodes**<br><sub>Achref Rebai, Marco Canini</sub> | [arXiv](https://arxiv.org/abs/2612.36934) · [PDF](https://arxiv.org/pdf/2612.36934) |
+| 2026-12-22 | **When Does Waiting Save Energy in Interactive LLM Serving?**<br><sub>Hanbo Ma, Zhongguo Li, Zezhi Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36686) · [PDF](https://arxiv.org/pdf/2612.36686) |
+| 2026-12-22 | **SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving**<br><sub>Hyejung Hwang, Jaeyoung Sim, Yuhsing Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36498) · [PDF](https://arxiv.org/pdf/2612.36498) |
+| 2026-12-22 | **FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning**<br><sub>Xiyuan Yang, Lingjie Chen, Pinxin Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36461) · [PDF](https://arxiv.org/pdf/2612.36461) · [Code](https://github.com/xiyuanyang45/FlashRobo) |
+| 2026-12-22 | **BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory**<br><sub>Jianhong Xin, Jake Schulte, Vinod Durairaj et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36217) · [PDF](https://arxiv.org/pdf/2612.36217) |
+| 2026-12-22 | **Agentic Optimization for Hardware-Aware Large Language Model Compression**<br><sub>Yingbing Huang, Tharun Adithya Srikrishnan, Steven K. Reinhardt et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36110) · [PDF](https://arxiv.org/pdf/2612.36110) |
+| 2026-12-21 | **When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs**<br><sub>Anshu Raina, Rajesh Poornachandran, Yanyuan Qin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.35957) · [PDF](https://arxiv.org/pdf/2612.35957) |
+| 2026-12-21 | **Duet: Harmonizing Compute and Memory Demands for LLM Decoding**<br><sub>Cong Guo, Xuanzeng Song, Bowen Duan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.35933) · [PDF](https://arxiv.org/pdf/2612.35933) |
+| 2026-12-21 | **DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving**<br><sub>Chao Fei, Panos Kalnis</sub> | [arXiv](https://arxiv.org/abs/2612.35756) · [PDF](https://arxiv.org/pdf/2612.35756) |
+| 2026-12-21 | **CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents**<br><sub>Avinash Patnala, Sai Srinivas Somarouthu, Reetu Singh</sub> | [arXiv](https://arxiv.org/abs/2612.35695) · [PDF](https://arxiv.org/pdf/2612.35695) |
+| 2026-12-21 | **BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases**<br><sub>Arsalan Khan, Hamid Alian, Denghong Liao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.35121) · [PDF](https://arxiv.org/pdf/2612.35121) |
 | 2026-12-21 | **ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back**<br><sub>Chanyoung Moon, Jinwoo Jeong, Jeongseob Ahn</sub> | [arXiv](https://arxiv.org/abs/2612.34404) · [PDF](https://arxiv.org/pdf/2612.34404) |
 | 2026-12-21 | **Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents**<br><sub>Zixuan Chen, Haiping Wang, Yuxin Qi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34363) · [PDF](https://arxiv.org/pdf/2612.34363) |
 | 2026-12-21 | **Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding**<br><sub>Zengzipeng Tang, Yuxuan Sun, Jialin Dong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34111) · [PDF](https://arxiv.org/pdf/2612.34111) |
@@ -46,7 +57,7 @@ LLM 推理服务、调度、卸载与分布式系统
 | 2026-12-16 | **Model Compression and Inference Acceleration for Large Language Models: A Survey**<br><sub>Weizhong Huang, Yuexiao Ma, Xiawu Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27335) · [PDF](https://arxiv.org/pdf/2612.27335) · [Code](https://github.com/MAC-AutoML/Awesome-LLM-Compression-and-Acceleration) |
 | 2026-12-16 | **EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement**<br><sub>Daili Hua, Guoqing Jiang, Liwei Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27311) · [PDF](https://arxiv.org/pdf/2612.27311) |
 | 2026-12-16 | **Filtered Gumbel Sampling: Accelerating Reproducible Token Selection in Large Language Models**<br><sub>Pengwei Xing</sub> | [arXiv](https://arxiv.org/abs/2612.26706) · [PDF](https://arxiv.org/pdf/2612.26706) |
-| 2026-12-16 | **CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving**<br><sub>Hao Yin, Yichen Wang, Fangyong Jin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26616) · [PDF](https://arxiv.org/pdf/2612.26616) |
+| 2026-12-16 | **TriShard: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving**<br><sub>Hao Yin, Yichen Wang, Fangyong Jin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26616) · [PDF](https://arxiv.org/pdf/2612.26616) |
 | 2026-12-16 | **Hybrid Inference: Serving LLMs on Local GPUs with SLO-Aware Remote Offloading**<br><sub>Glen Liu, Muxin Tian, Yiyu Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26123) · [PDF](https://arxiv.org/pdf/2612.26123) |
 | 2026-12-16 | **EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving**<br><sub>Zuxi Chen, Yuhuan Zhao, Mo Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.26085) · [PDF](https://arxiv.org/pdf/2612.26085) |
 | 2026-12-15 | **SafeServe: Securing LLM Agents via Introspective Serving**<br><sub>Yibo Zhao, Yunze Zhao, Nengneng Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.25579) · [PDF](https://arxiv.org/pdf/2612.25579) · [Code](https://github.com/ProjectDMX/SafeServe) |

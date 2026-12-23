@@ -4,10 +4,19 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-437 papers · newest submission first
+446 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-22 | **Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training**<br><sub>Andrea Miele, Riccardo Tripodi, Robin Faro et al.</sub> | [arXiv](https://arxiv.org/abs/2612.37545) · [PDF](https://arxiv.org/pdf/2612.37545) |
+| 2026-12-22 | **Two-pass Trajectory Calibration for Post-training Quantization**<br><sub>Josep Peiró Ramos, Ola Karlstad, Adrian Duric et al.</sub> | [arXiv](https://arxiv.org/abs/2612.37417) · [PDF](https://arxiv.org/pdf/2612.37417) · [Code](https://github.com/JosepPeiro/2PTC) |
+| 2026-12-22 | **DepthQuant: Depth Error Propagation for Mixed-Precision Bit Allocation**<br><sub>Zikang Zhu, Weikang Meng, Zheng Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.36908) · [PDF](https://arxiv.org/pdf/2612.36908) · [Code](https://github.com/ZikangZhu-02/DepthQuant) |
+| 2026-12-22 | **AquaPIC: Boosting On-device LLM Quantization via Prefetching Input-wise Compensation**<br><sub>Sangwoo Kwon, Seojune Lee, Juyoung Kim et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36316) · [PDF](https://arxiv.org/pdf/2612.36316) |
+| 2026-12-22 | **G-ECVQ: Generative Entropy-Constrained Vector Quantization for Ultra-Low-Rate Image Compression**<br><sub>Sanxin Jiang, Jiro Katto, Heming Sun</sub> | [arXiv](https://arxiv.org/abs/2612.36247) · [PDF](https://arxiv.org/pdf/2612.36247) |
+| 2026-12-22 | **Agentic Optimization for Hardware-Aware Large Language Model Compression**<br><sub>Yingbing Huang, Tharun Adithya Srikrishnan, Steven K. Reinhardt et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36110) · [PDF](https://arxiv.org/pdf/2612.36110) |
+| 2026-12-21 | **CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents**<br><sub>Avinash Patnala, Sai Srinivas Somarouthu, Reetu Singh</sub> | [arXiv](https://arxiv.org/abs/2612.35695) · [PDF](https://arxiv.org/pdf/2612.35695) |
+| 2026-12-21 | **TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models**<br><sub>Yufeng Yuan, Shuaiting Li, Jiahao Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.35525) · [PDF](https://arxiv.org/pdf/2612.35525) · [Code](https://github.com/FelixYuan-YF/TRACER) |
+| 2026-12-21 | **Statistical and numerical precision for scaling classical IQP training on GPUs**<br><sub>Oriol Balló-Gimbernat, Marcelo Sánchez, Fernando Vilariño</sub> | [arXiv](https://arxiv.org/abs/2612.35464) · [PDF](https://arxiv.org/pdf/2612.35464) |
 | 2026-12-21 | **SOLM: Self-Organizing Lattice Memory for LLM Agents**<br><sub>Asrith Dasari</sub> | [arXiv](https://arxiv.org/abs/2612.34169) · [PDF](https://arxiv.org/pdf/2612.34169) |
 | 2026-12-21 | **INT4 Is All You Need: A Unified Theory of Computing**<br><sub>Keyao Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.34098) · [PDF](https://arxiv.org/pdf/2612.34098) · [Code](https://github.com/z2512690268/allint4_kit) |
 | 2026-12-21 | **Making Self-Drafting Fast on a Hybrid Model: A Study of Uno on Qwen3.8-27B**<br><sub>Li Wan, Wentao Lu, Jesse Clark</sub> | [arXiv](https://arxiv.org/abs/2612.33910) · [PDF](https://arxiv.org/pdf/2612.33910) · [Code](https://github.com/ai-celeris/vllm-uno) |
