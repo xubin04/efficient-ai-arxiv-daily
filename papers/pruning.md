@@ -4,10 +4,14 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-433 papers · newest submission first
+437 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-23 | **Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models**<br><sub>Ziyad Fahoum, Ameen Ali, Lior Wolf et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38785) · [PDF](https://arxiv.org/pdf/2612.38785) |
+| 2026-12-23 | **TRPQuant: Token Rearrangement and Channel Pruning for Quantizing Large Vision-Language Models**<br><sub>Yi Zhong, Haotong Qin, Xindong Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38659) · [PDF](https://arxiv.org/pdf/2612.38659) |
+| 2026-12-23 | **Reading More from the Kept Tokens: Receiver-Side Adaptation for Visual Token Compression**<br><sub>Nihao Niu, Muyun Wu, Jingyuan Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38367) · [PDF](https://arxiv.org/pdf/2612.38367) |
+| 2026-12-23 | **Pruning Control for AI Swarms**<br><sub>Bogdan I. Gavrea, Spring Berman, Joel Nishimura</sub> | [arXiv](https://arxiv.org/abs/2612.38314) · [PDF](https://arxiv.org/pdf/2612.38314) |
 | 2026-12-22 | **Measuring and Improving Sparse Autoencoder Monosemanticity**<br><sub>Yunhang Yao, Shijie Ren, Haoyang Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36745) · [PDF](https://arxiv.org/pdf/2612.36745) |
 | 2026-12-22 | **OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning**<br><sub>Naiming Liu, Zhiheng Wu, Weixiang Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36580) · [PDF](https://arxiv.org/pdf/2612.36580) |
 | 2026-12-22 | **Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting**<br><sub>Donghwan Kim, Taewook Kang, Hyeonbeom Choi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36153) · [PDF](https://arxiv.org/pdf/2612.36153) |

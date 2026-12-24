@@ -4,10 +4,13 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=diffusion-acceleration)
 
-236 papers · newest submission first
+239 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-23 | **StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render**<br><sub>Yanzuo Lu, Tian Ye, Yitong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39090) · [PDF](https://arxiv.org/pdf/2612.39090) |
+| 2026-12-23 | **TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching**<br><sub>Hanxiao Sun, Mingxin Yang, Zebin He et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39026) · [PDF](https://arxiv.org/pdf/2612.39026) |
+| 2026-12-23 | **CacheFlow: Unifying Step Distillation and Feature Caching for Few-Step Generation**<br><sub>Jinshan Liu, Zhuofan Xia, Chang Zou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38695) · [PDF](https://arxiv.org/pdf/2612.38695) |
 | 2026-12-22 | **Accelerating R3GANs**<br><sub>Mohamed Elashmouney, Maurizio Filippone</sub> | [arXiv](https://arxiv.org/abs/2612.36603) · [PDF](https://arxiv.org/pdf/2612.36603) |
 | 2026-12-22 | **Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models**<br><sub>Junjie Gao, Zixuan Zhang, Zhonghua Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36341) · [PDF](https://arxiv.org/pdf/2612.36341) |
 | 2026-12-22 | **DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone**<br><sub>Vaibhav Singh, Pierre-André Noël, Torsten Scholak et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36106) · [PDF](https://arxiv.org/pdf/2612.36106) |

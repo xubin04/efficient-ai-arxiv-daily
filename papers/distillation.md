@@ -4,10 +4,21 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-866 papers · newest submission first
+877 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-23 | **StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render**<br><sub>Yanzuo Lu, Tian Ye, Yitong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39090) · [PDF](https://arxiv.org/pdf/2612.39090) |
+| 2026-12-23 | **Select Before You Act: Pre-Commitment Guidance for Agentic On-Policy Distillation**<br><sub>Yilian Liu, Jiaxi Li, Sicong Leng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38783) · [PDF](https://arxiv.org/pdf/2612.38783) · [Code](https://github.com/Winnie-Lian/PREACT) |
+| 2026-12-23 | **CacheFlow: Unifying Step Distillation and Feature Caching for Few-Step Generation**<br><sub>Jinshan Liu, Zhuofan Xia, Chang Zou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38695) · [PDF](https://arxiv.org/pdf/2612.38695) |
+| 2026-12-23 | **Multilingual Financial Embeddings via Multi-Stage Ensemble Distillation: A Controlled Study**<br><sub>Farizeh Aldabbas, Tobias Deußer, Hossam Elsafty et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38621) · [PDF](https://arxiv.org/pdf/2612.38621) |
+| 2026-12-23 | **KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration**<br><sub>Zixing Wang, Zhuo Chen, Di Chai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38596) · [PDF](https://arxiv.org/pdf/2612.38596) · [Code](https://github.com/kvmem/kvqsa) |
+| 2026-12-23 | **Bottleneck Certificates: Counterfactual Distillation for Readiness-Aware Long-Horizon LLM Agents**<br><sub>Yiyang Zhao, Qingxuan Le, mingxi Zou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38589) · [PDF](https://arxiv.org/pdf/2612.38589) |
+| 2026-12-23 | **CONTRA-KD: Continuous Trajectory Alignment for Knowledge Distillation**<br><sub>Dat Dao, Bach Phan, Linh Ngo Van et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38488) · [PDF](https://arxiv.org/pdf/2612.38488) |
+| 2026-12-23 | **Lensless Live: Real-Time Imaging with an Off-the-Shelf Camera**<br><sub>Hodaka Kawachi, Jose Reinaldo Cunha Santos A. V. Silva Neto, Tomoya Nakamura</sub> | [arXiv](https://arxiv.org/abs/2612.38406) · [PDF](https://arxiv.org/pdf/2612.38406) |
+| 2026-12-23 | **S3D-CLIP: Syntactically-Steered Subspace Distillation for Compositional Vision-Language Models**<br><sub>Siqi Luo, Yuanjun Zhou, Zhenglin Yan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38390) · [PDF](https://arxiv.org/pdf/2612.38390) |
+| 2026-12-23 | **Learning Paired Image-Text Modes for Multimodal Dataset Distillation**<br><sub>Sahar Rahimi Malakshan, Mohammad Saeed Ebrahimi Saadabadi, Ali Dabouei et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38161) · [PDF](https://arxiv.org/pdf/2612.38161) · [Code](https://github.com/SaharR1372/CM2) |
+| 2026-12-22 | **The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs**<br><sub>Kemal Akman, Vanessa Schwarz</sub> | [arXiv](https://arxiv.org/abs/2612.37840) · [PDF](https://arxiv.org/pdf/2612.37840) |
 | 2026-12-22 | **Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents**<br><sub>Heng You, Jinyi Liu, Haoran Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.37536) · [PDF](https://arxiv.org/pdf/2612.37536) |
 | 2026-12-22 | **HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent**<br><sub>Yufei Chen, Yukun Zhao, Lingyong Yan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.37194) · [PDF](https://arxiv.org/pdf/2612.37194) |
 | 2026-12-22 | **AvatarSR: One-Step DiT for Real-Time Real-World Video Super-Resolution of Audio-Driven Talking Heads**<br><sub>Lang Tian, Yingping Cui</sub> | [arXiv](https://arxiv.org/abs/2612.36901) · [PDF](https://arxiv.org/pdf/2612.36901) |

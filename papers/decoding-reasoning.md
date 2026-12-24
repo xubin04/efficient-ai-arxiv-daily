@@ -4,10 +4,14 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-291 papers · newest submission first
+295 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-23 | **Learning Efficient Linguistic Protocols for Agent Communication**<br><sub>Zheng Wei Lim, Ivan Titov</sub> | [arXiv](https://arxiv.org/abs/2612.39676) · [PDF](https://arxiv.org/pdf/2612.39676) |
+| 2026-12-23 | **MARPLE: Large Language Models Are Scalable Robot Policy Learners**<br><sub>Shijie Lian, Dongnan Gui, Bin Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39169) · [PDF](https://arxiv.org/pdf/2612.39169) |
+| 2026-12-23 | **Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding**<br><sub>Kai Syun Hou, James Kwok</sub> | [arXiv](https://arxiv.org/abs/2612.39087) · [PDF](https://arxiv.org/pdf/2612.39087) |
+| 2026-12-23 | **PASTree: Pairwise-Scored Tree-Based Speculative Decoding for Block-Parallel Drafters**<br><sub>Soohyun Cha, Joonseok Oh, Jungwon Lee et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38485) · [PDF](https://arxiv.org/pdf/2612.38485) |
 | 2026-12-22 | **RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech**<br><sub>Seungbeom Kim, Junwon Moon, Hoseong Ahn et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36890) · [PDF](https://arxiv.org/pdf/2612.36890) · [Code](https://github.com/slpr-lab/RAPID) |
 | 2026-12-22 | **FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning**<br><sub>Xiyuan Yang, Lingjie Chen, Pinxin Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36461) · [PDF](https://arxiv.org/pdf/2612.36461) · [Code](https://github.com/xiyuanyang45/FlashRobo) |
 | 2026-12-22 | **Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting**<br><sub>Donghwan Kim, Taewook Kang, Hyeonbeom Choi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36153) · [PDF](https://arxiv.org/pdf/2612.36153) |

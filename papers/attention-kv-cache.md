@@ -4,10 +4,21 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-503 papers · newest submission first
+514 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-23 | **SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving**<br><sub>Zhuofan Zhao, Yang Xu, Hongli Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39579) · [PDF](https://arxiv.org/pdf/2612.39579) |
+| 2026-12-23 | **ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning**<br><sub>Harish Santhanalakshmi Ganesan</sub> | [arXiv](https://arxiv.org/abs/2612.39531) · [PDF](https://arxiv.org/pdf/2612.39531) |
+| 2026-12-23 | **StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render**<br><sub>Yanzuo Lu, Tian Ye, Yitong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39090) · [PDF](https://arxiv.org/pdf/2612.39090) |
+| 2026-12-23 | **TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching**<br><sub>Hanxiao Sun, Mingxin Yang, Zebin He et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39026) · [PDF](https://arxiv.org/pdf/2612.39026) |
+| 2026-12-23 | **Beyond Fixed Budgets: Efficient KV Cache Eviction via Adaptive Top-p (ATP)**<br><sub>Yael Baron, Eran Shachar, Shai Rozenberg et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38937) · [PDF](https://arxiv.org/pdf/2612.38937) |
+| 2026-12-23 | **Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving**<br><sub>Euijun Chung, Jae Hyung Ju, Junhyeok Park et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38927) · [PDF](https://arxiv.org/pdf/2612.38927) |
+| 2026-12-23 | **Event-ReHead: Event-Aware Head Retrieval and Memory-Augmented Streaming Video Understanding**<br><sub>Jinhu Fu, Jiachen Lei, Yan Bai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38729) · [PDF](https://arxiv.org/pdf/2612.38729) |
+| 2026-12-23 | **Pushing the Capacity-Throughput Frontier of High-bandwidth Flash via Sparse Attention in LLM**<br><sub>Yongjoo Jang, Duhyeon Kim, Jaeha Kung</sub> | [arXiv](https://arxiv.org/abs/2612.38637) · [PDF](https://arxiv.org/pdf/2612.38637) |
+| 2026-12-23 | **KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration**<br><sub>Zixing Wang, Zhuo Chen, Di Chai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38596) · [PDF](https://arxiv.org/pdf/2612.38596) · [Code](https://github.com/kvmem/kvqsa) |
+| 2026-12-23 | **Atrium: Toward Oracle-Level KV Cache Management**<br><sub>Yangmin Li, Mingyuan Ma, Zheyu Fu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38356) · [PDF](https://arxiv.org/pdf/2612.38356) |
+| 2026-12-23 | **Self-Sampling Guess-Verify-Refine: Fast and Exact Top-K Selection for Long-Context Sparse Attention across GPU Generations**<br><sub>Long Cheng, Ritchie Zhao, Yue Weng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38217) · [PDF](https://arxiv.org/pdf/2612.38217) |
 | 2026-12-22 | **AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference**<br><sub>Hung-Chun Lin, Ching-Lun Tai, Cheng-Yeh Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.37607) · [PDF](https://arxiv.org/pdf/2612.37607) · [Code](https://github.com/hungchun0201/attunekv-release) |
 | 2026-12-22 | **Sluice: Scheduling Host Memory for KV-Cache Reloads on Multi-GPU Nodes**<br><sub>Achref Rebai, Marco Canini</sub> | [arXiv](https://arxiv.org/abs/2612.36934) · [PDF](https://arxiv.org/pdf/2612.36934) |
 | 2026-12-22 | **VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality**<br><sub>Seungmin Baek, Hwayong Nam, Jumin Kim et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36913) · [PDF](https://arxiv.org/pdf/2612.36913) |

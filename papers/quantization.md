@@ -4,10 +4,13 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-446 papers · newest submission first
+449 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-23 | **TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving**<br><sub>Jiaxiang Zou, Yonghao Chen, Rui Meng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39491) · [PDF](https://arxiv.org/pdf/2612.39491) · [Code](https://github.com/CLab-HKUST-GZ/atc26-tensorbridge) |
+| 2026-12-23 | **LoopSlice-CIM: Cross-Loop Incremental Compute-in-Memory for Looped LLMs**<br><sub>Junyi Chen</sub> | [arXiv](https://arxiv.org/abs/2612.38614) · [PDF](https://arxiv.org/pdf/2612.38614) |
+| 2026-12-23 | **KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration**<br><sub>Zixing Wang, Zhuo Chen, Di Chai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38596) · [PDF](https://arxiv.org/pdf/2612.38596) · [Code](https://github.com/kvmem/kvqsa) |
 | 2026-12-22 | **Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training**<br><sub>Andrea Miele, Riccardo Tripodi, Robin Faro et al.</sub> | [arXiv](https://arxiv.org/abs/2612.37545) · [PDF](https://arxiv.org/pdf/2612.37545) |
 | 2026-12-22 | **Two-pass Trajectory Calibration for Post-training Quantization**<br><sub>Josep Peiró Ramos, Ola Karlstad, Adrian Duric et al.</sub> | [arXiv](https://arxiv.org/abs/2612.37417) · [PDF](https://arxiv.org/pdf/2612.37417) · [Code](https://github.com/JosepPeiro/2PTC) |
 | 2026-12-22 | **DepthQuant: Depth Error Propagation for Mixed-Precision Bit Allocation**<br><sub>Zikang Zhu, Weikang Meng, Zheng Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.36908) · [PDF](https://arxiv.org/pdf/2612.36908) · [Code](https://github.com/ZikangZhu-02/DepthQuant) |

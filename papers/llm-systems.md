@@ -4,10 +4,21 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-558 papers · newest submission first
+569 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-23 | **Characterizing and Optimizing LLM Serving on Chiplet GPUs**<br><sub>Chihan Cui, Yang Zhou, Ming Liu</sub> | [arXiv](https://arxiv.org/abs/2612.39729) · [PDF](https://arxiv.org/pdf/2612.39729) |
+| 2026-12-23 | **SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving**<br><sub>Zhuofan Zhao, Yang Xu, Hongli Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39579) · [PDF](https://arxiv.org/pdf/2612.39579) |
+| 2026-12-23 | **TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving**<br><sub>Jiaxiang Zou, Yonghao Chen, Rui Meng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39491) · [PDF](https://arxiv.org/pdf/2612.39491) · [Code](https://github.com/CLab-HKUST-GZ/atc26-tensorbridge) |
+| 2026-12-23 | **Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems**<br><sub>Kashyap Manjusha, Murali Emani</sub> | [arXiv](https://arxiv.org/abs/2612.39325) · [PDF](https://arxiv.org/pdf/2612.39325) |
+| 2026-12-23 | **Beyond Fixed Budgets: Efficient KV Cache Eviction via Adaptive Top-p (ATP)**<br><sub>Yael Baron, Eran Shachar, Shai Rozenberg et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38937) · [PDF](https://arxiv.org/pdf/2612.38937) |
+| 2026-12-23 | **Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving**<br><sub>Euijun Chung, Jae Hyung Ju, Junhyeok Park et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38927) · [PDF](https://arxiv.org/pdf/2612.38927) |
+| 2026-12-23 | **Pushing the Capacity-Throughput Frontier of High-bandwidth Flash via Sparse Attention in LLM**<br><sub>Yongjoo Jang, Duhyeon Kim, Jaeha Kung</sub> | [arXiv](https://arxiv.org/abs/2612.38637) · [PDF](https://arxiv.org/pdf/2612.38637) |
+| 2026-12-23 | **KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration**<br><sub>Zixing Wang, Zhuo Chen, Di Chai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38596) · [PDF](https://arxiv.org/pdf/2612.38596) · [Code](https://github.com/kvmem/kvqsa) |
+| 2026-12-23 | **Atrium: Toward Oracle-Level KV Cache Management**<br><sub>Yangmin Li, Mingyuan Ma, Zheyu Fu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38356) · [PDF](https://arxiv.org/pdf/2612.38356) |
+| 2026-12-23 | **KDA: Kernel Design Agents**<br><sub>Dongyun Zou, Yixin Dong, Junxian Guo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38337) · [PDF](https://arxiv.org/pdf/2612.38337) · [Code](https://github.com/NVlabs/kda) |
+| 2026-12-23 | **Self-Sampling Guess-Verify-Refine: Fast and Exact Top-K Selection for Long-Context Sparse Attention across GPU Generations**<br><sub>Long Cheng, Ritchie Zhao, Yue Weng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38217) · [PDF](https://arxiv.org/pdf/2612.38217) |
 | 2026-12-22 | **Sluice: Scheduling Host Memory for KV-Cache Reloads on Multi-GPU Nodes**<br><sub>Achref Rebai, Marco Canini</sub> | [arXiv](https://arxiv.org/abs/2612.36934) · [PDF](https://arxiv.org/pdf/2612.36934) |
 | 2026-12-22 | **When Does Waiting Save Energy in Interactive LLM Serving?**<br><sub>Hanbo Ma, Zhongguo Li, Zezhi Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36686) · [PDF](https://arxiv.org/pdf/2612.36686) |
 | 2026-12-22 | **SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving**<br><sub>Hyejung Hwang, Jaeyoung Sim, Yuhsing Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36498) · [PDF](https://arxiv.org/pdf/2612.36498) |
@@ -28,7 +39,7 @@ LLM 推理服务、调度、卸载与分布式系统
 | 2026-12-20 | **CoordFlow: Taming PCIe Contention Collapse via Time-Shared Link Scheduling for LLM Serving**<br><sub>Desen Sun, Sihang Liu</sub> | [arXiv](https://arxiv.org/abs/2612.33453) · [PDF](https://arxiv.org/pdf/2612.33453) |
 | 2026-12-20 | **NexKV: Cost-Efficient Long-Context LLM Serving with SmartNIC-Based Context Memory Storage**<br><sub>Benjamin Reidys, Shaobo Li, Yirui Eric Zhou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.33383) · [PDF](https://arxiv.org/pdf/2612.33383) |
 | 2026-12-20 | **RackRelay: Dynamic, High-Density Multi-LLM Serving on Rack-Scale GPUs**<br><sub>Yiming Xiang, Haiyang Shi, Jiaxin Shan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32713) · [PDF](https://arxiv.org/pdf/2612.32713) |
-| 2026-12-19 | **SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity**<br><sub>Yufan Du, Yuhang Du, Chengxuan Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32668) · [PDF](https://arxiv.org/pdf/2612.32668) |
+| 2026-12-19 | **SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity**<br><sub>Yufan Du, Yuhang Du, Chengxuan Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32668) · [PDF](https://arxiv.org/pdf/2612.32668) · [Code](https://github.com/Yufan-Du/SymbioSys-LLM-Serving) |
 | 2026-12-19 | **Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse**<br><sub>Yi Zhong, Jinlong Pang, Cheng-Wei Ching et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32638) · [PDF](https://arxiv.org/pdf/2612.32638) |
 | 2026-12-19 | **Admission Before Arithmetic: Scaling and Anti-Scaling in LLM Inference**<br><sub>Michael Gschwind, Julien Demouth, Carlo del Mundo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32537) · [PDF](https://arxiv.org/pdf/2612.32537) |
 | 2026-12-19 | **FlashUVM: Rethinking Unified Virtual Memory on CPU-GPU Superchips**<br><sub>Renjie Cai, Yanying Lin, ChengZhong Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.32038) · [PDF](https://arxiv.org/pdf/2612.32038) |
