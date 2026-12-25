@@ -4,10 +4,19 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-877 papers · newest submission first
+886 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-24 | **AXEL: Axial Attention with Centered Linear Compensation for Efficient Video Diffusion**<br><sub>Junbo Niu, Zhongyue Shi, Pengyiang Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41284) · [PDF](https://arxiv.org/pdf/2612.41284) |
+| 2026-12-24 | **HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models**<br><sub>Xuerui Qiu, FangZhi Zhong, Shaowei Gu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41283) · [PDF](https://arxiv.org/pdf/2612.41283) |
+| 2026-12-24 | **ARTIST: Acceleration-Regularized Trajectories for Joint Motion Deblurring and One-Step Generative Space-Time Video Super-Resolution**<br><sub>Alessio Spagnoletti, Yanhao Li, Pablo Arias et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41152) · [PDF](https://arxiv.org/pdf/2612.41152) |
+| 2026-12-24 | **A Favorable Regime Between ODE and SDE for Few-Step Diffusion Sampling**<br><sub>Yihao Bu, Dan Lian, Zhenguo Gao</sub> | [arXiv](https://arxiv.org/abs/2612.41046) · [PDF](https://arxiv.org/pdf/2612.41046) · [Code](https://github.com/boolyes1/FDS) |
+| 2026-12-24 | **Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making**<br><sub>Haobo Fu, Weiming Liu, Zhengcheng Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41022) · [PDF](https://arxiv.org/pdf/2612.41022) |
+| 2026-12-24 | **What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast**<br><sub>Yongkang Yang, Zhezheng Hao, Jiarui Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40749) · [PDF](https://arxiv.org/pdf/2612.40749) |
+| 2026-12-24 | **Do Soft Prompts Reduce Capability Interference in Multi-Teacher On-Policy Distillation?**<br><sub>Rui Su</sub> | [arXiv](https://arxiv.org/abs/2612.40580) · [PDF](https://arxiv.org/pdf/2612.40580) |
+| 2026-12-24 | **A Survey on Knowledge Distillation of Vision-Language Models**<br><sub>Hoang Tran Vuong, Dat Dao, Pham Khanh Chi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40399) · [PDF](https://arxiv.org/pdf/2612.40399) · [Code](https://github.com/HoangTran223/Awesome-Knowledge-Distillation-of-VLMs) |
+| 2026-12-23 | **Domain Robust, Fast, And Compact Neural Language Models**<br><sub>Alexander Gerstenberger, Kazuki Irie, Pavel Golik et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39947) · [PDF](https://arxiv.org/pdf/2612.39947) |
 | 2026-12-23 | **StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render**<br><sub>Yanzuo Lu, Tian Ye, Yitong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39090) · [PDF](https://arxiv.org/pdf/2612.39090) |
 | 2026-12-23 | **Select Before You Act: Pre-Commitment Guidance for Agentic On-Policy Distillation**<br><sub>Yilian Liu, Jiaxi Li, Sicong Leng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38783) · [PDF](https://arxiv.org/pdf/2612.38783) · [Code](https://github.com/Winnie-Lian/PREACT) |
 | 2026-12-23 | **CacheFlow: Unifying Step Distillation and Feature Caching for Few-Step Generation**<br><sub>Jinshan Liu, Zhuofan Xia, Chang Zou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38695) · [PDF](https://arxiv.org/pdf/2612.38695) |

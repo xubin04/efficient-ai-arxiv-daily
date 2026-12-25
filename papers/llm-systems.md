@@ -4,10 +4,19 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-569 papers · newest submission first
+578 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-24 | **Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models**<br><sub>Mengqi Li, Xiao Li</sub> | [arXiv](https://arxiv.org/abs/2612.41143) · [PDF](https://arxiv.org/pdf/2612.41143) · [Code](https://github.com/ElementQi/looped-kv) |
+| 2026-12-24 | **REFORGE: \underline{Re}thinking KV Management \underline{for} Efficient \underline{Ge}nerative Recommendation Serving**<br><sub>Ruiyang Chen, Pingyi Huo, Zhuoran Song et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40988) · [PDF](https://arxiv.org/pdf/2612.40988) |
+| 2026-12-24 | **TorchSpec: A Framework for Disaggregated Speculative Decode Training**<br><sub>Yubo Wang, Yinghui Liu, Qingyang Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40677) · [PDF](https://arxiv.org/pdf/2612.40677) |
+| 2026-12-24 | **TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving**<br><sub>Jinyeong Lim, Yunheon Lee, Hwijoon Lim et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40534) · [PDF](https://arxiv.org/pdf/2612.40534) |
+| 2026-12-24 | **RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes**<br><sub>Tingfeng Lan, Haoyu Zhao, Huaizheng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40527) · [PDF](https://arxiv.org/pdf/2612.40527) |
+| 2026-12-24 | **PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs**<br><sub>Ahmet Emin Yetkin, Huang Zijun, Li Jinxi</sub> | [arXiv](https://arxiv.org/abs/2612.40521) · [PDF](https://arxiv.org/pdf/2612.40521) |
+| 2026-12-24 | **Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms**<br><sub>Abhinav Jangda</sub> | [arXiv](https://arxiv.org/abs/2612.40290) · [PDF](https://arxiv.org/pdf/2612.40290) |
+| 2026-12-24 | **Godwit: Burning Model Weights for KV Cache During a Single Generation**<br><sub>Hossein Jamali, Frederick C. Harris</sub> | [arXiv](https://arxiv.org/abs/2612.40182) · [PDF](https://arxiv.org/pdf/2612.40182) · [Code](https://github.com/Hossein-j/godwit) |
+| 2026-12-23 | **Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations**<br><sub>Vishwanath Kumaraswamy, Rohit Saboo, Fatemeh Mansoori et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40066) · [PDF](https://arxiv.org/pdf/2612.40066) · [Code](https://github.com/amzn/MARS) |
 | 2026-12-23 | **Characterizing and Optimizing LLM Serving on Chiplet GPUs**<br><sub>Chihan Cui, Yang Zhou, Ming Liu</sub> | [arXiv](https://arxiv.org/abs/2612.39729) · [PDF](https://arxiv.org/pdf/2612.39729) |
 | 2026-12-23 | **SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving**<br><sub>Zhuofan Zhao, Yang Xu, Hongli Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39579) · [PDF](https://arxiv.org/pdf/2612.39579) |
 | 2026-12-23 | **TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving**<br><sub>Jiaxiang Zou, Yonghao Chen, Rui Meng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39491) · [PDF](https://arxiv.org/pdf/2612.39491) · [Code](https://github.com/CLab-HKUST-GZ/atc26-tensorbridge) |

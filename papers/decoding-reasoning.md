@@ -4,10 +4,13 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-295 papers · newest submission first
+298 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-24 | **TorchSpec: A Framework for Disaggregated Speculative Decode Training**<br><sub>Yubo Wang, Yinghui Liu, Qingyang Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40677) · [PDF](https://arxiv.org/pdf/2612.40677) |
+| 2026-12-24 | **PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs**<br><sub>Ahmet Emin Yetkin, Huang Zijun, Li Jinxi</sub> | [arXiv](https://arxiv.org/abs/2612.40521) · [PDF](https://arxiv.org/pdf/2612.40521) |
+| 2026-12-24 | **Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding**<br><sub>Youhuizi Li, Jiapeng Zhou, Yuyu Yin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40254) · [PDF](https://arxiv.org/pdf/2612.40254) |
 | 2026-12-23 | **Learning Efficient Linguistic Protocols for Agent Communication**<br><sub>Zheng Wei Lim, Ivan Titov</sub> | [arXiv](https://arxiv.org/abs/2612.39676) · [PDF](https://arxiv.org/pdf/2612.39676) |
 | 2026-12-23 | **MARPLE: Large Language Models Are Scalable Robot Policy Learners**<br><sub>Shijie Lian, Dongnan Gui, Bin Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39169) · [PDF](https://arxiv.org/pdf/2612.39169) |
 | 2026-12-23 | **Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding**<br><sub>Kai Syun Hou, James Kwok</sub> | [arXiv](https://arxiv.org/abs/2612.39087) · [PDF](https://arxiv.org/pdf/2612.39087) |

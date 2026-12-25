@@ -4,10 +4,16 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-449 papers · newest submission first
+455 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-24 | **DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization**<br><sub>Zhexuan Gu, Zonglin Yang, Guan Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41241) · [PDF](https://arxiv.org/pdf/2612.41241) · [Code](https://huggingface.co/Pi-y) |
+| 2026-12-24 | **eTorch-QNN: An Open and Extendable Low-Bit LLM Deployment Framework with ExecuTorch and QNN on Qualcomm NPUs**<br><sub>Runjing Song, Mengxiao Liu, Jiapeng Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40642) · [PDF](https://arxiv.org/pdf/2612.40642) |
+| 2026-12-24 | **The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache**<br><sub>Lucian Bicsi</sub> | [arXiv](https://arxiv.org/abs/2612.40502) · [PDF](https://arxiv.org/pdf/2612.40502) |
+| 2026-12-24 | **GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs**<br><sub>Honjar Xing</sub> | [arXiv](https://arxiv.org/abs/2612.40315) · [PDF](https://arxiv.org/pdf/2612.40315) |
+| 2026-12-24 | **Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms**<br><sub>Abhinav Jangda</sub> | [arXiv](https://arxiv.org/abs/2612.40290) · [PDF](https://arxiv.org/pdf/2612.40290) |
+| 2026-12-24 | **Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding**<br><sub>Youhuizi Li, Jiapeng Zhou, Yuyu Yin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40254) · [PDF](https://arxiv.org/pdf/2612.40254) |
 | 2026-12-23 | **TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving**<br><sub>Jiaxiang Zou, Yonghao Chen, Rui Meng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39491) · [PDF](https://arxiv.org/pdf/2612.39491) · [Code](https://github.com/CLab-HKUST-GZ/atc26-tensorbridge) |
 | 2026-12-23 | **LoopSlice-CIM: Cross-Loop Incremental Compute-in-Memory for Looped LLMs**<br><sub>Junyi Chen</sub> | [arXiv](https://arxiv.org/abs/2612.38614) · [PDF](https://arxiv.org/pdf/2612.38614) |
 | 2026-12-23 | **KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration**<br><sub>Zixing Wang, Zhuo Chen, Di Chai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38596) · [PDF](https://arxiv.org/pdf/2612.38596) · [Code](https://github.com/kvmem/kvqsa) |

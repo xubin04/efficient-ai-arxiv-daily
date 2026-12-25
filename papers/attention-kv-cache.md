@@ -4,10 +4,22 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-514 papers · newest submission first
+526 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-24 | **AXEL: Axial Attention with Centered Linear Compensation for Efficient Video Diffusion**<br><sub>Junbo Niu, Zhongyue Shi, Pengyiang Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41284) · [PDF](https://arxiv.org/pdf/2612.41284) |
+| 2026-12-24 | **HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models**<br><sub>Xuerui Qiu, FangZhi Zhong, Shaowei Gu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41283) · [PDF](https://arxiv.org/pdf/2612.41283) |
+| 2026-12-24 | **Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models**<br><sub>Mengqi Li, Xiao Li</sub> | [arXiv](https://arxiv.org/abs/2612.41143) · [PDF](https://arxiv.org/pdf/2612.41143) · [Code](https://github.com/ElementQi/looped-kv) |
+| 2026-12-24 | **DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing**<br><sub>Deyu Kong, Ping Yu</sub> | [arXiv](https://arxiv.org/abs/2612.41054) · [PDF](https://arxiv.org/pdf/2612.41054) |
+| 2026-12-24 | **REFORGE: \underline{Re}thinking KV Management \underline{for} Efficient \underline{Ge}nerative Recommendation Serving**<br><sub>Ruiyang Chen, Pingyi Huo, Zhuoran Song et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40988) · [PDF](https://arxiv.org/pdf/2612.40988) |
+| 2026-12-24 | **TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving**<br><sub>Jinyeong Lim, Yunheon Lee, Hwijoon Lim et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40534) · [PDF](https://arxiv.org/pdf/2612.40534) |
+| 2026-12-24 | **The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache**<br><sub>Lucian Bicsi</sub> | [arXiv](https://arxiv.org/abs/2612.40502) · [PDF](https://arxiv.org/pdf/2612.40502) |
+| 2026-12-24 | **MedScissor: Towards General and Efficient Medical Image Understanding with Vision-Language Models**<br><sub>Junxi Wang, Te Sun, Xuyang Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40296) · [PDF](https://arxiv.org/pdf/2612.40296) · [Code](https://github.com/Celina-love-sweet/MedScissor%5D%28https://github.com/Celina-love-sweet/MedScissor?utm_source=chatgpt.com) |
+| 2026-12-24 | **Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms**<br><sub>Abhinav Jangda</sub> | [arXiv](https://arxiv.org/abs/2612.40290) · [PDF](https://arxiv.org/pdf/2612.40290) |
+| 2026-12-24 | **Astra-Attn: Adaptive Sparsity Through Routing and Allocation for Video Diffusion Transformers**<br><sub>Wenqi Zeng, Haotian Ma, YuAng Chen</sub> | [arXiv](https://arxiv.org/abs/2612.40216) · [PDF](https://arxiv.org/pdf/2612.40216) · [Code](https://github.com/yuang-chen/Astra-Attn) |
+| 2026-12-24 | **Godwit: Burning Model Weights for KV Cache During a Single Generation**<br><sub>Hossein Jamali, Frederick C. Harris</sub> | [arXiv](https://arxiv.org/abs/2612.40182) · [PDF](https://arxiv.org/pdf/2612.40182) · [Code](https://github.com/Hossein-j/godwit) |
+| 2026-12-23 | **Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference**<br><sub>Mitchell Fream, Sun A Cho, Nathan Beckmann et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40067) · [PDF](https://arxiv.org/pdf/2612.40067) |
 | 2026-12-23 | **SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving**<br><sub>Zhuofan Zhao, Yang Xu, Hongli Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39579) · [PDF](https://arxiv.org/pdf/2612.39579) |
 | 2026-12-23 | **ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning**<br><sub>Harish Santhanalakshmi Ganesan</sub> | [arXiv](https://arxiv.org/abs/2612.39531) · [PDF](https://arxiv.org/pdf/2612.39531) |
 | 2026-12-23 | **StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render**<br><sub>Yanzuo Lu, Tian Ye, Yitong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39090) · [PDF](https://arxiv.org/pdf/2612.39090) |
@@ -48,7 +60,7 @@
 | 2026-12-17 | **DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models**<br><sub>Jungwon Choi, Saehoon Kim, Byungseok Roh et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29415) · [PDF](https://arxiv.org/pdf/2612.29415) · [Code](https://github.com/jungwon-choi/DuplexKV) |
 | 2026-12-17 | **EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration**<br><sub>Fanzhe Yan, An Wang, Hankun Dai et al.</sub> | [arXiv](https://arxiv.org/abs/2612.29397) · [PDF](https://arxiv.org/pdf/2612.29397) |
 | 2026-12-17 | **DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression**<br><sub>Yixiang Tang, Qi Hao, Pengyang Wang</sub> | [arXiv](https://arxiv.org/abs/2612.28907) · [PDF](https://arxiv.org/pdf/2612.28907) |
-| 2026-12-17 | **How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory**<br><sub>Kirill Dubovikov, Martin Takáč, Salem Lahlou</sub> | [arXiv](https://arxiv.org/abs/2612.28608) · [PDF](https://arxiv.org/pdf/2612.28608) |
+| 2026-12-17 | **How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory**<br><sub>Kirill Dubovikov, Martin Takáč, Salem Lahlou</sub> | [arXiv](https://arxiv.org/abs/2612.28608) · [PDF](https://arxiv.org/pdf/2612.28608) · [Code](https://github.com/kdubovikov/hybrid-memory-code) |
 | 2026-12-17 | **FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration**<br><sub>Ziming Dai</sub> | [arXiv](https://arxiv.org/abs/2612.28330) · [PDF](https://arxiv.org/pdf/2612.28330) |
 | 2026-12-17 | **MICA: Multi-resolution Inference via Curvature-adaptive Scheduling and Entropy-aware Attention**<br><sub>Huimin Liu, Weibo Zhao, Lansong Diao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27995) · [PDF](https://arxiv.org/pdf/2612.27995) |
 | 2026-12-17 | **Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression**<br><sub>Minyoung Go, Taehyeong Park, MinJae Suh et al.</sub> | [arXiv](https://arxiv.org/abs/2612.27983) · [PDF](https://arxiv.org/pdf/2612.27983) |
