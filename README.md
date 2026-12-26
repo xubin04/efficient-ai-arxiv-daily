@@ -8,7 +8,7 @@
 
 **[Browse & search papers ↗](https://xubin04.github.io/efficient-ai-arxiv-daily/)** · [Atom feed](https://xubin04.github.io/efficient-ai-arxiv-daily/feed.xml) · [Search configuration](config.json) · [All paper metadata](data/papers.json)
 
-Last successful scan: **2026-12-25 15:42 CST** · **3051 unique papers** · Newest submission: **2026-12-24**
+Last successful scan: **2026-12-26 15:19 CST** · **3051 unique papers** · Newest submission: **2026-12-24**
 
 > Dates below are original arXiv submission dates. The scan time is shown separately. A paper can belong to multiple topics; topic counts overlap.
 
@@ -26,34 +26,11 @@ Last successful scan: **2026-12-25 15:42 CST** · **3051 unique papers** · Newe
 | [Diffusion Caching & Acceleration](#diffusion-acceleration) | 扩散模型/DiT 的特征缓存、复用与采样加速 | 241 |
 | [Efficient Image & Video Generation](#visual-generation) | 图像/视频生成的计算、显存与延迟优化 | 461 |
 
-## Newly indexed · 2026-12-25
+## Newly indexed · 2026-12-26
 
 These papers were first added to this repository today. The initial import includes older papers within the backfill window.
 
-| Published | Paper & authors | Links |
-|:---|:---|:---|
-| 2026-12-24 | **DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos**<br><sub>Shengrong Gu, Peiyan Guan, Yequan Bie et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41409) · [PDF](https://arxiv.org/pdf/2612.41409) |
-| 2026-12-24 | **AXEL: Axial Attention with Centered Linear Compensation for Efficient Video Diffusion**<br><sub>Junbo Niu, Zhongyue Shi, Pengyiang Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41284) · [PDF](https://arxiv.org/pdf/2612.41284) |
-| 2026-12-24 | **HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models**<br><sub>Xuerui Qiu, FangZhi Zhong, Shaowei Gu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41283) · [PDF](https://arxiv.org/pdf/2612.41283) |
-| 2026-12-24 | **DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization**<br><sub>Zhexuan Gu, Zonglin Yang, Guan Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41241) · [PDF](https://arxiv.org/pdf/2612.41241) · [Code](https://huggingface.co/Pi-y) |
-| 2026-12-24 | **ARTIST: Acceleration-Regularized Trajectories for Joint Motion Deblurring and One-Step Generative Space-Time Video Super-Resolution**<br><sub>Alessio Spagnoletti, Yanhao Li, Pablo Arias et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41152) · [PDF](https://arxiv.org/pdf/2612.41152) |
-| 2026-12-24 | **Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models**<br><sub>Mengqi Li, Xiao Li</sub> | [arXiv](https://arxiv.org/abs/2612.41143) · [PDF](https://arxiv.org/pdf/2612.41143) · [Code](https://github.com/ElementQi/looped-kv) |
-| 2026-12-24 | **DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing**<br><sub>Deyu Kong, Ping Yu</sub> | [arXiv](https://arxiv.org/abs/2612.41054) · [PDF](https://arxiv.org/pdf/2612.41054) |
-| 2026-12-24 | **A Favorable Regime Between ODE and SDE for Few-Step Diffusion Sampling**<br><sub>Yihao Bu, Dan Lian, Zhenguo Gao</sub> | [arXiv](https://arxiv.org/abs/2612.41046) · [PDF](https://arxiv.org/pdf/2612.41046) · [Code](https://github.com/boolyes1/FDS) |
-| 2026-12-24 | **Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making**<br><sub>Haobo Fu, Weiming Liu, Zhengcheng Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41022) · [PDF](https://arxiv.org/pdf/2612.41022) |
-| 2026-12-24 | **Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees**<br><sub>Yahav Cohen, Tom Tirer</sub> | [arXiv](https://arxiv.org/abs/2612.41004) · [PDF](https://arxiv.org/pdf/2612.41004) |
-| 2026-12-24 | **REFORGE: \underline{Re}thinking KV Management \underline{for} Efficient \underline{Ge}nerative Recommendation Serving**<br><sub>Ruiyang Chen, Pingyi Huo, Zhuoran Song et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40988) · [PDF](https://arxiv.org/pdf/2612.40988) |
-| 2026-12-24 | **SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models**<br><sub>Apurba Prasad Padhy, Fernando Camacho, Saibal Mukhopadhyay</sub> | [arXiv](https://arxiv.org/abs/2612.40980) · [PDF](https://arxiv.org/pdf/2612.40980) |
-| 2026-12-24 | **UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs**<br><sub>Zihao He, Songhua Liu</sub> | [arXiv](https://arxiv.org/abs/2612.40750) · [PDF](https://arxiv.org/pdf/2612.40750) · [Code](https://github.com/RedRoman/unilatent) |
-| 2026-12-24 | **What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast**<br><sub>Yongkang Yang, Zhezheng Hao, Jiarui Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40749) · [PDF](https://arxiv.org/pdf/2612.40749) |
-| 2026-12-24 | **TorchSpec: A Framework for Disaggregated Speculative Decode Training**<br><sub>Yubo Wang, Yinghui Liu, Qingyang Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40677) · [PDF](https://arxiv.org/pdf/2612.40677) |
-| 2026-12-24 | **eTorch-QNN: An Open and Extendable Low-Bit LLM Deployment Framework with ExecuTorch and QNN on Qualcomm NPUs**<br><sub>Runjing Song, Mengxiao Liu, Jiapeng Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40642) · [PDF](https://arxiv.org/pdf/2612.40642) |
-| 2026-12-24 | **Do Soft Prompts Reduce Capability Interference in Multi-Teacher On-Policy Distillation?**<br><sub>Rui Su</sub> | [arXiv](https://arxiv.org/abs/2612.40580) · [PDF](https://arxiv.org/pdf/2612.40580) |
-| 2026-12-24 | **TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving**<br><sub>Jinyeong Lim, Yunheon Lee, Hwijoon Lim et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40534) · [PDF](https://arxiv.org/pdf/2612.40534) |
-| 2026-12-24 | **RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes**<br><sub>Tingfeng Lan, Haoyu Zhao, Huaizheng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40527) · [PDF](https://arxiv.org/pdf/2612.40527) |
-| 2026-12-24 | **PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs**<br><sub>Ahmet Emin Yetkin, Huang Zijun, Li Jinxi</sub> | [arXiv](https://arxiv.org/abs/2612.40521) · [PDF](https://arxiv.org/pdf/2612.40521) |
-
-[View all 34 newly indexed papers](https://xubin04.github.io/efficient-ai-arxiv-daily/?new=1).
+No newly indexed papers in this scan.
 
 <a id="quantization"></a>
 
