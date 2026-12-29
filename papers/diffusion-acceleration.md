@@ -4,10 +4,17 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=diffusion-acceleration)
 
-241 papers · newest submission first
+248 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-28 | **Why Do Diffusion Language Models Reuse Occupied Positions? Controlled Interventions on Crystal Generation**<br><sub>Hong Cuong Nguyen</sub> | [arXiv](https://arxiv.org/abs/2612.44461) · [PDF](https://arxiv.org/pdf/2612.44461) |
+| 2026-12-28 | **When Local Matches Conflict: Rethinking Feature Reuse in Diffusion Style Transfer**<br><sub>Zihan Li, Jiahao Kong, Zhihan Ren et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44455) · [PDF](https://arxiv.org/pdf/2612.44455) · [Code](https://github.com/zli147783/C-2Style) |
+| 2026-12-27 | **CacheAdapter: Accelerating Diffusion Transformers via Step-Level Feature Distillation**<br><sub>Fengyuan Sun, Hui Chen, Ao Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43732) · [PDF](https://arxiv.org/pdf/2612.43732) |
+| 2026-12-27 | **ReCollage: Self-Supervised Token Collages as Memory for Controllable Video Generation**<br><sub>Wenqi Ouyang, Yifan Zhou, Yuxi Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43692) · [PDF](https://arxiv.org/pdf/2612.43692) |
+| 2026-12-27 | **RFlash: Fast and Effective Visual Rewards via Parallel Question Answering**<br><sub>Fukang Li, Kaibo Wang, Yihong Luo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43191) · [PDF](https://arxiv.org/pdf/2612.43191) |
+| 2026-12-25 | **SpecAhead: Lookahead Scheduling and Speculative Decoding for Fast Autoregressive Video Diffusion**<br><sub>Ruiqiang Zhang, Zhenxin Zhu, Zhijian Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41851) · [PDF](https://arxiv.org/pdf/2612.41851) |
+| 2026-12-25 | **Cross-Channel Resource Sharing for Diffusion LLM Inference on GPU-PNM Systems**<br><sub>Tenghao Zhao, Linye Wei, Weikai Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41744) · [PDF](https://arxiv.org/pdf/2612.41744) |
 | 2026-12-24 | **HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models**<br><sub>Xuerui Qiu, FangZhi Zhong, Shaowei Gu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41283) · [PDF](https://arxiv.org/pdf/2612.41283) |
 | 2026-12-24 | **ARTIST: Acceleration-Regularized Trajectories for Joint Motion Deblurring and One-Step Generative Space-Time Video Super-Resolution**<br><sub>Alessio Spagnoletti, Yanhao Li, Pablo Arias et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41152) · [PDF](https://arxiv.org/pdf/2612.41152) |
 | 2026-12-23 | **StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render**<br><sub>Yanzuo Lu, Tian Ye, Yitong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39090) · [PDF](https://arxiv.org/pdf/2612.39090) |

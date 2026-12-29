@@ -4,10 +4,22 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-578 papers · newest submission first
+590 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-28 | **Thrashing in the KV Cache: Load Control for Multi-Agent LLM Serving**<br><sub>Reza Sajjadinasab, Xiteng Yao, Martin Herbordt</sub> | [arXiv](https://arxiv.org/abs/2612.45137) · [PDF](https://arxiv.org/pdf/2612.45137) |
+| 2026-12-28 | **Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents**<br><sub>Arya Raeesi, Isak Olav Sjøberg, Einar Nævdal</sub> | [arXiv](https://arxiv.org/abs/2612.44916) · [PDF](https://arxiv.org/pdf/2612.44916) |
+| 2026-12-28 | **Efficient Serving of LLM Agents on MoE Models**<br><sub>Jungwoo Kim, Mirian Hipolito Garcia, Daniel Madrigal Diaz et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44757) · [PDF](https://arxiv.org/pdf/2612.44757) |
+| 2026-12-28 | **mdx-MaaS: A Scalable AI Inference Service on the Academic Cloud mdx**<br><sub>Toyotaro Suzumura, Atsushi Fukuda, Yuta Kanzawa et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44181) · [PDF](https://arxiv.org/pdf/2612.44181) |
+| 2026-12-27 | **Shallow-Recompute, Deep-Offload: The Telescoping Value Law and Contiguous Split Architecture for Multi-Tier LLM Prefix Caching**<br><sub>Yuyang Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.43473) · [PDF](https://arxiv.org/pdf/2612.43473) · [Code](https://github.com/OdeenChang/multitier-prefix-cache) |
+| 2026-12-27 | **FreeInference: Serving Agents, with Agents, for Free**<br><sub>Muxin Tian, William Nixon, Akira van de Groenendaal et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43282) · [PDF](https://arxiv.org/pdf/2612.43282) |
+| 2026-12-25 | **Hardware Cliffs and the Limits of State Exposure: Serving Multi-Turn LLM Agents under Connect-and-Manage Power Envelopes**<br><sub>Jiaheng Huang, Dingfeng Wang, Huck Boon Soon</sub> | [arXiv](https://arxiv.org/abs/2612.42181) · [PDF](https://arxiv.org/pdf/2612.42181) |
+| 2026-12-25 | **Minimizing Queueing Externality for Prefill Routing in Disaggregated LLM Serving**<br><sub>Zhenzheng Li, Lianchen Jia, Shaoyuan Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41966) · [PDF](https://arxiv.org/pdf/2612.41966) |
+| 2026-12-25 | **InvisiViT: Disaggregated VLM Pretraining at Near-LLM Speed**<br><sub>Fan Zhang, Yuheng He, Shaoxun Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41953) · [PDF](https://arxiv.org/pdf/2612.41953) |
+| 2026-12-25 | **Who Moved My Decode Memory? Recovering Lost KV Cache in Disaggregated LLM Serving**<br><sub>Qize Yang, Siran Liu, Donghua Jiang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41918) · [PDF](https://arxiv.org/pdf/2612.41918) |
+| 2026-12-25 | **Beyond the PCIe Bottleneck: Attaching a KV Cache Memory Pool to the Scale-Up Fabric**<br><sub>Yuxiang Wang, Zhongliang Zhou, Yueji Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41702) · [PDF](https://arxiv.org/pdf/2612.41702) |
+| 2026-12-25 | **Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels**<br><sub>Seongyeon Park, Sebastian Burckhardt, Tyler Sorensen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41668) · [PDF](https://arxiv.org/pdf/2612.41668) |
 | 2026-12-24 | **Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models**<br><sub>Mengqi Li, Xiao Li</sub> | [arXiv](https://arxiv.org/abs/2612.41143) · [PDF](https://arxiv.org/pdf/2612.41143) · [Code](https://github.com/ElementQi/looped-kv) |
 | 2026-12-24 | **REFORGE: \underline{Re}thinking KV Management \underline{for} Efficient \underline{Ge}nerative Recommendation Serving**<br><sub>Ruiyang Chen, Pingyi Huo, Zhuoran Song et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40988) · [PDF](https://arxiv.org/pdf/2612.40988) |
 | 2026-12-24 | **TorchSpec: A Framework for Disaggregated Speculative Decode Training**<br><sub>Yubo Wang, Yinghui Liu, Qingyang Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40677) · [PDF](https://arxiv.org/pdf/2612.40677) |
@@ -18,7 +30,7 @@ LLM 推理服务、调度、卸载与分布式系统
 | 2026-12-24 | **Godwit: Burning Model Weights for KV Cache During a Single Generation**<br><sub>Hossein Jamali, Frederick C. Harris</sub> | [arXiv](https://arxiv.org/abs/2612.40182) · [PDF](https://arxiv.org/pdf/2612.40182) · [Code](https://github.com/Hossein-j/godwit) |
 | 2026-12-23 | **Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations**<br><sub>Vishwanath Kumaraswamy, Rohit Saboo, Fatemeh Mansoori et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40066) · [PDF](https://arxiv.org/pdf/2612.40066) · [Code](https://github.com/amzn/MARS) |
 | 2026-12-23 | **Characterizing and Optimizing LLM Serving on Chiplet GPUs**<br><sub>Chihan Cui, Yang Zhou, Ming Liu</sub> | [arXiv](https://arxiv.org/abs/2612.39729) · [PDF](https://arxiv.org/pdf/2612.39729) |
-| 2026-12-23 | **SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving**<br><sub>Zhuofan Zhao, Yang Xu, Hongli Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39579) · [PDF](https://arxiv.org/pdf/2612.39579) |
+| 2026-12-23 | **WicketKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving**<br><sub>Zhuofan Zhao, Yang Xu, Hongli Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39579) · [PDF](https://arxiv.org/pdf/2612.39579) |
 | 2026-12-23 | **TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving**<br><sub>Jiaxiang Zou, Yonghao Chen, Rui Meng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39491) · [PDF](https://arxiv.org/pdf/2612.39491) · [Code](https://github.com/CLab-HKUST-GZ/atc26-tensorbridge) |
 | 2026-12-23 | **Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems**<br><sub>Kashyap Manjusha, Murali Emani</sub> | [arXiv](https://arxiv.org/abs/2612.39325) · [PDF](https://arxiv.org/pdf/2612.39325) |
 | 2026-12-23 | **Beyond Fixed Budgets: Efficient KV Cache Eviction via Adaptive Top-p (ATP)**<br><sub>Yael Baron, Eran Shachar, Shai Rozenberg et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38937) · [PDF](https://arxiv.org/pdf/2612.38937) |

@@ -4,10 +4,15 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-316 papers · newest submission first
+321 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-28 | **STaR-VL: Capability-Aligned Reinforcement Learning for Visual-Temporal Memory**<br><sub>Chih-Ting Liao, Zhikai Pan, Qinglong Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44164) · [PDF](https://arxiv.org/pdf/2612.44164) |
+| 2026-12-26 | **CANest: Converting a Dense LLM into a Prefix-Nested Backbone for Multi-Budget Adaptive Inference**<br><sub>Yanqi Zhang, Xindian Ma, Peng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.42694) · [PDF](https://arxiv.org/pdf/2612.42694) |
+| 2026-12-25 | **GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts**<br><sub>Modi Jin, Chenyu Ge, Boyuan Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41775) · [PDF](https://arxiv.org/pdf/2612.41775) |
+| 2026-12-25 | **Just Look at the Weights: Auditing LoRA Adapters Without Running the Model**<br><sub>Yosef Sokol</sub> | [arXiv](https://arxiv.org/abs/2612.41691) · [PDF](https://arxiv.org/pdf/2612.41691) |
+| 2026-12-24 | **Visual Grounding and Explainability for Prompt-Driven Radiology Report Generation**<br><sub>Nafisa Islam Rifa</sub> | [arXiv](https://arxiv.org/abs/2612.41567) · [PDF](https://arxiv.org/pdf/2612.41567) |
 | 2026-12-24 | **DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos**<br><sub>Shengrong Gu, Peiyan Guan, Yequan Bie et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41409) · [PDF](https://arxiv.org/pdf/2612.41409) |
 | 2026-12-24 | **ARTIST: Acceleration-Regularized Trajectories for Joint Motion Deblurring and One-Step Generative Space-Time Video Super-Resolution**<br><sub>Alessio Spagnoletti, Yanhao Li, Pablo Arias et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41152) · [PDF](https://arxiv.org/pdf/2612.41152) |
 | 2026-12-24 | **UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs**<br><sub>Zihao He, Songhua Liu</sub> | [arXiv](https://arxiv.org/abs/2612.40750) · [PDF](https://arxiv.org/pdf/2612.40750) · [Code](https://github.com/RedRoman/unilatent) |

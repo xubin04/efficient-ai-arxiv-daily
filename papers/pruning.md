@@ -4,10 +4,19 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-444 papers · newest submission first
+454 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-28 | **When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling**<br><sub>Jiahao Yuan, Ziyang Wang, Chunhang Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44885) · [PDF](https://arxiv.org/pdf/2612.44885) |
+| 2026-12-28 | **Beyond Bitwise Consistency: Sparse Activation Replay for Heterogeneous LLM Training**<br><sub>Yan Bai, Lingrui Mei, Simiao Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.44577) · [PDF](https://arxiv.org/pdf/2612.44577) |
+| 2026-12-27 | **You Cannot Distill What You Cannot See: Fast Pre-LLM Visual Token Routing for Multimodal LLMs**<br><sub>Xinqing Li, Shuhao Kang, Tianzhi Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43259) · [PDF](https://arxiv.org/pdf/2612.43259) |
+| 2026-12-26 | **Associative Memory Mergers for Flexible Visual Token Compression**<br><sub>Ye Liu, Sihan Yang, Ruizhe Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.42848) · [PDF](https://arxiv.org/pdf/2612.42848) |
+| 2026-12-26 | **S-GAP: Saliency-Stratified Group Alignment via Permutations for Efficient LLM Prefill with N:M Activation Sparsity**<br><sub>Maosen Zhao, Peng Ye, Yaoxin Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.42805) · [PDF](https://arxiv.org/pdf/2612.42805) |
+| 2026-12-26 | **HyperPrune: Hyperbolic Visual Token Pruning for Efficient Multimodal LLMs**<br><sub>Arnau Barrera-Roy, Àlex Pujol Vidal, Michał Choiński et al.</sub> | [arXiv](https://arxiv.org/abs/2612.42791) · [PDF](https://arxiv.org/pdf/2612.42791) |
+| 2026-12-25 | **Don&#x27;t Lose the Reference: Preserving Visual Grounding under Token Compression**<br><sub>Erqi Fang, Xiaoyu Zhang, Hongming Liang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41930) · [PDF](https://arxiv.org/pdf/2612.41930) |
+| 2026-12-25 | **The Speed--Accuracy--Diversity Trilemma in Diffusion Language Models**<br><sub>Rongyao Cai, Tian Zhou, Linxiao Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41707) · [PDF](https://arxiv.org/pdf/2612.41707) |
+| 2026-12-24 | **ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill**<br><sub>Apurba Prasad Padhy, Jinhyeok Park, Han Cho et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41482) · [PDF](https://arxiv.org/pdf/2612.41482) |
 | 2026-12-24 | **AXEL: Axial Attention with Centered Linear Compensation for Efficient Video Diffusion**<br><sub>Junbo Niu, Zhongyue Shi, Pengyiang Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41284) · [PDF](https://arxiv.org/pdf/2612.41284) |
 | 2026-12-24 | **SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models**<br><sub>Apurba Prasad Padhy, Fernando Camacho, Saibal Mukhopadhyay</sub> | [arXiv](https://arxiv.org/abs/2612.40980) · [PDF](https://arxiv.org/pdf/2612.40980) |
 | 2026-12-24 | **PlanePruner: Plane-Guided Visual Token Compression for 3D Spatial Reasoning**<br><sub>Yu Zhou, Yuze He, Mengfei Xia et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40503) · [PDF](https://arxiv.org/pdf/2612.40503) |
@@ -15,6 +24,7 @@
 | 2026-12-24 | **AnomalyPruning: Crop-Adaptive and Attention-Distilled Token Pruning for Industrial Anomaly Detection with Large Multimodal Models**<br><sub>Tianyi Ma, Xinyi Xu, Xurui Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40326) · [PDF](https://arxiv.org/pdf/2612.40326) · [Code](https://github.com/HUST-SLOW/AnomalyPruning) |
 | 2026-12-24 | **MedScissor: Towards General and Efficient Medical Image Understanding with Vision-Language Models**<br><sub>Junxi Wang, Te Sun, Xuyang Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40296) · [PDF](https://arxiv.org/pdf/2612.40296) · [Code](https://github.com/Celina-love-sweet/MedScissor%5D%28https://github.com/Celina-love-sweet/MedScissor?utm_source=chatgpt.com) |
 | 2026-12-24 | **Astra-Attn: Adaptive Sparsity Through Routing and Allocation for Video Diffusion Transformers**<br><sub>Wenqi Zeng, Haotian Ma, YuAng Chen</sub> | [arXiv](https://arxiv.org/abs/2612.40216) · [PDF](https://arxiv.org/pdf/2612.40216) · [Code](https://github.com/yuang-chen/Astra-Attn) |
+| 2026-12-23 | **Loop-Aware Compression for Looped Mixture-of-Experts: Pass-Stratified Expert Pruning and L2-Anchored Differentiable GGUF Block-Scale Distillation**<br><sub>Muhammad Saim</sub> | [arXiv](https://arxiv.org/abs/2612.43567) · [PDF](https://arxiv.org/pdf/2612.43567) · [Code](https://github.com/saim-x/inkling-prune) |
 | 2026-12-23 | **Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models**<br><sub>Ziyad Fahoum, Ameen Ali, Lior Wolf et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38785) · [PDF](https://arxiv.org/pdf/2612.38785) |
 | 2026-12-23 | **TRPQuant: Token Rearrangement and Channel Pruning for Quantizing Large Vision-Language Models**<br><sub>Yi Zhong, Haotong Qin, Xindong Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38659) · [PDF](https://arxiv.org/pdf/2612.38659) · [Code](https://github.com/EMVision-NK/TRPQuant) |
 | 2026-12-23 | **Reading More from the Kept Tokens: Receiver-Side Adaptation for Visual Token Compression**<br><sub>Nihao Niu, Muyun Wu, Jingyuan Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.38367) · [PDF](https://arxiv.org/pdf/2612.38367) |

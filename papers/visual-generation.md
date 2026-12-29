@@ -4,14 +4,25 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-461 papers · newest submission first
+472 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-27 | **Relay Forcing: Real-Time Streaming Video Generation at 1.58 NFE**<br><sub>Yanzuo Lu, Ronglai Zuo, Shuiyang Mao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43772) · [PDF](https://arxiv.org/pdf/2612.43772) · [Code](https://github.com/mvp-ai-lab/Relay-Forcing) |
+| 2026-12-27 | **ReCollage: Self-Supervised Token Collages as Memory for Controllable Video Generation**<br><sub>Wenqi Ouyang, Yifan Zhou, Yuxi Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43692) · [PDF](https://arxiv.org/pdf/2612.43692) |
+| 2026-12-26 | **TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution**<br><sub>Ziyang Mai, Yijun Li, Yifan Gong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43007) · [PDF](https://arxiv.org/pdf/2612.43007) |
+| 2026-12-25 | **TerraWeld: Persistent 3D Worlds from Imperfect Generated Views**<br><sub>Yuning Gong, Chenjie Cao, Tengfei Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.42213) · [PDF](https://arxiv.org/pdf/2612.42213) |
+| 2026-12-25 | **SpectralMemory: Frequency-Aware Cache Control for Interactive Autoregressive Video Generation**<br><sub>Jia Li, Xiaomeng Fu</sub> | [arXiv](https://arxiv.org/abs/2612.42023) · [PDF](https://arxiv.org/pdf/2612.42023) |
+| 2026-12-25 | **Chiaro: Decoupled Style Flow via Pre-RoPE Attention and Depth Routing for Fast Unified Stylization**<br><sub>Xin Ma, Gengyun Jia, Tien-Tsin Wong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.42013) · [PDF](https://arxiv.org/pdf/2612.42013) |
+| 2026-12-25 | **SpecAhead: Lookahead Scheduling and Speculative Decoding for Fast Autoregressive Video Diffusion**<br><sub>Ruiqiang Zhang, Zhenxin Zhu, Zhijian Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41851) · [PDF](https://arxiv.org/pdf/2612.41851) |
+| 2026-12-25 | **StyleSlot: Temporal Slot Separation and Scheduled Anti-CFG Distillation for Style Transfer**<br><sub>Enzo Vega, Rafael Carlos, Diego Espadero</sub> | [arXiv](https://arxiv.org/abs/2612.41771) · [PDF](https://arxiv.org/pdf/2612.41771) |
+| 2026-12-25 | **StableCtrl: Residual Optimal Control for One-Step Image Editing**<br><sub>Yuhao Wang, Hongsong Wang</sub> | [arXiv](https://arxiv.org/abs/2612.41722) · [PDF](https://arxiv.org/pdf/2612.41722) |
+| 2026-12-24 | **DrivENVS: Generative Novel View Synthesis from Monocular Driving Videos**<br><sub>Phuc D. A. Nguyen, Samin Khan, Ming C. Lin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41578) · [PDF](https://arxiv.org/pdf/2612.41578) |
 | 2026-12-24 | **AXEL: Axial Attention with Centered Linear Compensation for Efficient Video Diffusion**<br><sub>Junbo Niu, Zhongyue Shi, Pengyiang Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41284) · [PDF](https://arxiv.org/pdf/2612.41284) |
 | 2026-12-24 | **HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models**<br><sub>Xuerui Qiu, FangZhi Zhong, Shaowei Gu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41283) · [PDF](https://arxiv.org/pdf/2612.41283) |
 | 2026-12-24 | **ARTIST: Acceleration-Regularized Trajectories for Joint Motion Deblurring and One-Step Generative Space-Time Video Super-Resolution**<br><sub>Alessio Spagnoletti, Yanhao Li, Pablo Arias et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41152) · [PDF](https://arxiv.org/pdf/2612.41152) |
 | 2026-12-24 | **Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees**<br><sub>Yahav Cohen, Tom Tirer</sub> | [arXiv](https://arxiv.org/abs/2612.41004) · [PDF](https://arxiv.org/pdf/2612.41004) |
+| 2026-12-24 | **ReSightDrive:Learning from Privileged Futures and Sample Disagreement in World-Action Models**<br><sub>Yuhao Su, Boyang Jia, Wanjun Du et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43213) · [PDF](https://arxiv.org/pdf/2612.43213) |
 | 2026-12-24 | **Astra-Attn: Adaptive Sparsity Through Routing and Allocation for Video Diffusion Transformers**<br><sub>Wenqi Zeng, Haotian Ma, YuAng Chen</sub> | [arXiv](https://arxiv.org/abs/2612.40216) · [PDF](https://arxiv.org/pdf/2612.40216) · [Code](https://github.com/yuang-chen/Astra-Attn) |
 | 2026-12-23 | **StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render**<br><sub>Yanzuo Lu, Tian Ye, Yitong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39090) · [PDF](https://arxiv.org/pdf/2612.39090) |
 | 2026-12-23 | **TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching**<br><sub>Hanxiao Sun, Mingxin Yang, Zebin He et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39026) · [PDF](https://arxiv.org/pdf/2612.39026) |
@@ -21,7 +32,7 @@
 | 2026-12-22 | **WhereMoves: Informative and Efficient Point Trajectory WAMs by Anticipating Where Motion Will Occur**<br><sub>Om Khangaonkar, Ahmadreza Moradipari, Kyungtae Han et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36837) · [PDF](https://arxiv.org/pdf/2612.36837) |
 | 2026-12-22 | **SOPD-UIR: Generative Unified Image Restoration via Sub-trajectory On-Policy Distillation**<br><sub>Qiaosi Yi, Zhengqiang Zhang, Shuaizheng Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.36321) · [PDF](https://arxiv.org/pdf/2612.36321) · [Code](https://github.com/PolyU-VCLab/SOPD-UIR) |
 | 2026-12-21 | **PointEdit: Precise and Intuitive Image Editing with Sparse Control Points**<br><sub>Yuhan Wang, Zhiqin Chen, Zhen Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.35856) · [PDF](https://arxiv.org/pdf/2612.35856) |
-| 2026-12-21 | **TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models**<br><sub>Yufeng Yuan, Shuaiting Li, Jiahao Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.35525) · [PDF](https://arxiv.org/pdf/2612.35525) · [Code](https://github.com/FelixYuan-YF/TRACER) |
+| 2026-12-21 | **TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models**<br><sub>Yufeng Yuan, Shuaiting Li, Jiahao Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.35525) · [PDF](https://arxiv.org/pdf/2612.35525) · [Code](https://github.com/robbyant-research/TRACER) |
 | 2026-12-21 | **Analyzing and Stabilizing Classifier Score Distillation for Text-to-Image Synthesis**<br><sub>Liangyu Yuan, Dongyang Liu, Zheng Xiong</sub> | [arXiv](https://arxiv.org/abs/2612.35009) · [PDF](https://arxiv.org/pdf/2612.35009) · [Code](https://github.com/851695e35/ASCSD) |
 | 2026-12-21 | **Sparse Hotspot Readouts for Early Seed Triage in Text-to-Video Diffusion**<br><sub>Nannan Shi</sub> | [arXiv](https://arxiv.org/abs/2612.34419) · [PDF](https://arxiv.org/pdf/2612.34419) |
 | 2026-12-21 | **WorldState: Scalable Implicit Memory for Interactive Video World Models**<br><sub>Wenbo Nie, Xuanyang Zhang, Lehan He et al.</sub> | [arXiv](https://arxiv.org/abs/2612.34122) · [PDF](https://arxiv.org/pdf/2612.34122) |

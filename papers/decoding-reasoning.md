@@ -4,13 +4,25 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-298 papers · newest submission first
+310 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-28 | **SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search**<br><sub>Mahir Labib Dihan, Mohammed Eunus Ali, Md Rizwan Parvez</sub> | [arXiv](https://arxiv.org/abs/2612.44936) · [PDF](https://arxiv.org/pdf/2612.44936) |
+| 2026-12-28 | **When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling**<br><sub>Jiahao Yuan, Ziyang Wang, Chunhang Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44885) · [PDF](https://arxiv.org/pdf/2612.44885) |
+| 2026-12-28 | **LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex**<br><sub>Haoxing Chen, Kun Chen, Xueyi Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44721) · [PDF](https://arxiv.org/pdf/2612.44721) |
+| 2026-12-28 | **Gumbo: Gumbel Optimized High-Temperature Speculative Sampling**<br><sub>Jonah Wonkyu Yi, Daniel Y. Fu, Yu-Xiang Wang</sub> | [arXiv](https://arxiv.org/abs/2612.44440) · [PDF](https://arxiv.org/pdf/2612.44440) |
+| 2026-12-28 | **d3LLM-v2: Ultra-Fast Agentic Diffusion LLM via Reward Gating and Online Distillation**<br><sub>Yu-Yang Qian, Yan-Yu Long, Lanxiang Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44293) · [PDF](https://arxiv.org/pdf/2612.44293) |
+| 2026-12-26 | **ReferAnything: Free-form Visual Grounding with Latent Reasoning and Parallel Decoding**<br><sub>Yi Pan, Tianyi Gao, Chuyi Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.42564) · [PDF](https://arxiv.org/pdf/2612.42564) |
+| 2026-12-25 | **ResiSpec-CIM: Co-Designing SRAM Compute-in-Memory and 3D Near-Memory Processing for Speculative Inference of Hybrid Linear-Attention and Fine-Grained MoE LLMs**<br><sub>Zukang Xu, Xing Hu, Jiangyong Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.42243) · [PDF](https://arxiv.org/pdf/2612.42243) · [Code](https://github.com/xzktx003/ResiSpec-CIM) |
+| 2026-12-25 | **Beyond Global Thresholds: Token-Level Calibrated Adaptive Parallel Decoding for Diffusion Language Models**<br><sub>Mingyu Cao, Liang He, Lingfei Qian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41959) · [PDF](https://arxiv.org/pdf/2612.41959) · [Code](https://github.com/duterscmy/TELL) |
+| 2026-12-25 | **SpecAhead: Lookahead Scheduling and Speculative Decoding for Fast Autoregressive Video Diffusion**<br><sub>Ruiqiang Zhang, Zhenxin Zhu, Zhijian Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.41851) · [PDF](https://arxiv.org/pdf/2612.41851) |
+| 2026-12-25 | **Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models**<br><sub>Chiwun Yang, Xiaoyu Li</sub> | [arXiv](https://arxiv.org/abs/2612.41789) · [PDF](https://arxiv.org/pdf/2612.41789) |
 | 2026-12-24 | **TorchSpec: A Framework for Disaggregated Speculative Decode Training**<br><sub>Yubo Wang, Yinghui Liu, Qingyang Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40677) · [PDF](https://arxiv.org/pdf/2612.40677) |
 | 2026-12-24 | **PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs**<br><sub>Ahmet Emin Yetkin, Huang Zijun, Li Jinxi</sub> | [arXiv](https://arxiv.org/abs/2612.40521) · [PDF](https://arxiv.org/pdf/2612.40521) |
 | 2026-12-24 | **Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding**<br><sub>Youhuizi Li, Jiapeng Zhou, Yuyu Yin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.40254) · [PDF](https://arxiv.org/pdf/2612.40254) |
+| 2026-12-23 | **TurboDecode: Ultra-Wide Speculative Decoding for Hybrid Recurrent Language Models**<br><sub>Jesse Clark, Li Wan, Wentao Lu</sub> | [arXiv](https://arxiv.org/abs/2612.43779) · [PDF](https://arxiv.org/pdf/2612.43779) |
+| 2026-12-23 | **Loop-Aware Compression for Looped Mixture-of-Experts: Pass-Stratified Expert Pruning and L2-Anchored Differentiable GGUF Block-Scale Distillation**<br><sub>Muhammad Saim</sub> | [arXiv](https://arxiv.org/abs/2612.43567) · [PDF](https://arxiv.org/pdf/2612.43567) · [Code](https://github.com/saim-x/inkling-prune) |
 | 2026-12-23 | **Learning Efficient Linguistic Protocols for Agent Communication**<br><sub>Zheng Wei Lim, Ivan Titov</sub> | [arXiv](https://arxiv.org/abs/2612.39676) · [PDF](https://arxiv.org/pdf/2612.39676) |
 | 2026-12-23 | **MARPLE: Large Language Models Are Scalable Robot Policy Learners**<br><sub>Shijie Lian, Dongnan Gui, Bin Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.39169) · [PDF](https://arxiv.org/pdf/2612.39169) |
 | 2026-12-23 | **Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding**<br><sub>Kai Syun Hou, James Kwok</sub> | [arXiv](https://arxiv.org/abs/2612.39087) · [PDF](https://arxiv.org/pdf/2612.39087) |
