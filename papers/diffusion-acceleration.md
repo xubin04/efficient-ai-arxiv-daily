@@ -4,10 +4,16 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=diffusion-acceleration)
 
-248 papers · newest submission first
+254 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-29 | **Diffusion Caching with Direct Displacement Calibration**<br><sub>Mingyu Liang, Dingkun Xu</sub> | [arXiv](https://arxiv.org/abs/2612.46935) · [PDF](https://arxiv.org/pdf/2612.46935) |
+| 2026-12-29 | **DCA$^{2}$: $\underline{D}$irection-$\underline{C}$orrected $\underline{A}$daptive $\underline{Ca}$che Reuse for Efficient Multimodal Diffusion Inference**<br><sub>Morunliu Yang, Xiaoyang Weng, Yanyan Lu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46222) · [PDF](https://arxiv.org/pdf/2612.46222) |
+| 2026-12-29 | **Classifying Heads by Stability over Long Rollouts: Training-Free Sparse Attention for Autoregressive Video Diffusion**<br><sub>Yihan Guo, Xin Liu, Yanqing Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46189) · [PDF](https://arxiv.org/pdf/2612.46189) · [Code](https://github.com/amap-cvlab/RiffAttention) |
+| 2026-12-29 | **Extra Dimensions, Simpler Flows: Accelerating Flow Matching Training with Pretrained Visual Representations**<br><sub>Zhenyu Gu, Yubin Guo, Jiacheng Sun et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46178) · [PDF](https://arxiv.org/pdf/2612.46178) |
+| 2026-12-28 | **Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation**<br><sub>Haopeng Li, Jingyu Xin, Jincheng Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45446) · [PDF](https://arxiv.org/pdf/2612.45446) |
+| 2026-12-28 | **FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines**<br><sub>Yifei Wu, Luping Wang, Jiyu Luo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45300) · [PDF](https://arxiv.org/pdf/2612.45300) |
 | 2026-12-28 | **Why Do Diffusion Language Models Reuse Occupied Positions? Controlled Interventions on Crystal Generation**<br><sub>Hong Cuong Nguyen</sub> | [arXiv](https://arxiv.org/abs/2612.44461) · [PDF](https://arxiv.org/pdf/2612.44461) |
 | 2026-12-28 | **When Local Matches Conflict: Rethinking Feature Reuse in Diffusion Style Transfer**<br><sub>Zihan Li, Jiahao Kong, Zhihan Ren et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44455) · [PDF](https://arxiv.org/pdf/2612.44455) · [Code](https://github.com/zli147783/C-2Style) |
 | 2026-12-27 | **CacheAdapter: Accelerating Diffusion Transformers via Step-Level Feature Distillation**<br><sub>Fengyuan Sun, Hui Chen, Ao Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43732) · [PDF](https://arxiv.org/pdf/2612.43732) |

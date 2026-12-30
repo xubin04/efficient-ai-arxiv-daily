@@ -4,10 +4,14 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-454 papers · newest submission first
+458 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-29 | **SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs**<br><sub>Wei Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.46551) · [PDF](https://arxiv.org/pdf/2612.46551) |
+| 2026-12-29 | **Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models**<br><sub>Xinpei Gao</sub> | [arXiv](https://arxiv.org/abs/2612.46404) · [PDF](https://arxiv.org/pdf/2612.46404) |
+| 2026-12-28 | **Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation**<br><sub>Haopeng Li, Jingyu Xin, Jincheng Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45446) · [PDF](https://arxiv.org/pdf/2612.45446) |
+| 2026-12-28 | **OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents**<br><sub>Yixiang Zhu, Chenxi Xu, Jiangtao Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45239) · [PDF](https://arxiv.org/pdf/2612.45239) · [Code](https://github.com/boss-server-ops/OmniRUA) |
 | 2026-12-28 | **When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling**<br><sub>Jiahao Yuan, Ziyang Wang, Chunhang Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44885) · [PDF](https://arxiv.org/pdf/2612.44885) |
 | 2026-12-28 | **Beyond Bitwise Consistency: Sparse Activation Replay for Heterogeneous LLM Training**<br><sub>Yan Bai, Lingrui Mei, Simiao Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.44577) · [PDF](https://arxiv.org/pdf/2612.44577) |
 | 2026-12-27 | **You Cannot Distill What You Cannot See: Fast Pre-LLM Visual Token Routing for Multimodal LLMs**<br><sub>Xinqing Li, Shuhao Kang, Tianzhi Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43259) · [PDF](https://arxiv.org/pdf/2612.43259) |

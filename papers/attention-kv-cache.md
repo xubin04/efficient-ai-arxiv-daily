@@ -4,10 +4,16 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-550 papers · newest submission first
+556 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-29 | **BlockFit: Fitting Block Summaries for Sparse Video Attention**<br><sub>Runzhou Jiang, Sheng Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.46412) · [PDF](https://arxiv.org/pdf/2612.46412) |
+| 2026-12-29 | **Classifying Heads by Stability over Long Rollouts: Training-Free Sparse Attention for Autoregressive Video Diffusion**<br><sub>Yihan Guo, Xin Liu, Yanqing Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46189) · [PDF](https://arxiv.org/pdf/2612.46189) · [Code](https://github.com/amap-cvlab/RiffAttention) |
+| 2026-12-29 | **MemGist: Towards Autonomous Hybrid Memory for Large Language Models**<br><sub>Kaining Liu, Wuqiang Zheng, Xiang Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45943) · [PDF](https://arxiv.org/pdf/2612.45943) |
+| 2026-12-28 | **CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference**<br><sub>Cunyang Wei, Prajwal Singhania, Abhinav Bhatele et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45583) · [PDF](https://arxiv.org/pdf/2612.45583) |
+| 2026-12-28 | **BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression**<br><sub>Hyunjin Yi, Oteo Mamo, Olga Kogiou et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45573) · [PDF](https://arxiv.org/pdf/2612.45573) |
+| 2026-12-28 | **Model-Specific Selection of Key and Value Codebooks for 2-Bit KV-Cache Quantization**<br><sub>Meng Xie</sub> | [arXiv](https://arxiv.org/abs/2612.45999) · [PDF](https://arxiv.org/pdf/2612.45999) |
 | 2026-12-28 | **Learn from Your Better Self: On-Policy Recovery for Sparse Language Models**<br><sub>Zhiyi Hong, Yi Yang, Quantong Qiu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45180) · [PDF](https://arxiv.org/pdf/2612.45180) · [Code](https://github.com/ACEEE-1222/sparseOPD) |
 | 2026-12-28 | **Thrashing in the KV Cache: Load Control for Multi-Agent LLM Serving**<br><sub>Reza Sajjadinasab, Xiteng Yao, Martin Herbordt</sub> | [arXiv](https://arxiv.org/abs/2612.45137) · [PDF](https://arxiv.org/pdf/2612.45137) |
 | 2026-12-28 | **Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents**<br><sub>Arya Raeesi, Isak Olav Sjøberg, Einar Nævdal</sub> | [arXiv](https://arxiv.org/abs/2612.44916) · [PDF](https://arxiv.org/pdf/2612.44916) |

@@ -4,10 +4,17 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-310 papers · newest submission first
+317 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-29 | **Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding**<br><sub>Jikai Wang, Mingliang Zhang, Haolin Chu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.47059) · [PDF](https://arxiv.org/pdf/2612.47059) |
+| 2026-12-29 | **Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective**<br><sub>Yexiang Liu, Jie Cao, Zekun Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46804) · [PDF](https://arxiv.org/pdf/2612.46804) |
+| 2026-12-29 | **AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs**<br><sub>Jiujiu Chen, Yazheng Liu, Sihong Xie et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46789) · [PDF](https://arxiv.org/pdf/2612.46789) |
+| 2026-12-29 | **When Mismatches Overlap: Concurrent Verification for Speculative Decoding**<br><sub>Zhenzhen Shen, Xiang Li, Lili Niu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46503) · [PDF](https://arxiv.org/pdf/2612.46503) |
+| 2026-12-29 | **CASS: Critical-Path-Aware Scheduling for Self-Speculative Decoding in Looped Language Models**<br><sub>Xinpei Gao</sub> | [arXiv](https://arxiv.org/abs/2612.46493) · [PDF](https://arxiv.org/pdf/2612.46493) |
+| 2026-12-29 | **Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation**<br><sub>Lihao Zhuang, Wei Chen, Delu Zeng</sub> | [arXiv](https://arxiv.org/abs/2612.46268) · [PDF](https://arxiv.org/pdf/2612.46268) |
+| 2026-12-29 | **LAM++: Enhanced LocateAnything via High-Resolution Post-Training and Geometry-Aware Speculative Decoding**<br><sub>Xinyu Wei, Shihao Wang, Zhiyuan Qi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46036) · [PDF](https://arxiv.org/pdf/2612.46036) · [Code](https://github.com/PolyU-VCLab/LAMpp) |
 | 2026-12-28 | **SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search**<br><sub>Mahir Labib Dihan, Mohammed Eunus Ali, Md Rizwan Parvez</sub> | [arXiv](https://arxiv.org/abs/2612.44936) · [PDF](https://arxiv.org/pdf/2612.44936) |
 | 2026-12-28 | **When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling**<br><sub>Jiahao Yuan, Ziyang Wang, Chunhang Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44885) · [PDF](https://arxiv.org/pdf/2612.44885) |
 | 2026-12-28 | **LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex**<br><sub>Haoxing Chen, Kun Chen, Xueyi Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44721) · [PDF](https://arxiv.org/pdf/2612.44721) |

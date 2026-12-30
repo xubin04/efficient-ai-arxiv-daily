@@ -4,10 +4,17 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-913 papers · newest submission first
+920 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-29 | **Towards Efficient Consistency Models via Variance-Reduced Distillation**<br><sub>Useok Choi, Seungjoon Lee, MyeongAh Cho</sub> | [arXiv](https://arxiv.org/abs/2612.47028) · [PDF](https://arxiv.org/pdf/2612.47028) · [Code](https://github.com/useok-choi/variance-reduced-cl) |
+| 2026-12-29 | **One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization**<br><sub>Adel Zakirov</sub> | [arXiv](https://arxiv.org/abs/2612.46793) · [PDF](https://arxiv.org/pdf/2612.46793) · [Code](https://github.com/AdelZakirov/ColorMF) |
+| 2026-12-29 | **Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation**<br><sub>Yecheng Wu, Song Han, Han Cai</sub> | [arXiv](https://arxiv.org/abs/2612.46155) · [PDF](https://arxiv.org/pdf/2612.46155) · [Code](https://github.com/jet-ai-projects/Lightning-Vision) |
+| 2026-12-29 | **Baram Technical Report: Real-Time Audio-Driven Talking-Avatar Video Generation**<br><sub>Geonsu Lee, Hyuk-Gi Lee, Junseo Park et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46015) · [PDF](https://arxiv.org/pdf/2612.46015) |
+| 2026-12-28 | **OrderAlign: What Does Reasoning Distillation Actually Transfer in No-Reference Image Quality Assessment?**<br><sub>Yu Zhang, Fangchuan Wang, Hongtian Zhao</sub> | [arXiv](https://arxiv.org/abs/2612.45554) · [PDF](https://arxiv.org/pdf/2612.45554) |
+| 2026-12-28 | **YiMu: Direct Your Avatar in Real Time with Versatile Control**<br><sub>Yanghao Wang, Hongrui Wang, Dong Liang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45409) · [PDF](https://arxiv.org/pdf/2612.45409) |
+| 2026-12-28 | **GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction**<br><sub>Dianyi Wang, Leheyi De, Shu Yao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45408) · [PDF](https://arxiv.org/pdf/2612.45408) |
 | 2026-12-28 | **Learn from Your Better Self: On-Policy Recovery for Sparse Language Models**<br><sub>Zhiyi Hong, Yi Yang, Quantong Qiu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45180) · [PDF](https://arxiv.org/pdf/2612.45180) · [Code](https://github.com/ACEEE-1222/sparseOPD) |
 | 2026-12-28 | **GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents**<br><sub>Jianlei Chang, Weiyu Guo, Xiangyu Xu</sub> | [arXiv](https://arxiv.org/abs/2612.44628) · [PDF](https://arxiv.org/pdf/2612.44628) |
 | 2026-12-28 | **InvFace: Privacy-Preserving Face Recognition using Identity-Distilling Inversion**<br><sub>Yichun Zhou, Yuxi Mi, Jianqing Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44538) · [PDF](https://arxiv.org/pdf/2612.44538) |

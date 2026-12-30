@@ -4,10 +4,17 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-590 papers · newest submission first
+597 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-29 | **Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models**<br><sub>Zhixu Du, Yuhan Cheng, Hancheng Ye et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46794) · [PDF](https://arxiv.org/pdf/2612.46794) |
+| 2026-12-29 | **Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation**<br><sub>Lihao Zhuang, Wei Chen, Delu Zeng</sub> | [arXiv](https://arxiv.org/abs/2612.46268) · [PDF](https://arxiv.org/pdf/2612.46268) |
+| 2026-12-29 | **Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving**<br><sub>Seungjae Lim, Sukmin Cho, Sumin Lee et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46239) · [PDF](https://arxiv.org/pdf/2612.46239) |
+| 2026-12-28 | **Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay**<br><sub>You-Liang Huang, Yi Pan, Cheng Tan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45611) · [PDF](https://arxiv.org/pdf/2612.45611) |
+| 2026-12-28 | **Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources**<br><sub>Helya Hosseini, Sanjali Yadav, Bahar Asgari</sub> | [arXiv](https://arxiv.org/abs/2612.45601) · [PDF](https://arxiv.org/pdf/2612.45601) |
+| 2026-12-28 | **CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference**<br><sub>Cunyang Wei, Prajwal Singhania, Abhinav Bhatele et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45583) · [PDF](https://arxiv.org/pdf/2612.45583) |
+| 2026-12-28 | **FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines**<br><sub>Yifei Wu, Luping Wang, Jiyu Luo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45300) · [PDF](https://arxiv.org/pdf/2612.45300) |
 | 2026-12-28 | **Thrashing in the KV Cache: Load Control for Multi-Agent LLM Serving**<br><sub>Reza Sajjadinasab, Xiteng Yao, Martin Herbordt</sub> | [arXiv](https://arxiv.org/abs/2612.45137) · [PDF](https://arxiv.org/pdf/2612.45137) |
 | 2026-12-28 | **Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents**<br><sub>Arya Raeesi, Isak Olav Sjøberg, Einar Nævdal</sub> | [arXiv](https://arxiv.org/abs/2612.44916) · [PDF](https://arxiv.org/pdf/2612.44916) |
 | 2026-12-28 | **Efficient Serving of LLM Agents on MoE Models**<br><sub>Jungwoo Kim, Mirian Hipolito Garcia, Daniel Madrigal Diaz et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44757) · [PDF](https://arxiv.org/pdf/2612.44757) |

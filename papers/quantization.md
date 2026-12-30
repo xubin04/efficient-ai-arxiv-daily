@@ -4,10 +4,21 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-467 papers · newest submission first
+478 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-29 | **Non-Orthogonal Binary Hypercube Quantization for Discrete Visual Tokenization**<br><sub>Wenxin Li, Anzhe Jiang, Qi Gao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46560) · [PDF](https://arxiv.org/pdf/2612.46560) |
+| 2026-12-29 | **SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs**<br><sub>Wei Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.46551) · [PDF](https://arxiv.org/pdf/2612.46551) |
+| 2026-12-29 | **Tandem: A Unified-Memory Dual-Engine Inference System for MiniMax-H3-Image on AMD Ryzen AI MAX+ 395**<br><sub>Di Hu, Yige Xue, Xinwei Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46549) · [PDF](https://arxiv.org/pdf/2612.46549) |
+| 2026-12-29 | **BlockFit: Fitting Block Summaries for Sparse Video Attention**<br><sub>Runzhou Jiang, Sheng Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.46412) · [PDF](https://arxiv.org/pdf/2612.46412) |
+| 2026-12-29 | **DiTQ: Timestep-Aware Rotation-Efficient Diffusion Transformers Quantization**<br><sub>Guanru Wang, Yuan Gao, Weizhong Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46383) · [PDF](https://arxiv.org/pdf/2612.46383) |
+| 2026-12-29 | **TetraBack: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training**<br><sub>Yuxiang Chen, Pengle Zhang, Weiyu Huang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45839) · [PDF](https://arxiv.org/pdf/2612.45839) |
+| 2026-12-28 | **CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference**<br><sub>Cunyang Wei, Prajwal Singhania, Abhinav Bhatele et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45583) · [PDF](https://arxiv.org/pdf/2612.45583) |
+| 2026-12-28 | **Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation**<br><sub>Haopeng Li, Jingyu Xin, Jincheng Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45446) · [PDF](https://arxiv.org/pdf/2612.45446) |
+| 2026-12-28 | **YiMu: Direct Your Avatar in Real Time with Versatile Control**<br><sub>Yanghao Wang, Hongrui Wang, Dong Liang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45409) · [PDF](https://arxiv.org/pdf/2612.45409) |
+| 2026-12-28 | **Model-Specific Selection of Key and Value Codebooks for 2-Bit KV-Cache Quantization**<br><sub>Meng Xie</sub> | [arXiv](https://arxiv.org/abs/2612.45999) · [PDF](https://arxiv.org/pdf/2612.45999) |
+| 2026-12-28 | **Extracting a Bit More from Microscaling Formats**<br><sub>Ian Colbert, Ryan Swann, Vage Egiazarian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45276) · [PDF](https://arxiv.org/pdf/2612.45276) |
 | 2026-12-28 | **QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution**<br><sub>Haiyang Xiao, Weiqing Li, Guohua Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44586) · [PDF](https://arxiv.org/pdf/2612.44586) |
 | 2026-12-28 | **QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference**<br><sub>Seong Hoon Seo, Donghyun Lee, Geonha Lee et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44512) · [PDF](https://arxiv.org/pdf/2612.44512) |
 | 2026-12-27 | **Restoring Weather-Degraded and Compressed Images via DCT-Aligned Diffusion and Spectral Quantization**<br><sub>Wenxuan Fang, Chao Wang, Ziqi Gu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43264) · [PDF](https://arxiv.org/pdf/2612.43264) |

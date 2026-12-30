@@ -4,10 +4,19 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-472 papers · newest submission first
+481 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-29 | **One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization**<br><sub>Adel Zakirov</sub> | [arXiv](https://arxiv.org/abs/2612.46793) · [PDF](https://arxiv.org/pdf/2612.46793) · [Code](https://github.com/AdelZakirov/ColorMF) |
+| 2026-12-29 | **Tandem: A Unified-Memory Dual-Engine Inference System for MiniMax-H3-Image on AMD Ryzen AI MAX+ 395**<br><sub>Di Hu, Yige Xue, Xinwei Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46549) · [PDF](https://arxiv.org/pdf/2612.46549) |
+| 2026-12-29 | **BlockFit: Fitting Block Summaries for Sparse Video Attention**<br><sub>Runzhou Jiang, Sheng Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.46412) · [PDF](https://arxiv.org/pdf/2612.46412) |
+| 2026-12-29 | **DiTQ: Timestep-Aware Rotation-Efficient Diffusion Transformers Quantization**<br><sub>Guanru Wang, Yuan Gao, Weizhong Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46383) · [PDF](https://arxiv.org/pdf/2612.46383) |
+| 2026-12-29 | **DCA$^{2}$: $\underline{D}$irection-$\underline{C}$orrected $\underline{A}$daptive $\underline{Ca}$che Reuse for Efficient Multimodal Diffusion Inference**<br><sub>Morunliu Yang, Xiaoyang Weng, Yanyan Lu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46222) · [PDF](https://arxiv.org/pdf/2612.46222) |
+| 2026-12-29 | **Classifying Heads by Stability over Long Rollouts: Training-Free Sparse Attention for Autoregressive Video Diffusion**<br><sub>Yihan Guo, Xin Liu, Yanqing Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46189) · [PDF](https://arxiv.org/pdf/2612.46189) · [Code](https://github.com/amap-cvlab/RiffAttention) |
+| 2026-12-29 | **Baram Technical Report: Real-Time Audio-Driven Talking-Avatar Video Generation**<br><sub>Geonsu Lee, Hyuk-Gi Lee, Junseo Park et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46015) · [PDF](https://arxiv.org/pdf/2612.46015) |
+| 2026-12-28 | **Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation**<br><sub>Haopeng Li, Jingyu Xin, Jincheng Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45446) · [PDF](https://arxiv.org/pdf/2612.45446) |
+| 2026-12-28 | **YiMu: Direct Your Avatar in Real Time with Versatile Control**<br><sub>Yanghao Wang, Hongrui Wang, Dong Liang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45409) · [PDF](https://arxiv.org/pdf/2612.45409) |
 | 2026-12-27 | **Relay Forcing: Real-Time Streaming Video Generation at 1.58 NFE**<br><sub>Yanzuo Lu, Ronglai Zuo, Shuiyang Mao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43772) · [PDF](https://arxiv.org/pdf/2612.43772) · [Code](https://github.com/mvp-ai-lab/Relay-Forcing) |
 | 2026-12-27 | **ReCollage: Self-Supervised Token Collages as Memory for Controllable Video Generation**<br><sub>Wenqi Ouyang, Yifan Zhou, Yuxi Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43692) · [PDF](https://arxiv.org/pdf/2612.43692) |
 | 2026-12-26 | **TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution**<br><sub>Ziyang Mai, Yijun Li, Yifan Gong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43007) · [PDF](https://arxiv.org/pdf/2612.43007) |
