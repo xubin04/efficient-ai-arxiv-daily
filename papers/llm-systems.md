@@ -4,10 +4,22 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-597 papers · newest submission first
+609 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-30 | **Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System**<br><sub>Jinwoo Park, Hyunjoon Cho, Eunjin Baek et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48596) · [PDF](https://arxiv.org/pdf/2612.48596) |
+| 2026-12-30 | **MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference**<br><sub>Woojin Hyun, Yongwoo Lee, Sangjin Kim</sub> | [arXiv](https://arxiv.org/abs/2612.48579) · [PDF](https://arxiv.org/pdf/2612.48579) · [Code](https://github.com/artvill040807-ux/MambaMolt_Code) |
+| 2026-12-30 | **From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency**<br><sub>Zida Liang, Shuhang Chen, Wencai Ye et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48404) · [PDF](https://arxiv.org/pdf/2612.48404) · [Code](https://github.com/Greek-Guardian/KADllm) |
+| 2026-12-30 | **AgentSession: A Session Protocol for Low-Overhead LLM Agent Serving**<br><sub>Di Hu, Yige Xue, Shan Yang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48137) · [PDF](https://arxiv.org/pdf/2612.48137) |
+| 2026-12-30 | **Reasoning-Privileged Answer-First Tuning: Zero-Decode Language Models for Efficient Decision Tasks**<br><sub>Longchao Da, Yuying Wang, Peiyang Hong et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48121) · [PDF](https://arxiv.org/pdf/2612.48121) |
+| 2026-12-30 | **WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention**<br><sub>Hung-Wei Lai, Chih-Chung Hsu</sub> | [arXiv](https://arxiv.org/abs/2612.48034) · [PDF](https://arxiv.org/pdf/2612.48034) |
+| 2026-12-30 | **Closed-Loop Routing and Reuse-Value KV Cache Management for Disaggregated Agentic LLM Serving**<br><sub>Chaofan Ling</sub> | [arXiv](https://arxiv.org/abs/2612.48021) · [PDF](https://arxiv.org/pdf/2612.48021) |
+| 2026-12-30 | **GhostCake: Your GPU Doesn&#x27;t Need the Recurrent State**<br><sub>Feiyang Wu, Zhuoran Li, Youwei Zhuo</sub> | [arXiv](https://arxiv.org/abs/2612.47987) · [PDF](https://arxiv.org/pdf/2612.47987) |
+| 2026-12-30 | **GenNova: Compute--State Disaggregation for Efficient LLM Serving**<br><sub>Jingyuan Tian, Shuhao Zhang, Xiaofei Liao</sub> | [arXiv](https://arxiv.org/abs/2612.47964) · [PDF](https://arxiv.org/pdf/2612.47964) |
+| 2026-12-30 | **ReTempo: Deadline-Aware RAG Serving with Shared Retrieval over Evolving Knowledge Bases**<br><sub>Xijiang Shen, Aoli Zhu, Yanbo Tan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.47942) · [PDF](https://arxiv.org/pdf/2612.47942) |
+| 2026-12-30 | **Toward Reliable RAN and Unthrottled LLM Serving for AI-and-RAN**<br><sub>Hwiju Cho, Younghun Go, Joonhyuk Kang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.47705) · [PDF](https://arxiv.org/pdf/2612.47705) |
+| 2026-12-30 | **Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets**<br><sub>Avinash Patnala, Sai Srinivas Somarouthu, Reetu Singh</sub> | [arXiv](https://arxiv.org/abs/2612.47674) · [PDF](https://arxiv.org/pdf/2612.47674) |
 | 2026-12-29 | **Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models**<br><sub>Zhixu Du, Yuhan Cheng, Hancheng Ye et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46794) · [PDF](https://arxiv.org/pdf/2612.46794) |
 | 2026-12-29 | **Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation**<br><sub>Lihao Zhuang, Wei Chen, Delu Zeng</sub> | [arXiv](https://arxiv.org/abs/2612.46268) · [PDF](https://arxiv.org/pdf/2612.46268) |
 | 2026-12-29 | **Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving**<br><sub>Seungjae Lim, Sukmin Cho, Sumin Lee et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46239) · [PDF](https://arxiv.org/pdf/2612.46239) |

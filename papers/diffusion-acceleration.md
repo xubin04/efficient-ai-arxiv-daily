@@ -4,10 +4,13 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=diffusion-acceleration)
 
-254 papers · newest submission first
+257 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-30 | **Cache Once, Adapt Loops in Looped Diffusion Language Models**<br><sub>Qi Lu, Wenrui Zhu, Yiran Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48709) · [PDF](https://arxiv.org/pdf/2612.48709) · [Code](https://github.com/CodeFernVoyager/COAL) |
+| 2026-12-30 | **JOEP: Joint Observation-Extrapolation Planning for Diffusion Caching**<br><sub>Yixin Wang, Wenjie Chen, Dewei Zuo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48391) · [PDF](https://arxiv.org/pdf/2612.48391) |
+| 2026-12-30 | **Prune in Token Space, Recover in Logit Space: Residual Visual Compression for Efficient Diffusion VLMs**<br><sub>Xiang Xia, Donglai Li, Cheng Yan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48193) · [PDF](https://arxiv.org/pdf/2612.48193) |
 | 2026-12-29 | **Diffusion Caching with Direct Displacement Calibration**<br><sub>Mingyu Liang, Dingkun Xu</sub> | [arXiv](https://arxiv.org/abs/2612.46935) · [PDF](https://arxiv.org/pdf/2612.46935) |
 | 2026-12-29 | **DCA$^{2}$: $\underline{D}$irection-$\underline{C}$orrected $\underline{A}$daptive $\underline{Ca}$che Reuse for Efficient Multimodal Diffusion Inference**<br><sub>Morunliu Yang, Xiaoyang Weng, Yanyan Lu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46222) · [PDF](https://arxiv.org/pdf/2612.46222) |
 | 2026-12-29 | **Classifying Heads by Stability over Long Rollouts: Training-Free Sparse Attention for Autoregressive Video Diffusion**<br><sub>Yihan Guo, Xin Liu, Yanqing Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46189) · [PDF](https://arxiv.org/pdf/2612.46189) · [Code](https://github.com/amap-cvlab/RiffAttention) |

@@ -4,10 +4,19 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-478 papers · newest submission first
+488 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-30 | **ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation**<br><sub>Minghe Li, Yang Sui, Xiao Jin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48955) · [PDF](https://arxiv.org/pdf/2612.48955) |
+| 2026-12-30 | **Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory**<br><sub>Konstantinos Sarantinos, Gregory Sarantinos</sub> | [arXiv](https://arxiv.org/abs/2612.48768) · [PDF](https://arxiv.org/pdf/2612.48768) |
+| 2026-12-30 | **GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs**<br><sub>Chi Liu, Xin Chen, Yuchuan Weng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48743) · [PDF](https://arxiv.org/pdf/2612.48743) · [Code](https://github.com/chi2liu/gguflash) |
+| 2026-12-30 | **MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference**<br><sub>Woojin Hyun, Yongwoo Lee, Sangjin Kim</sub> | [arXiv](https://arxiv.org/abs/2612.48579) · [PDF](https://arxiv.org/pdf/2612.48579) · [Code](https://github.com/artvill040807-ux/MambaMolt_Code) |
+| 2026-12-30 | **SLA-IF: Low-Precision Sparse-Linear Attention for Video Generation**<br><sub>Debo Shi, Hongyu Yang, Hailong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48284) · [PDF](https://arxiv.org/pdf/2612.48284) |
+| 2026-12-30 | **Not Every Loop Needs Every Bit: Adaptive Low-Bit Reuse for Looped Language Models**<br><sub>Xiangyang Yin, Xingyu Liu, Yulu An</sub> | [arXiv](https://arxiv.org/abs/2612.48228) · [PDF](https://arxiv.org/pdf/2612.48228) |
+| 2026-12-30 | **The Precision Trap in Continual Low-Precision Adaptation**<br><sub>Igor Svoboda</sub> | [arXiv](https://arxiv.org/abs/2612.48059) · [PDF](https://arxiv.org/pdf/2612.48059) · [Code](https://github.com/i-svoboda/precision-trap) |
+| 2026-12-30 | **WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention**<br><sub>Hung-Wei Lai, Chih-Chung Hsu</sub> | [arXiv](https://arxiv.org/abs/2612.48034) · [PDF](https://arxiv.org/pdf/2612.48034) |
+| 2026-12-30 | **Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets**<br><sub>Avinash Patnala, Sai Srinivas Somarouthu, Reetu Singh</sub> | [arXiv](https://arxiv.org/abs/2612.47674) · [PDF](https://arxiv.org/pdf/2612.47674) |
 | 2026-12-29 | **Non-Orthogonal Binary Hypercube Quantization for Discrete Visual Tokenization**<br><sub>Wenxin Li, Anzhe Jiang, Qi Gao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46560) · [PDF](https://arxiv.org/pdf/2612.46560) |
 | 2026-12-29 | **SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs**<br><sub>Wei Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.46551) · [PDF](https://arxiv.org/pdf/2612.46551) |
 | 2026-12-29 | **Tandem: A Unified-Memory Dual-Engine Inference System for MiniMax-H3-Image on AMD Ryzen AI MAX+ 395**<br><sub>Di Hu, Yige Xue, Xinwei Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46549) · [PDF](https://arxiv.org/pdf/2612.46549) |
@@ -21,6 +30,7 @@
 | 2026-12-28 | **Extracting a Bit More from Microscaling Formats**<br><sub>Ian Colbert, Ryan Swann, Vage Egiazarian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45276) · [PDF](https://arxiv.org/pdf/2612.45276) |
 | 2026-12-28 | **QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution**<br><sub>Haiyang Xiao, Weiqing Li, Guohua Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44586) · [PDF](https://arxiv.org/pdf/2612.44586) |
 | 2026-12-28 | **QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference**<br><sub>Seong Hoon Seo, Donghyun Lee, Geonha Lee et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44512) · [PDF](https://arxiv.org/pdf/2612.44512) |
+| 2026-12-27 | **Win the Whole, Not Every Individual: Efficient Compression of a Multi-Agent System**<br><sub>Wenxi Gan, Fan Gao, Cong Cao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.47318) · [PDF](https://arxiv.org/pdf/2612.47318) · [Code](https://github.com/WenxiGan/CAMP) |
 | 2026-12-27 | **Restoring Weather-Degraded and Compressed Images via DCT-Aligned Diffusion and Spectral Quantization**<br><sub>Wenxuan Fang, Chao Wang, Ziqi Gu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.43264) · [PDF](https://arxiv.org/pdf/2612.43264) |
 | 2026-12-27 | **Bits Are Cheap, Dimensions Are Not: Compression Hurts Language Models by Erasing Their Own Signal**<br><sub>Yingwei Song, Kelly Peng, Huanrui Yang</sub> | [arXiv](https://arxiv.org/abs/2612.43177) · [PDF](https://arxiv.org/pdf/2612.43177) |
 | 2026-12-26 | **Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss**<br><sub>Muhammad Imran, Tayyab Rasheed, Carlos Gómez-Rodríguez</sub> | [arXiv](https://arxiv.org/abs/2612.43014) · [PDF](https://arxiv.org/pdf/2612.43014) |

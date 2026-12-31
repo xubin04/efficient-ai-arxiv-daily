@@ -4,10 +4,22 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-920 papers · newest submission first
+932 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-30 | **Judge the Image, Not the Words: Label-Free Self-Distillation against Text Bias in VLM Quality Judges**<br><sub>Zhuangzi Li, Shilv Cai, Haihong Xiao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.49023) · [PDF](https://arxiv.org/pdf/2612.49023) |
+| 2026-12-30 | **FlashIn: Fast and Accurate Image Inversion for Real-time Image Editing**<br><sub>Guangzhi Wang</sub> | [arXiv](https://arxiv.org/abs/2612.48538) · [PDF](https://arxiv.org/pdf/2612.48538) |
+| 2026-12-30 | **FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation**<br><sub>Zeeshan Khan, Xin Yu, Shizhe Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48368) · [PDF](https://arxiv.org/pdf/2612.48368) |
+| 2026-12-30 | **Learning from Failures: Verified Edit Distillation for Diffusion Language Models**<br><sub>Sungho Bae, Hyunwoo Park</sub> | [arXiv](https://arxiv.org/abs/2612.48324) · [PDF](https://arxiv.org/pdf/2612.48324) · [Code](https://github.com/oy6uns/vedi) |
+| 2026-12-30 | **Unified video compression for human and machine vision**<br><sub>Ruoke Yan, Yixin Gao, Fangqiu Yi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48144) · [PDF](https://arxiv.org/pdf/2612.48144) |
+| 2026-12-30 | **Micro-Dynamic Diffusion: Learning 4D Micro-Expression Dynamics via One-Step Conditional Denoising**<br><sub>Jialiang Sun, Jinsheng Wei, Haoyu Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48139) · [PDF](https://arxiv.org/pdf/2612.48139) |
+| 2026-12-30 | **Benchmarking and Distilling an LLM-Built 10-K Knowledge Graph**<br><sub>Andrii Shatokhin</sub> | [arXiv](https://arxiv.org/abs/2612.48022) · [PDF](https://arxiv.org/pdf/2612.48022) |
+| 2026-12-30 | **Learning from Reflection: On-Policy Self-Distillation for Text-to-Image Generation**<br><sub>Jiayang Sun, Huaibo Huang, Pin Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.47972) · [PDF](https://arxiv.org/pdf/2612.47972) |
+| 2026-12-30 | **ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction**<br><sub>Jinwoo Jung, DongHoon Lim, Joon-Hyuk Chang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.47778) · [PDF](https://arxiv.org/pdf/2612.47778) · [Code](https://github.com/jinwoo0302/ENCORE) |
+| 2026-12-30 | **DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation**<br><sub>Xulu Zhang, Yuanhang Li, Taiheng Zhang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.47762) · [PDF](https://arxiv.org/pdf/2612.47762) |
+| 2026-12-30 | **Distilling vision-language models into satellite classifiers without expert labels as training targets**<br><sub>Bertrand Rouet-Leduc, Claudia Hulbert</sub> | [arXiv](https://arxiv.org/abs/2612.47679) · [PDF](https://arxiv.org/pdf/2612.47679) |
+| 2026-12-29 | **ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights**<br><sub>Jay Desai, Srinivasan H. Sengamedu</sub> | [arXiv](https://arxiv.org/abs/2612.47363) · [PDF](https://arxiv.org/pdf/2612.47363) |
 | 2026-12-29 | **Towards Efficient Consistency Models via Variance-Reduced Distillation**<br><sub>Useok Choi, Seungjoon Lee, MyeongAh Cho</sub> | [arXiv](https://arxiv.org/abs/2612.47028) · [PDF](https://arxiv.org/pdf/2612.47028) · [Code](https://github.com/useok-choi/variance-reduced-cl) |
 | 2026-12-29 | **One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization**<br><sub>Adel Zakirov</sub> | [arXiv](https://arxiv.org/abs/2612.46793) · [PDF](https://arxiv.org/pdf/2612.46793) · [Code](https://github.com/AdelZakirov/ColorMF) |
 | 2026-12-29 | **Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation**<br><sub>Yecheng Wu, Song Han, Han Cai</sub> | [arXiv](https://arxiv.org/abs/2612.46155) · [PDF](https://arxiv.org/pdf/2612.46155) · [Code](https://github.com/jet-ai-projects/Lightning-Vision) |
@@ -17,7 +29,7 @@
 | 2026-12-28 | **GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction**<br><sub>Dianyi Wang, Leheyi De, Shu Yao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45408) · [PDF](https://arxiv.org/pdf/2612.45408) |
 | 2026-12-28 | **Learn from Your Better Self: On-Policy Recovery for Sparse Language Models**<br><sub>Zhiyi Hong, Yi Yang, Quantong Qiu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45180) · [PDF](https://arxiv.org/pdf/2612.45180) · [Code](https://github.com/ACEEE-1222/sparseOPD) |
 | 2026-12-28 | **GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents**<br><sub>Jianlei Chang, Weiyu Guo, Xiangyu Xu</sub> | [arXiv](https://arxiv.org/abs/2612.44628) · [PDF](https://arxiv.org/pdf/2612.44628) |
-| 2026-12-28 | **InvFace: Privacy-Preserving Face Recognition using Identity-Distilling Inversion**<br><sub>Yichun Zhou, Yuxi Mi, Jianqing Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44538) · [PDF](https://arxiv.org/pdf/2612.44538) |
+| 2026-12-28 | **InvFace: Privacy-Preserving Face Recognition Using Identity-Distilling Inversion**<br><sub>Yichun Zhou, Yuxi Mi, Jianqing Xu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44538) · [PDF](https://arxiv.org/pdf/2612.44538) |
 | 2026-12-28 | **Where Cross-Modal Reasoning Distillation Hurts, and How to Undo It**<br><sub>Xin Ren, Jun Huang, Yanlang Zheng</sub> | [arXiv](https://arxiv.org/abs/2612.44510) · [PDF](https://arxiv.org/pdf/2612.44510) |
 | 2026-12-28 | **d3LLM-v2: Ultra-Fast Agentic Diffusion LLM via Reward Gating and Online Distillation**<br><sub>Yu-Yang Qian, Yan-Yu Long, Lanxiang Hu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.44293) · [PDF](https://arxiv.org/pdf/2612.44293) |
 | 2026-12-27 | **Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents**<br><sub>Emmanuel A. Olowe, Danial Chitnis</sub> | [arXiv](https://arxiv.org/abs/2612.44020) · [PDF](https://arxiv.org/pdf/2612.44020) |

@@ -4,10 +4,15 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-481 papers · newest submission first
+486 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-30 | **ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation**<br><sub>Minghe Li, Yang Sui, Xiao Jin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48955) · [PDF](https://arxiv.org/pdf/2612.48955) |
+| 2026-12-30 | **FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation**<br><sub>Zeeshan Khan, Xin Yu, Shizhe Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48368) · [PDF](https://arxiv.org/pdf/2612.48368) |
+| 2026-12-30 | **SLA-IF: Low-Precision Sparse-Linear Attention for Video Generation**<br><sub>Debo Shi, Hongyu Yang, Hailong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48284) · [PDF](https://arxiv.org/pdf/2612.48284) |
+| 2026-12-30 | **DriveROM: Controllable Autoregressive Driving Video Generation with Read-Only Memory**<br><sub>Jiaxin Wei, Jiancheng Wang, Xiong Wei et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48156) · [PDF](https://arxiv.org/pdf/2612.48156) · [Code](https://github.com/ZYT-AIM/DriveROM) |
+| 2026-12-30 | **Learning from Reflection: On-Policy Self-Distillation for Text-to-Image Generation**<br><sub>Jiayang Sun, Huaibo Huang, Pin Wang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.47972) · [PDF](https://arxiv.org/pdf/2612.47972) |
 | 2026-12-29 | **One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization**<br><sub>Adel Zakirov</sub> | [arXiv](https://arxiv.org/abs/2612.46793) · [PDF](https://arxiv.org/pdf/2612.46793) · [Code](https://github.com/AdelZakirov/ColorMF) |
 | 2026-12-29 | **Tandem: A Unified-Memory Dual-Engine Inference System for MiniMax-H3-Image on AMD Ryzen AI MAX+ 395**<br><sub>Di Hu, Yige Xue, Xinwei Zheng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46549) · [PDF](https://arxiv.org/pdf/2612.46549) |
 | 2026-12-29 | **BlockFit: Fitting Block Summaries for Sparse Video Attention**<br><sub>Runzhou Jiang, Sheng Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.46412) · [PDF](https://arxiv.org/pdf/2612.46412) |

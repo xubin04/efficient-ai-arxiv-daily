@@ -4,10 +4,13 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-317 papers · newest submission first
+320 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-30 | **CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models**<br><sub>Keyi Li, Ziao Xiao, Yufei Ma</sub> | [arXiv](https://arxiv.org/abs/2612.49068) · [PDF](https://arxiv.org/pdf/2612.49068) |
+| 2026-12-30 | **GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs**<br><sub>Chi Liu, Xin Chen, Yuchuan Weng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48743) · [PDF](https://arxiv.org/pdf/2612.48743) · [Code](https://github.com/chi2liu/gguflash) |
+| 2026-12-30 | **Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System**<br><sub>Jinwoo Park, Hyunjoon Cho, Eunjin Baek et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48596) · [PDF](https://arxiv.org/pdf/2612.48596) |
 | 2026-12-29 | **Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding**<br><sub>Jikai Wang, Mingliang Zhang, Haolin Chu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.47059) · [PDF](https://arxiv.org/pdf/2612.47059) |
 | 2026-12-29 | **Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective**<br><sub>Yexiang Liu, Jie Cao, Zekun Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46804) · [PDF](https://arxiv.org/pdf/2612.46804) |
 | 2026-12-29 | **AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs**<br><sub>Jiujiu Chen, Yazheng Liu, Sihong Xie et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46789) · [PDF](https://arxiv.org/pdf/2612.46789) |

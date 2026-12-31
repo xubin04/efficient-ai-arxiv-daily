@@ -4,10 +4,18 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-556 papers · newest submission first
+564 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-30 | **Letting LLMs&#x27; Own Predictions Guide Context Compression through Attention Write Projections**<br><sub>Yong Zhang, Zhuochun Li, Kainan Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48986) · [PDF](https://arxiv.org/pdf/2612.48986) |
+| 2026-12-30 | **ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation**<br><sub>Minghe Li, Yang Sui, Xiao Jin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48955) · [PDF](https://arxiv.org/pdf/2612.48955) |
+| 2026-12-30 | **MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference**<br><sub>Woojin Hyun, Yongwoo Lee, Sangjin Kim</sub> | [arXiv](https://arxiv.org/abs/2612.48579) · [PDF](https://arxiv.org/pdf/2612.48579) · [Code](https://github.com/artvill040807-ux/MambaMolt_Code) |
+| 2026-12-30 | **SLA-IF: Low-Precision Sparse-Linear Attention for Video Generation**<br><sub>Debo Shi, Hongyu Yang, Hailong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48284) · [PDF](https://arxiv.org/pdf/2612.48284) |
+| 2026-12-30 | **DriveROM: Controllable Autoregressive Driving Video Generation with Read-Only Memory**<br><sub>Jiaxin Wei, Jiancheng Wang, Xiong Wei et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48156) · [PDF](https://arxiv.org/pdf/2612.48156) · [Code](https://github.com/ZYT-AIM/DriveROM) |
+| 2026-12-30 | **WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention**<br><sub>Hung-Wei Lai, Chih-Chung Hsu</sub> | [arXiv](https://arxiv.org/abs/2612.48034) · [PDF](https://arxiv.org/pdf/2612.48034) |
+| 2026-12-30 | **Closed-Loop Routing and Reuse-Value KV Cache Management for Disaggregated Agentic LLM Serving**<br><sub>Chaofan Ling</sub> | [arXiv](https://arxiv.org/abs/2612.48021) · [PDF](https://arxiv.org/pdf/2612.48021) |
+| 2026-12-30 | **Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets**<br><sub>Avinash Patnala, Sai Srinivas Somarouthu, Reetu Singh</sub> | [arXiv](https://arxiv.org/abs/2612.47674) · [PDF](https://arxiv.org/pdf/2612.47674) |
 | 2026-12-29 | **BlockFit: Fitting Block Summaries for Sparse Video Attention**<br><sub>Runzhou Jiang, Sheng Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.46412) · [PDF](https://arxiv.org/pdf/2612.46412) |
 | 2026-12-29 | **Classifying Heads by Stability over Long Rollouts: Training-Free Sparse Attention for Autoregressive Video Diffusion**<br><sub>Yihan Guo, Xin Liu, Yanqing Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.46189) · [PDF](https://arxiv.org/pdf/2612.46189) · [Code](https://github.com/amap-cvlab/RiffAttention) |
 | 2026-12-29 | **MemGist: Towards Autonomous Hybrid Memory for Large Language Models**<br><sub>Kaining Liu, Wuqiang Zheng, Xiang Yu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.45943) · [PDF](https://arxiv.org/pdf/2612.45943) |
