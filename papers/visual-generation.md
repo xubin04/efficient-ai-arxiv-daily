@@ -4,10 +4,12 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=visual-generation)
 
-486 papers · newest submission first
+488 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-31 | **Clio: Long Video Generation with Memory Caching**<br><sub>Arshia Izadyari, Alireza Mirrokni, Sadegh Mohammadian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.51179) · [PDF](https://arxiv.org/pdf/2612.51179) |
+| 2026-12-31 | **TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion**<br><sub>Jinjian Zhao, Jiahao Chang, Yushuang Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50274) · [PDF](https://arxiv.org/pdf/2612.50274) |
 | 2026-12-30 | **ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation**<br><sub>Minghe Li, Yang Sui, Xiao Jin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48955) · [PDF](https://arxiv.org/pdf/2612.48955) |
 | 2026-12-30 | **FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation**<br><sub>Zeeshan Khan, Xin Yu, Shizhe Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48368) · [PDF](https://arxiv.org/pdf/2612.48368) |
 | 2026-12-30 | **SLA-IF: Low-Precision Sparse-Linear Attention for Video Generation**<br><sub>Debo Shi, Hongyu Yang, Hailong Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48284) · [PDF](https://arxiv.org/pdf/2612.48284) |

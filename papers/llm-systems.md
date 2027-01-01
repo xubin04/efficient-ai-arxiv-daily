@@ -4,10 +4,16 @@ LLM 推理服务、调度、卸载与分布式系统
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=llm-systems)
 
-609 papers · newest submission first
+615 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-31 | **Share the Cache, Rewrite the State: Early-Exit Prefill for Hybrid Linear-Attention LLMs**<br><sub>Yunjia Xi, Di Yin, Qiang Lin</sub> | [arXiv](https://arxiv.org/abs/2612.50393) · [PDF](https://arxiv.org/pdf/2612.50393) |
+| 2026-12-31 | **Fast Tokens, Slow Agents: Diagnosing and Eliminating Harness Bottlenecks in Visual-Feedback Coding Agents**<br><sub>Xiyang Chen, Enmao Lv, Wei Wei et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50341) · [PDF](https://arxiv.org/pdf/2612.50341) |
+| 2026-12-31 | **Fenjue &amp; Sharinga: Dual-Loop Verifiable Recursive Self-Improvement for Extreme Single-Stream and Multi-Concurrency LLM Serving**<br><sub>Xiyang Chen, Enmao Lv, Wei Wei et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50314) · [PDF](https://arxiv.org/pdf/2612.50314) |
+| 2026-12-31 | **Timetable: Serving LLM Agents with Efficiency Contexts**<br><sub>Yi Chen, Kaiming Wang, Mengze Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.49771) · [PDF](https://arxiv.org/pdf/2612.49771) |
+| 2026-12-31 | **PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving**<br><sub>Tianqi Zhang, Jason Kong, Ryan Baum et al.</sub> | [arXiv](https://arxiv.org/abs/2612.49614) · [PDF](https://arxiv.org/pdf/2612.49614) |
+| 2026-12-31 | **When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection**<br><sub>Rui Peng</sub> | [arXiv](https://arxiv.org/abs/2612.49553) · [PDF](https://arxiv.org/pdf/2612.49553) |
 | 2026-12-30 | **Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System**<br><sub>Jinwoo Park, Hyunjoon Cho, Eunjin Baek et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48596) · [PDF](https://arxiv.org/pdf/2612.48596) |
 | 2026-12-30 | **MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference**<br><sub>Woojin Hyun, Yongwoo Lee, Sangjin Kim</sub> | [arXiv](https://arxiv.org/abs/2612.48579) · [PDF](https://arxiv.org/pdf/2612.48579) · [Code](https://github.com/artvill040807-ux/MambaMolt_Code) |
 | 2026-12-30 | **From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency**<br><sub>Zida Liang, Shuhang Chen, Wencai Ye et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48404) · [PDF](https://arxiv.org/pdf/2612.48404) · [Code](https://github.com/Greek-Guardian/KADllm) |

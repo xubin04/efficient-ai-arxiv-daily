@@ -4,10 +4,14 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=distillation)
 
-932 papers · newest submission first
+936 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-31 | **Fiber-wise Wasserstein Gradient Flow Distillation for One-step Generation with Concept Unlearning**<br><sub>Junseok Ko, Jong-Seok Lee</sub> | [arXiv](https://arxiv.org/abs/2612.49851) · [PDF](https://arxiv.org/pdf/2612.49851) |
+| 2026-12-31 | **Tikhonov Adapters: Backpropagation-Free Adaptation of Large Language Models via Self-Distillation**<br><sub>Yuan Peiwen, Zhu Changsheng, Wang Yuyi</sub> | [arXiv](https://arxiv.org/abs/2612.49813) · [PDF](https://arxiv.org/pdf/2612.49813) |
+| 2026-12-31 | **Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery**<br><sub>Yuanshuo Wang, Xiaolei Hou</sub> | [arXiv](https://arxiv.org/abs/2612.49677) · [PDF](https://arxiv.org/pdf/2612.49677) · [Code](https://github.com/Chosen-David/overthinking-contagion-collapse) |
+| 2026-12-30 | **Verified and Learned State Writing for Few-Step Flow-Map Language Models**<br><sub>Zhiqi Li, Yuchen Zhu, Fred Zhangzhi Peng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.49495) · [PDF](https://arxiv.org/pdf/2612.49495) |
 | 2026-12-30 | **Judge the Image, Not the Words: Label-Free Self-Distillation against Text Bias in VLM Quality Judges**<br><sub>Zhuangzi Li, Shilv Cai, Haihong Xiao et al.</sub> | [arXiv](https://arxiv.org/abs/2612.49023) · [PDF](https://arxiv.org/pdf/2612.49023) |
 | 2026-12-30 | **FlashIn: Fast and Accurate Image Inversion for Real-time Image Editing**<br><sub>Guangzhi Wang</sub> | [arXiv](https://arxiv.org/abs/2612.48538) · [PDF](https://arxiv.org/pdf/2612.48538) |
 | 2026-12-30 | **FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation**<br><sub>Zeeshan Khan, Xin Yu, Shizhe Chen et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48368) · [PDF](https://arxiv.org/pdf/2612.48368) |

@@ -4,10 +4,16 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=attention-kv-cache)
 
-564 papers · newest submission first
+570 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-31 | **Understanding the Principles and Techniques of Efficient LLM Inference**<br><sub>Zhenyu Wang, Shahriar Nirjon</sub> | [arXiv](https://arxiv.org/abs/2612.51084) · [PDF](https://arxiv.org/pdf/2612.51084) |
+| 2026-12-31 | **Share the Cache, Rewrite the State: Early-Exit Prefill for Hybrid Linear-Attention LLMs**<br><sub>Yunjia Xi, Di Yin, Qiang Lin</sub> | [arXiv](https://arxiv.org/abs/2612.50393) · [PDF](https://arxiv.org/pdf/2612.50393) |
+| 2026-12-31 | **EntroMCU: A Hardware-Algorithm Vision for LLM Inference on Microcontrollers**<br><sub>Arnab Sanyal, Sandeep P. Chinchali, Gourav Datta</sub> | [arXiv](https://arxiv.org/abs/2612.50328) · [PDF](https://arxiv.org/pdf/2612.50328) |
+| 2026-12-31 | **From Adjacency to Similarity: Mitigating Periodic Weak Spots in Compressed Sparse Attention Indexers**<br><sub>Zecheng Tang, Peijie Diao, Jiaye Fu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50290) · [PDF](https://arxiv.org/pdf/2612.50290) |
+| 2026-12-31 | **Does Calibration Data Matter for Static Key-Channel Selection in Mixed-Precision KV Cache Quantization?**<br><sub>Yusuf Talha Çetinkaya, Ayse Yilmazer-Metin</sub> | [arXiv](https://arxiv.org/abs/2612.50015) · [PDF](https://arxiv.org/pdf/2612.50015) |
+| 2026-12-31 | **OARS-KV: Output-Aware Ranking with Query-Aware Static Allocation for Mixed-Precision KV Cache Quantization**<br><sub>Yusuf Talha Çetinkaya, Ayse Yilmazer-Metin</sub> | [arXiv](https://arxiv.org/abs/2612.50003) · [PDF](https://arxiv.org/pdf/2612.50003) |
 | 2026-12-30 | **Letting LLMs&#x27; Own Predictions Guide Context Compression through Attention Write Projections**<br><sub>Yong Zhang, Zhuochun Li, Kainan Liu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48986) · [PDF](https://arxiv.org/pdf/2612.48986) |
 | 2026-12-30 | **ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation**<br><sub>Minghe Li, Yang Sui, Xiao Jin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48955) · [PDF](https://arxiv.org/pdf/2612.48955) |
 | 2026-12-30 | **MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference**<br><sub>Woojin Hyun, Yongwoo Lee, Sangjin Kim</sub> | [arXiv](https://arxiv.org/abs/2612.48579) · [PDF](https://arxiv.org/pdf/2612.48579) · [Code](https://github.com/artvill040807-ux/MambaMolt_Code) |

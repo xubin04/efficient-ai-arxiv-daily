@@ -4,10 +4,14 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=decoding-reasoning)
 
-320 papers · newest submission first
+324 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-31 | **Understanding the Principles and Techniques of Efficient LLM Inference**<br><sub>Zhenyu Wang, Shahriar Nirjon</sub> | [arXiv](https://arxiv.org/abs/2612.51084) · [PDF](https://arxiv.org/pdf/2612.51084) |
+| 2026-12-31 | **LoopDive: Cross-Depth Coupling for Speculative Decoding in Looped Transformers**<br><sub>Muhan Xiao, Shijian Li</sub> | [arXiv](https://arxiv.org/abs/2612.50820) · [PDF](https://arxiv.org/pdf/2612.50820) |
+| 2026-12-31 | **DChord: Schema-Aware Speculative Decoding for Structured Generation**<br><sub>Yushan Huang, Yixiao Teng, Yun Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.49951) · [PDF](https://arxiv.org/pdf/2612.49951) |
+| 2026-12-31 | **Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery**<br><sub>Yuanshuo Wang, Xiaolei Hou</sub> | [arXiv](https://arxiv.org/abs/2612.49677) · [PDF](https://arxiv.org/pdf/2612.49677) · [Code](https://github.com/Chosen-David/overthinking-contagion-collapse) |
 | 2026-12-30 | **CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models**<br><sub>Keyi Li, Ziao Xiao, Yufei Ma</sub> | [arXiv](https://arxiv.org/abs/2612.49068) · [PDF](https://arxiv.org/pdf/2612.49068) |
 | 2026-12-30 | **GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs**<br><sub>Chi Liu, Xin Chen, Yuchuan Weng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48743) · [PDF](https://arxiv.org/pdf/2612.48743) · [Code](https://github.com/chi2liu/gguflash) |
 | 2026-12-30 | **Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System**<br><sub>Jinwoo Park, Hyunjoon Cho, Eunjin Baek et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48596) · [PDF](https://arxiv.org/pdf/2612.48596) |

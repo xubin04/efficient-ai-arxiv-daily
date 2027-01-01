@@ -4,10 +4,11 @@ LoRA/PEFT、显存优化与高效训练
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=efficient-training)
 
-327 papers · newest submission first
+328 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-31 | **Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory**<br><sub>Oliver Zahn</sub> | [arXiv](https://arxiv.org/abs/2612.51103) · [PDF](https://arxiv.org/pdf/2612.51103) |
 | 2026-12-30 | **Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions**<br><sub>Anthonio Oladimeji Gabriel, Dimeji Olawuyi, Oloruntoba Ajayi et al.</sub> | [arXiv](https://arxiv.org/abs/2612.49036) · [PDF](https://arxiv.org/pdf/2612.49036) |
 | 2026-12-30 | **Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery**<br><sub>Yuandong Pan</sub> | [arXiv](https://arxiv.org/abs/2612.48949) · [PDF](https://arxiv.org/pdf/2612.48949) |
 | 2026-12-30 | **Listen Deep, Speak Fast: Folding Looped Language Models for Full-Duplex Spoken Dialogue**<br><sub>Shuxin Zhuang, Wenpeng Zhang, Changyi Ma et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48807) · [PDF](https://arxiv.org/pdf/2612.48807) |

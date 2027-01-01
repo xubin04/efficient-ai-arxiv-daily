@@ -4,10 +4,12 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=diffusion-acceleration)
 
-257 papers · newest submission first
+259 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-31 | **Clio: Long Video Generation with Memory Caching**<br><sub>Arshia Izadyari, Alireza Mirrokni, Sadegh Mohammadian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.51179) · [PDF](https://arxiv.org/pdf/2612.51179) |
+| 2026-12-31 | **Decoupling Time and State: Non-Autonomous Semi-Linear Caching for Diffusion and Flow Transformers**<br><sub>Wenjie Chen, Yixin Wang, Wenqi Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50343) · [PDF](https://arxiv.org/pdf/2612.50343) |
 | 2026-12-30 | **Cache Once, Adapt Loops in Looped Diffusion Language Models**<br><sub>Qi Lu, Wenrui Zhu, Yiran Zhu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48709) · [PDF](https://arxiv.org/pdf/2612.48709) · [Code](https://github.com/CodeFernVoyager/COAL) |
 | 2026-12-30 | **JOEP: Joint Observation-Extrapolation Planning for Diffusion Caching**<br><sub>Yixin Wang, Wenjie Chen, Dewei Zuo et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48391) · [PDF](https://arxiv.org/pdf/2612.48391) |
 | 2026-12-30 | **Prune in Token Space, Recover in Logit Space: Residual Visual Compression for Efficient Diffusion VLMs**<br><sub>Xiang Xia, Donglai Li, Cheng Yan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48193) · [PDF](https://arxiv.org/pdf/2612.48193) |

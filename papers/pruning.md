@@ -4,10 +4,14 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=pruning)
 
-460 papers · newest submission first
+464 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-31 | **PURGE: Extreme MoE Pruning via Joint Reconstruction with Functional Token Weighting**<br><sub>Ruslan Berdichevsky, Oded Ovadia, Elad Ben-Zaken et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50731) · [PDF](https://arxiv.org/pdf/2612.50731) |
+| 2026-12-31 | **Share the Cache, Rewrite the State: Early-Exit Prefill for Hybrid Linear-Attention LLMs**<br><sub>Yunjia Xi, Di Yin, Qiang Lin</sub> | [arXiv](https://arxiv.org/abs/2612.50393) · [PDF](https://arxiv.org/pdf/2612.50393) |
+| 2026-12-31 | **Blind Drift: Visual Token Compression Pushes Video-LLMs Toward Answering Without Seeing**<br><sub>Kanghee Lee, JaeHyeong Bae, Seungmin Park et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50011) · [PDF](https://arxiv.org/pdf/2612.50011) |
+| 2026-12-31 | **When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection**<br><sub>Rui Peng</sub> | [arXiv](https://arxiv.org/abs/2612.49553) · [PDF](https://arxiv.org/pdf/2612.49553) |
 | 2026-12-30 | **Prune in Token Space, Recover in Logit Space: Residual Visual Compression for Efficient Diffusion VLMs**<br><sub>Xiang Xia, Donglai Li, Cheng Yan et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48193) · [PDF](https://arxiv.org/pdf/2612.48193) |
 | 2026-12-30 | **ClipForest: Exploiting Anatomical Continuity for Visual Token Compression in 3D Medical Images**<br><sub>Junyu Lu, Yueqin Diao, Hao Lin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.47583) · [PDF](https://arxiv.org/pdf/2612.47583) |
 | 2026-12-29 | **SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs**<br><sub>Wei Zhang</sub> | [arXiv](https://arxiv.org/abs/2612.46551) · [PDF](https://arxiv.org/pdf/2612.46551) |

@@ -4,10 +4,14 @@
 
 [← Home](../README.md) · [Search online](https://xubin04.github.io/efficient-ai-arxiv-daily/?topic=quantization)
 
-488 papers · newest submission first
+492 papers · newest submission first
 
 | Published | Paper & authors | Links |
 |:---|:---|:---|
+| 2026-12-31 | **The Gauge of Low-Precision Fast Matrix Multiplication**<br><sub>Shuxiao Xie, Shuyang Xie, Dezhi Ran et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50850) · [PDF](https://arxiv.org/pdf/2612.50850) |
+| 2026-12-31 | **Does Calibration Data Matter for Static Key-Channel Selection in Mixed-Precision KV Cache Quantization?**<br><sub>Yusuf Talha Çetinkaya, Ayse Yilmazer-Metin</sub> | [arXiv](https://arxiv.org/abs/2612.50015) · [PDF](https://arxiv.org/pdf/2612.50015) |
+| 2026-12-31 | **OARS-KV: Output-Aware Ranking with Query-Aware Static Allocation for Mixed-Precision KV Cache Quantization**<br><sub>Yusuf Talha Çetinkaya, Ayse Yilmazer-Metin</sub> | [arXiv](https://arxiv.org/abs/2612.50003) · [PDF](https://arxiv.org/pdf/2612.50003) |
+| 2026-12-31 | **When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection**<br><sub>Rui Peng</sub> | [arXiv](https://arxiv.org/abs/2612.49553) · [PDF](https://arxiv.org/pdf/2612.49553) |
 | 2026-12-30 | **ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation**<br><sub>Minghe Li, Yang Sui, Xiao Jin et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48955) · [PDF](https://arxiv.org/pdf/2612.48955) |
 | 2026-12-30 | **Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory**<br><sub>Konstantinos Sarantinos, Gregory Sarantinos</sub> | [arXiv](https://arxiv.org/abs/2612.48768) · [PDF](https://arxiv.org/pdf/2612.48768) |
 | 2026-12-30 | **GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs**<br><sub>Chi Liu, Xin Chen, Yuchuan Weng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.48743) · [PDF](https://arxiv.org/pdf/2612.48743) · [Code](https://github.com/chi2liu/gguflash) |
