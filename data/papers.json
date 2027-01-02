@@ -1,52 +1,52 @@
 {
   "schema_version": 1,
-  "last_success_utc": "2027-01-01T08:27:07.223156+00:00",
-  "last_scan_date": "2027-01-01",
+  "last_success_utc": "2027-01-02T07:46:50.115850+00:00",
+  "last_scan_date": "2027-01-02",
   "last_scan_stats": [
     {
       "topic": "quantization",
-      "api_results": 62,
-      "accepted": 38
+      "api_results": 50,
+      "accepted": 33
     },
     {
       "topic": "pruning",
-      "api_results": 42,
-      "accepted": 21
+      "api_results": 34,
+      "accepted": 16
     },
     {
       "topic": "distillation",
-      "api_results": 145,
-      "accepted": 56
+      "api_results": 115,
+      "accepted": 43
     },
     {
       "topic": "efficient-training",
-      "api_results": 50,
-      "accepted": 15
+      "api_results": 39,
+      "accepted": 9
     },
     {
       "topic": "attention-kv-cache",
-      "api_results": 77,
-      "accepted": 49
+      "api_results": 66,
+      "accepted": 39
     },
     {
       "topic": "decoding-reasoning",
-      "api_results": 43,
-      "accepted": 25
+      "api_results": 40,
+      "accepted": 22
     },
     {
       "topic": "llm-systems",
-      "api_results": 118,
-      "accepted": 40
+      "api_results": 101,
+      "accepted": 34
     },
     {
       "topic": "diffusion-acceleration",
-      "api_results": 47,
-      "accepted": 20
+      "api_results": 41,
+      "accepted": 16
     },
     {
       "topic": "visual-generation",
-      "api_results": 67,
-      "accepted": 31
+      "api_results": 50,
+      "accepted": 22
     }
   ],
   "papers": [

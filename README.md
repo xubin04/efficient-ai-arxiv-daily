@@ -8,7 +8,7 @@
 
 **[Browse & search papers ↗](https://xubin04.github.io/efficient-ai-arxiv-daily/)** · [Atom feed](https://xubin04.github.io/efficient-ai-arxiv-daily/feed.xml) · [Search configuration](config.json) · [All paper metadata](data/papers.json)
 
-Last successful scan: **2027-01-01 16:27 CST** · **3240 unique papers** · Newest submission: **2026-12-31**
+Last successful scan: **2027-01-02 15:46 CST** · **3240 unique papers** · Newest submission: **2026-12-31**
 
 > Dates below are original arXiv submission dates. The scan time is shown separately. A paper can belong to multiple topics; topic counts overlap.
 
@@ -26,34 +26,11 @@ Last successful scan: **2027-01-01 16:27 CST** · **3240 unique papers** · Newe
 | [Diffusion Caching & Acceleration](#diffusion-acceleration) | 扩散模型/DiT 的特征缓存、复用与采样加速 | 259 |
 | [Efficient Image & Video Generation](#visual-generation) | 图像/视频生成的计算、显存与延迟优化 | 488 |
 
-## Newly indexed · 2027-01-01
+## Newly indexed · 2027-01-02
 
 These papers were first added to this repository today. The initial import includes older papers within the backfill window.
 
-| Published | Paper & authors | Links |
-|:---|:---|:---|
-| 2026-12-31 | **Clio: Long Video Generation with Memory Caching**<br><sub>Arshia Izadyari, Alireza Mirrokni, Sadegh Mohammadian et al.</sub> | [arXiv](https://arxiv.org/abs/2612.51179) · [PDF](https://arxiv.org/pdf/2612.51179) |
-| 2026-12-31 | **Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory**<br><sub>Oliver Zahn</sub> | [arXiv](https://arxiv.org/abs/2612.51103) · [PDF](https://arxiv.org/pdf/2612.51103) |
-| 2026-12-31 | **Understanding the Principles and Techniques of Efficient LLM Inference**<br><sub>Zhenyu Wang, Shahriar Nirjon</sub> | [arXiv](https://arxiv.org/abs/2612.51084) · [PDF](https://arxiv.org/pdf/2612.51084) |
-| 2026-12-31 | **The Gauge of Low-Precision Fast Matrix Multiplication**<br><sub>Shuxiao Xie, Shuyang Xie, Dezhi Ran et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50850) · [PDF](https://arxiv.org/pdf/2612.50850) |
-| 2026-12-31 | **LoopDive: Cross-Depth Coupling for Speculative Decoding in Looped Transformers**<br><sub>Muhan Xiao, Shijian Li</sub> | [arXiv](https://arxiv.org/abs/2612.50820) · [PDF](https://arxiv.org/pdf/2612.50820) |
-| 2026-12-31 | **PURGE: Extreme MoE Pruning via Joint Reconstruction with Functional Token Weighting**<br><sub>Ruslan Berdichevsky, Oded Ovadia, Elad Ben-Zaken et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50731) · [PDF](https://arxiv.org/pdf/2612.50731) |
-| 2026-12-31 | **Share the Cache, Rewrite the State: Early-Exit Prefill for Hybrid Linear-Attention LLMs**<br><sub>Yunjia Xi, Di Yin, Qiang Lin</sub> | [arXiv](https://arxiv.org/abs/2612.50393) · [PDF](https://arxiv.org/pdf/2612.50393) |
-| 2026-12-31 | **Decoupling Time and State: Non-Autonomous Semi-Linear Caching for Diffusion and Flow Transformers**<br><sub>Wenjie Chen, Yixin Wang, Wenqi Zeng et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50343) · [PDF](https://arxiv.org/pdf/2612.50343) |
-| 2026-12-31 | **Fast Tokens, Slow Agents: Diagnosing and Eliminating Harness Bottlenecks in Visual-Feedback Coding Agents**<br><sub>Xiyang Chen, Enmao Lv, Wei Wei et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50341) · [PDF](https://arxiv.org/pdf/2612.50341) |
-| 2026-12-31 | **EntroMCU: A Hardware-Algorithm Vision for LLM Inference on Microcontrollers**<br><sub>Arnab Sanyal, Sandeep P. Chinchali, Gourav Datta</sub> | [arXiv](https://arxiv.org/abs/2612.50328) · [PDF](https://arxiv.org/pdf/2612.50328) |
-| 2026-12-31 | **Fenjue &amp; Sharinga: Dual-Loop Verifiable Recursive Self-Improvement for Extreme Single-Stream and Multi-Concurrency LLM Serving**<br><sub>Xiyang Chen, Enmao Lv, Wei Wei et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50314) · [PDF](https://arxiv.org/pdf/2612.50314) |
-| 2026-12-31 | **From Adjacency to Similarity: Mitigating Periodic Weak Spots in Compressed Sparse Attention Indexers**<br><sub>Zecheng Tang, Peijie Diao, Jiaye Fu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50290) · [PDF](https://arxiv.org/pdf/2612.50290) |
-| 2026-12-31 | **TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion**<br><sub>Jinjian Zhao, Jiahao Chang, Yushuang Wu et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50274) · [PDF](https://arxiv.org/pdf/2612.50274) |
-| 2026-12-31 | **Does Calibration Data Matter for Static Key-Channel Selection in Mixed-Precision KV Cache Quantization?**<br><sub>Yusuf Talha Çetinkaya, Ayse Yilmazer-Metin</sub> | [arXiv](https://arxiv.org/abs/2612.50015) · [PDF](https://arxiv.org/pdf/2612.50015) |
-| 2026-12-31 | **Blind Drift: Visual Token Compression Pushes Video-LLMs Toward Answering Without Seeing**<br><sub>Kanghee Lee, JaeHyeong Bae, Seungmin Park et al.</sub> | [arXiv](https://arxiv.org/abs/2612.50011) · [PDF](https://arxiv.org/pdf/2612.50011) |
-| 2026-12-31 | **OARS-KV: Output-Aware Ranking with Query-Aware Static Allocation for Mixed-Precision KV Cache Quantization**<br><sub>Yusuf Talha Çetinkaya, Ayse Yilmazer-Metin</sub> | [arXiv](https://arxiv.org/abs/2612.50003) · [PDF](https://arxiv.org/pdf/2612.50003) |
-| 2026-12-31 | **DChord: Schema-Aware Speculative Decoding for Structured Generation**<br><sub>Yushan Huang, Yixiao Teng, Yun Li et al.</sub> | [arXiv](https://arxiv.org/abs/2612.49951) · [PDF](https://arxiv.org/pdf/2612.49951) |
-| 2026-12-31 | **Fiber-wise Wasserstein Gradient Flow Distillation for One-step Generation with Concept Unlearning**<br><sub>Junseok Ko, Jong-Seok Lee</sub> | [arXiv](https://arxiv.org/abs/2612.49851) · [PDF](https://arxiv.org/pdf/2612.49851) |
-| 2026-12-31 | **Tikhonov Adapters: Backpropagation-Free Adaptation of Large Language Models via Self-Distillation**<br><sub>Yuan Peiwen, Zhu Changsheng, Wang Yuyi</sub> | [arXiv](https://arxiv.org/abs/2612.49813) · [PDF](https://arxiv.org/pdf/2612.49813) |
-| 2026-12-31 | **Timetable: Serving LLM Agents with Efficiency Contexts**<br><sub>Yi Chen, Kaiming Wang, Mengze Tang et al.</sub> | [arXiv](https://arxiv.org/abs/2612.49771) · [PDF](https://arxiv.org/pdf/2612.49771) |
-
-[View all 24 newly indexed papers](https://xubin04.github.io/efficient-ai-arxiv-daily/?new=1).
+No newly indexed papers in this scan.
 
 <a id="quantization"></a>
 
